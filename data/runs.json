@@ -28,5 +28,15 @@
     "price_drops": 4,
     "skipped": 0,
     "total_archived": 29
+  },
+  {
+    "date": "2026-12-16",
+    "timestamp_utc": "2026-12-16T23:29:02Z",
+    "summary": "Sedalia MO & South I-49 (Nevada / Butler MO) sweep",
+    "added": 6,
+    "updated": 0,
+    "price_drops": 2,
+    "skipped": 0,
+    "total_archived": 35
   }
 ]
