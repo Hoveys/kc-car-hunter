@@ -18,5 +18,15 @@
     "price_drops": 1,
     "skipped": 0,
     "total_archived": 23
+  },
+  {
+    "date": "2026-12-16",
+    "timestamp_utc": "2026-12-16T23:21:33Z",
+    "summary": "Expanded ~100-mi radius sweep (Warrensburg, Sedalia, Topeka, Independence)",
+    "added": 6,
+    "updated": 0,
+    "price_drops": 4,
+    "skipped": 0,
+    "total_archived": 29
   }
 ]

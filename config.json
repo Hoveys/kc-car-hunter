@@ -1,15 +1,23 @@
 {
-  "project_name": "Milo's Car Hunter",
+  "project_name": "KC Car Hunter",
   "owner": "Hoveys",
   "repo": "Hoveys/kc-car-hunter",
   "pages_url": "https://hoveys.github.io/kc-car-hunter/",
   "area": {
     "home_city": "Lee's Summit, MO",
     "home_zip": "64086",
-    "primary_radius_miles": 50,
+    "primary_radius_miles": 100,
     "corridor_city": "Columbia, MO",
     "corridor_zip": "65203",
-    "corridor_radius_miles": 125
+    "corridor_radius_miles": 125,
+    "covered_markets": [
+      "Lee's Summit / South KC (Belton, Raymore, Harrisonville, Grandview, Blue Springs, Independence, Grain Valley, Oak Grove, Pleasant Hill)",
+      "KC Metro MO & KS (Kansas City MO/KS, Overland Park, Olathe, Shawnee, Lenexa, Liberty, Gladstone, Leavenworth, Kearney, Excelsior Springs, Paola)",
+      "I-70 / US-50 / Mid-MO In-Between (Odessa, Higginsville, Warrensburg, Sedalia, Marshall, Boonville, Clinton, Lexington, Richmond)",
+      "KS & North MO ~100-mi Ring (Lawrence KS, Topeka KS, Ottawa KS, St. Joseph MO, Atchison KS, Cameron MO, Chillicothe MO)",
+      "Columbia Corridor (Columbia MO 65202/65203, Fulton, Jefferson City)"
+    ],
+    "search_scope_note": "Search the entire ~100-mile radius around Lee's Summit 64086 in all directions (not just 64086 and 65203), including every town in between along I-70/US-50 (Warrensburg, Sedalia, Odessa, Higginsville, Marshall, Boonville, Clinton, Harrisonville), Lawrence/Topeka/Ottawa KS, and St. Joseph/Liberty/Cameron MO, plus the Columbia MO corridor."
   },
   "goal": {
     "target_date": "2027-05-01",
