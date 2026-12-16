@@ -1,0 +1,123 @@
+{
+  "project_name": "KC Car Hunter",
+  "owner": "Hoveys",
+  "repo": "Hoveys/kc-car-hunter",
+  "pages_url": "https://hoveys.github.io/kc-car-hunter/",
+  "area": {
+    "home_city": "Lee's Summit, MO",
+    "home_zip": "64086",
+    "primary_radius_miles": 50,
+    "corridor_city": "Columbia, MO",
+    "corridor_zip": "65203",
+    "corridor_radius_miles": 125
+  },
+  "goal": {
+    "target_date": "2027-05-01",
+    "purpose": "15-year-old son's first car (May 2027 savings target)"
+  },
+  "otd_defaults": {
+    "mo_sales_tax_rate": 0.086,
+    "mo_sales_tax_label": "8.6% MO DMV Sales Tax (Lee's Summit 64086 / Jackson County)",
+    "default_doc_fee": 550,
+    "title_plates_base": 85,
+    "title_plates_with_inspection": 97,
+    "inspection_fee": 12
+  },
+  "requirements": {
+    "max_mileage": 99999,
+    "safety_standard": "2026 IIHS Teen Best/Good Choices",
+    "must_have": [
+      "Bluetooth",
+      "True dual-side Blind-Spot Monitoring (BSM/BSD/BSI/BSW)",
+      "Android Auto"
+    ]
+  },
+  "target_models": [
+    {
+      "make": "Mazda",
+      "model": "Mazda3",
+      "years": [2019, 2020, 2021, 2022, 2023],
+      "qualifying_trims": "2019-23 Hatchback (all) / 2020-23 Sedan Select+",
+      "iihs_tier": "Best Choice"
+    },
+    {
+      "make": "Toyota",
+      "model": "Corolla",
+      "years": [2021, 2022, 2023, 2024],
+      "qualifying_trims": "2021-24 XLE/XSE or LE/SE w/ BSM pkg",
+      "iihs_tier": "Good Choice"
+    },
+    {
+      "make": "Toyota",
+      "model": "Camry",
+      "years": [2020, 2021, 2022, 2023, 2024],
+      "qualifying_trims": "2020-24 XLE/XSE or LE/SE w/ BSM pkg",
+      "iihs_tier": "Best Choice"
+    },
+    {
+      "make": "Honda",
+      "model": "Accord",
+      "years": [2018, 2019, 2020, 2021, 2022],
+      "qualifying_trims": "2018-22 EX / EX-L / Touring",
+      "iihs_tier": "Best Choice"
+    },
+    {
+      "make": "Honda",
+      "model": "Civic",
+      "years": [2022, 2023, 2024],
+      "qualifying_trims": "2022-24 EX / EX-L / Touring / Sport Touring",
+      "iihs_tier": "Good Choice"
+    },
+    {
+      "make": "Subaru",
+      "model": "Impreza",
+      "years": [2019, 2020, 2021, 2022, 2023, 2024],
+      "qualifying_trims": "2019-24 Limited or w/ BSD pkg",
+      "iihs_tier": "Good Choice"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-5",
+      "years": [2019, 2020, 2021, 2022, 2023],
+      "qualifying_trims": "2019 Touring+ / 2020-23 all trims",
+      "iihs_tier": "Best Choice"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-30",
+      "years": [2021, 2022, 2023],
+      "qualifying_trims": "2021-23 Select+",
+      "iihs_tier": "Best Choice"
+    },
+    {
+      "make": "Subaru",
+      "model": "Forester",
+      "years": [2019, 2020, 2021, 2022, 2023],
+      "qualifying_trims": "2019-23 Limited/Touring or w/ BSD pkg",
+      "iihs_tier": "Best Choice"
+    },
+    {
+      "make": "Nissan",
+      "model": "Sentra",
+      "years": [2020, 2021, 2022, 2023, 2024],
+      "qualifying_trims": "2020 SV/SR; 2021-24 S/SV/SR",
+      "iihs_tier": "Good Choice"
+    },
+    {
+      "make": "Nissan",
+      "model": "Altima",
+      "years": [2021, 2022, 2023, 2024],
+      "qualifying_trims": "2021-24 2.5L SV/SR/SL (non-turbo only)",
+      "iihs_tier": "Good Choice"
+    }
+  ],
+  "hard_skips": [
+    "No Kia",
+    "No Nissan VC-Turbo engines (Rogue 1.5T / Altima 2.0T recalls 25V-437 & 26V-081)",
+    "No pre-2020 Nissans",
+    "No Nissan Versa or Kicks",
+    "No 2019-21 Honda Civic (LaneWatch only, no dual-side BSM)",
+    "No 2020 Toyota Corolla Sedan or 2019 Toyota Camry (no Android Auto)",
+    "No vehicles with >=100,000 miles"
+  ]
+}

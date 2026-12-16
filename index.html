@@ -1,0 +1,2009 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KC Car Hunter — Lee's Summit 64086 &amp; Columbia Safe Teen Car Archive</title>
+  <meta name="description" content="Interactive daily-updated vehicle archive for Lee's Summit MO (64086) & Columbia corridor with 8.6% MO OTD calculator, NHTSA VIN/recall audits, shortlisting, and side-by-side comparison." />
+  <style>
+    :root {
+      --bg: #0b101b;
+      --bg-elev: #111827;
+      --bg-card: #151e2e;
+      --bg-card-hover: #1a2538;
+      --bg-subtle: #1e293b;
+      --border: #263449;
+      --border-strong: #334561;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --accent: #38bdf8;
+      --accent-strong: #0ea5e9;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --green: #34d399;
+      --green-soft: rgba(52, 211, 153, 0.14);
+      --amber: #fbbf24;
+      --amber-soft: rgba(251, 191, 36, 0.15);
+      --rose: #fb7185;
+      --rose-soft: rgba(251, 113, 133, 0.15);
+      --purple: #a78bfa;
+      --purple-soft: rgba(167, 139, 250, 0.15);
+      --shadow: 0 10px 28px rgba(2, 6, 23, 0.45);
+      --shadow-sm: 0 4px 12px rgba(2, 6, 23, 0.3);
+      --radius: 14px;
+      --radius-sm: 9px;
+      --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    [data-theme="light"] {
+      --bg: #f1f5f9;
+      --bg-elev: #ffffff;
+      --bg-card: #ffffff;
+      --bg-card-hover: #f8fafc;
+      --bg-subtle: #e2e8f0;
+      --border: #cbd5e1;
+      --border-strong: #94a3b8;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-dim: #64748b;
+      --accent: #0284c7;
+      --accent-strong: #0369a1;
+      --accent-soft: rgba(2, 132, 199, 0.11);
+      --green: #059669;
+      --green-soft: rgba(5, 150, 105, 0.12);
+      --amber: #b45309;
+      --amber-soft: rgba(217, 119, 6, 0.13);
+      --rose: #e11d48;
+      --rose-soft: rgba(225, 29, 72, 0.11);
+      --purple: #7c3aed;
+      --purple-soft: rgba(124, 58, 237, 0.11);
+      --shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg-elev) 88%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #0ea5e9, #2563eb);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: 18px;
+      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.35);
+      flex-shrink: 0;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.12rem;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-decoration: none;
+    }
+    .nav-btn:hover {
+      border-color: var(--accent);
+      background: var(--bg-card-hover);
+      text-decoration: none;
+    }
+    .nav-btn.primary {
+      background: var(--accent-strong);
+      border-color: var(--accent-strong);
+      color: #fff;
+    }
+    .nav-btn.primary:hover {
+      filter: brightness(1.08);
+    }
+    .count-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 19px;
+      height: 19px;
+      padding: 0 6px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 20px 20px 100px;
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 1120px) { .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .kpi-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .kpi-val {
+      font-size: 1.45rem;
+      font-weight: 800;
+      margin-top: 4px;
+      letter-spacing: -0.02em;
+    }
+    .kpi-sub {
+      font-size: 0.74rem;
+      color: var(--text-dim);
+      margin-top: 2px;
+    }
+    .kpi-val.accent { color: var(--accent); }
+    .kpi-val.green { color: var(--green); }
+    .kpi-val.amber { color: var(--amber); }
+
+    /* Controls Panel */
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+    }
+    .controls-row {
+      display: grid;
+      grid-template-columns: 2fr 1.6fr 1fr 1fr 1fr;
+      gap: 12px;
+      align-items: end;
+    }
+    @media (max-width: 1080px) { .controls-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 600px) { .controls-row { grid-template-columns: 1fr; } }
+
+    .field label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .field input[type="text"],
+    .field input[type="number"],
+    .field select {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.88rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .field input:focus, .field select:focus {
+      border-color: var(--accent);
+    }
+    .slider-wrap {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+      height: 39px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .slider-wrap input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent-strong);
+      cursor: pointer;
+    }
+
+    .pills-section {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      align-items: center;
+    }
+    .pill-row-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-right: 4px;
+    }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      user-select: none;
+    }
+    .chip:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+    .chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .chip.star-chip.active {
+      background: var(--amber-soft);
+      border-color: var(--amber);
+      color: var(--amber);
+    }
+    .chip.green-chip.active {
+      background: var(--green-soft);
+      border-color: var(--green);
+      color: var(--green);
+    }
+
+    .results-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+    .segmented {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background: var(--bg-card);
+    }
+    .segmented button {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 6px 11px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .segmented button.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* Vehicle Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 1120px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow);
+    }
+    .card.is-shortlisted {
+      border-color: color-mix(in srgb, var(--amber) 60%, var(--border));
+    }
+    .card.is-compared {
+      box-shadow: 0 0 0 2px var(--accent), var(--shadow-sm);
+    }
+
+    .card-media {
+      position: relative;
+      aspect-ratio: 3 / 2;
+      background: var(--bg-subtle);
+      overflow: hidden;
+    }
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .media-top-left, .media-top-right, .media-bot-left, .media-bot-right {
+      position: absolute;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      z-index: 2;
+    }
+    .media-top-left { top: 10px; left: 10px; flex-wrap: wrap; }
+    .media-top-right { top: 10px; right: 10px; }
+    .media-bot-left { bottom: 10px; left: 10px; flex-wrap: wrap; }
+    .media-bot-right { bottom: 10px; right: 10px; }
+
+    .overlay-badge {
+      padding: 4px 8px;
+      border-radius: 7px;
+      font-size: 0.71rem;
+      font-weight: 700;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      letter-spacing: 0.01em;
+    }
+    .badge-score {
+      background: rgba(15, 23, 42, 0.82);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+    }
+    .badge-iihs-best {
+      background: rgba(5, 150, 105, 0.88);
+      color: #ecfdf5;
+    }
+    .badge-iihs-good {
+      background: rgba(37, 99, 235, 0.85);
+      color: #eff6ff;
+    }
+    .badge-drop {
+      background: rgba(225, 29, 72, 0.9);
+      color: #fff;
+    }
+    .badge-cpo {
+      background: rgba(124, 58, 237, 0.88);
+      color: #f5f3ff;
+    }
+    .badge-owner {
+      background: rgba(15, 23, 42, 0.8);
+      color: #e2e8f0;
+    }
+    .badge-photo-type {
+      background: rgba(15, 23, 42, 0.72);
+      color: #cbd5e1;
+      font-weight: 600;
+      font-size: 0.67rem;
+    }
+
+    .icon-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(15, 23, 42, 0.75);
+      color: #f8fafc;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      font-size: 0.92rem;
+      backdrop-filter: blur(8px);
+      transition: all 0.15s;
+    }
+    .icon-btn:hover { background: rgba(15, 23, 42, 0.95); transform: scale(1.05); }
+    .icon-btn.active-star { background: #f59e0b; color: #0f172a; border-color: #fbbf24; }
+    .icon-btn.active-cmp { background: #0ea5e9; color: #fff; border-color: #38bdf8; }
+
+    .card-body {
+      padding: 15px 16px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+    .card-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .card-title {
+      margin: 0;
+      font-size: 1.03rem;
+      font-weight: 750;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+    .card-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .price-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      gap: 10px;
+    }
+    .otd-main {
+      font-size: 1.28rem;
+      font-weight: 800;
+      color: var(--green);
+      letter-spacing: -0.02em;
+    }
+    .otd-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-dim);
+      font-weight: 700;
+    }
+    .price-detail {
+      text-align: right;
+      font-size: 0.77rem;
+      color: var(--text-muted);
+    }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      font-size: 0.78rem;
+    }
+    .spec-item {
+      background: color-mix(in srgb, var(--bg) 70%, transparent);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 8px;
+    }
+    .spec-item span {
+      display: block;
+      font-size: 0.67rem;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .spec-item strong {
+      font-size: 0.82rem;
+      color: var(--text);
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.71rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+    }
+    .tag-ok { background: var(--green-soft); color: var(--green); }
+    .tag-warn { background: var(--amber-soft); color: var(--amber); cursor: pointer; }
+    .tag-info { background: var(--accent-soft); color: var(--accent); }
+    .tag-muted { background: var(--bg-subtle); color: var(--text-muted); }
+
+    .card-notes {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.42;
+      margin: 0;
+    }
+    .dealer-line {
+      font-size: 0.76rem;
+      color: var(--text-dim);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-top: 1px dashed var(--border);
+      padding-top: 8px;
+      margin-top: auto;
+    }
+    .vin-mono {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-dim);
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 7px;
+      padding: 11px 16px 14px;
+      border-top: 1px solid var(--border);
+      background: color-mix(in srgb, var(--bg) 55%, var(--bg-card));
+    }
+    .card-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 7px 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      font-size: 0.75rem;
+      font-weight: 650;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.14s;
+      white-space: nowrap;
+    }
+    .card-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .card-btn.accent-btn {
+      background: var(--accent-soft);
+      border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+      color: var(--accent);
+    }
+
+    /* Section Headings */
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 34px 0 14px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.24rem;
+      letter-spacing: -0.02em;
+    }
+    .section-head p {
+      margin: 3px 0 0;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* OTD Calculator */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 920px) { .calc-grid { grid-template-columns: 1fr; } }
+
+    .calc-inputs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 560px) { .calc-inputs { grid-template-columns: 1fr; } }
+    .calc-inputs .full { grid-column: 1 / -1; }
+
+    .preset-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+    .mini-btn {
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .mini-btn:hover, .mini-btn.active {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .breakdown-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .line-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      font-size: 0.88rem;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .line-item .sub {
+      display: block;
+      font-size: 0.73rem;
+      color: var(--text-dim);
+    }
+    .line-total {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-top: 6px;
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+    .line-total .amt {
+      font-size: 1.5rem;
+      color: var(--green);
+    }
+    .savings-callout {
+      margin-top: 6px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+      font-size: 0.82rem;
+    }
+    .savings-callout strong { color: var(--accent); }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg-card);
+    }
+    table.cmp-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+      min-width: 680px;
+    }
+    table.cmp-table th, table.cmp-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    table.cmp-table th {
+      background: var(--bg);
+      color: var(--text-muted);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      width: 170px;
+      position: sticky;
+      left: 0;
+    }
+    table.cmp-table td.best-cell {
+      background: var(--green-soft);
+      color: var(--green);
+      font-weight: 700;
+    }
+    .cmp-thumb {
+      width: 100%;
+      max-width: 210px;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    /* Profile & Runs */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 18px;
+    }
+    @media (max-width: 920px) { .two-col { grid-template-columns: 1fr; } }
+
+    .simple-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+    }
+    .simple-table th, .simple-table td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    .simple-table th {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      letter-spacing: 0.04em;
+    }
+    .skip-list {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+    .skip-list li { margin-bottom: 5px; }
+
+    /* Sticky Compare Bar */
+    .compare-tray {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 60;
+      background: var(--bg-elev);
+      border: 1px solid var(--accent);
+      box-shadow: var(--shadow);
+      border-radius: 999px;
+      padding: 8px 14px;
+      display: none;
+      align-items: center;
+      gap: 10px;
+      max-width: 94vw;
+    }
+    .compare-tray.visible { display: flex; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--bg-elev);
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
+      max-width: 780px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .modal-header {
+      position: sticky;
+      top: 0;
+      background: var(--bg-elev);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      z-index: 2;
+    }
+    .modal-header h3 { margin: 0; font-size: 1.08rem; }
+    .modal-body { padding: 18px 20px 22px; }
+    .kv-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 640px) { .kv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .kv-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-size: 0.8rem;
+    }
+    .kv-box span {
+      display: block;
+      font-size: 0.68rem;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .recall-item {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      font-size: 0.82rem;
+    }
+    .recall-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .empty-state {
+      text-align: center;
+      padding: 48px 20px;
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+      color: var(--text-muted);
+    }
+    footer {
+      margin-top: 44px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--text-dim);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">KC</div>
+        <div>
+          <h1>KC Car Hunter</h1>
+          <div class="brand-sub" id="headerSub">Lee's Summit 64086 + Columbia Corridor · May 2027 First Car Archive</div>
+        </div>
+      </div>
+      <nav class="nav-actions" aria-label="Quick navigation">
+        <a class="nav-btn" href="#inventory">Inventory</a>
+        <a class="nav-btn" href="#calculator">64086 OTD Calc</a>
+        <a class="nav-btn" href="#compare">Compare <span class="count-pill" id="navCmpCount">0</span></a>
+        <button class="nav-btn" id="navShortlistBtn" type="button">★ Shortlist <span class="count-pill" id="navShortCount">0</span></button>
+        <a class="nav-btn" href="#profile">Profile &amp; Runs</a>
+        <button class="nav-btn" id="themeToggle" type="button" title="Toggle Light/Dark theme">☀️ Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- KPI Strip -->
+    <section class="kpi-grid" aria-label="Archive summary metrics">
+      <div class="kpi-card">
+        <div class="kpi-label">Total Archived</div>
+        <div class="kpi-val" id="kpiTotal">—</div>
+        <div class="kpi-sub" id="kpiActiveSub">Never deletes old finds</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Matching Now</div>
+        <div class="kpi-val accent" id="kpiShown">—</div>
+        <div class="kpi-sub">Active filter view</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Lowest Est. OTD</div>
+        <div class="kpi-val green" id="kpiMinOtd">—</div>
+        <div class="kpi-sub" id="kpiMinCar">64086 tax + doc + title</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Price Drops</div>
+        <div class="kpi-val amber" id="kpiDrops">—</div>
+        <div class="kpi-sub">Tracked discounts &amp; cuts</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Median Mileage</div>
+        <div class="kpi-val" id="kpiMiles">—</div>
+        <div class="kpi-sub">All &lt;100k verified</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">May 2027 Target</div>
+        <div class="kpi-val accent" id="kpiMonths">—</div>
+        <div class="kpi-sub" id="kpiSaveRate">Savings horizon</div>
+      </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="panel" id="inventory" aria-label="Search and filters">
+      <div class="controls-row">
+        <div class="field">
+          <label for="searchInput"><span>Search Inventory</span><span id="searchHint">Make, trim, VIN, dealer, city</span></label>
+          <input id="searchInput" type="text" placeholder="e.g. Mazda3, AWD, Lee's Summit, Columbia, 19X..." autocomplete="off" />
+        </div>
+        <div class="field">
+          <label for="otdSlider"><span>Max Est. 64086 OTD</span><strong id="otdSliderVal" style="color:var(--green)">$35,000</strong></label>
+          <div class="slider-wrap">
+            <input id="otdSlider" type="range" min="15000" max="35000" step="500" value="35000" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="milesSelect">Max Mileage</label>
+          <select id="milesSelect">
+            <option value="100000">All (&lt;100k mi)</option>
+            <option value="75000">Under 75,000 mi</option>
+            <option value="60000">Under 60,000 mi</option>
+            <option value="45000">Under 45,000 mi</option>
+            <option value="30000">Under 30,000 mi</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="corridorSelect">Corridor</label>
+          <select id="corridorSelect">
+            <option value="all">All Corridors</option>
+            <option value="Lee's Summit / South KC">Lee's Summit / South KC</option>
+            <option value="KC Metro">KC Metro (MO &amp; KS)</option>
+            <option value="Columbia Corridor">Columbia Corridor</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sortSelect">Sort By</label>
+          <select id="sortSelect">
+            <option value="otd_asc">Lowest Est. OTD</option>
+            <option value="score_desc">Best Value Score</option>
+            <option value="miles_asc">Lowest Mileage</option>
+            <option value="year_desc">Newest Model Year</option>
+            <option value="dist_asc">Closest to 64086</option>
+            <option value="mpg_desc">Highest Hwy MPG</option>
+            <option value="drop_desc">Biggest Price Drop</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="pills-section">
+        <div class="pill-row" id="modelPills"></div>
+        <div class="pill-row">
+          <span class="pill-row-label">Quick Filters:</span>
+          <button type="button" class="chip star-chip" data-toggle="shortlist">★ Shortlisted</button>
+          <button type="button" class="chip green-chip" data-toggle="zero_recalls">✓ 0 Recalls</button>
+          <button type="button" class="chip" data-toggle="price_drop">↓ Price Drops</button>
+          <button type="button" class="chip" data-toggle="awd">AWD</button>
+          <button type="button" class="chip" data-toggle="one_owner">1-Owner</button>
+          <button type="button" class="chip" data-toggle="cpo">CPO</button>
+          <button type="button" class="chip" data-toggle="iihs_best">IIHS Best Choice</button>
+          <button type="button" class="chip" id="resetFiltersBtn" style="margin-left:auto;">↺ Reset All</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="results-meta">
+      <div id="resultsSummary">Loading vehicles…</div>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span style="font-size:0.78rem;">Card OTD Doc Fee:</span>
+        <div class="segmented" role="group" aria-label="Doc fee display mode">
+          <button type="button" id="docModeExact" class="active">Exact Dealer Fee</button>
+          <button type="button" id="docModeStd">$550 Standard Est.</button>
+        </div>
+        <button type="button" class="nav-btn" id="exportCsvBtn">⬇ Export CSV</button>
+      </div>
+    </div>
+
+    <!-- Vehicle Grid -->
+    <section class="grid" id="vehicleGrid" aria-label="Vehicle listings"></section>
+
+    <!-- Line-by-Line Lee's Summit 64086 OTD Calculator -->
+    <div class="section-head" id="calculator">
+      <div>
+        <h2>Lee's Summit, MO (64086) Out-The-Door Calculator</h2>
+        <p>Line-by-line MO DMV estimate: 8.6% sales tax (paid at MO license office within 30 days) + dealer doc fee + $85/$97 title, plates &amp; inspection.</p>
+      </div>
+    </div>
+    <section class="panel">
+      <div class="calc-grid">
+        <div class="calc-inputs">
+          <div class="field full">
+            <label for="calcVehicleSelect">Load Any Archived Vehicle</label>
+            <select id="calcVehicleSelect"></select>
+          </div>
+          <div class="field">
+            <label for="calcPrice">Base Vehicle Price ($)</label>
+            <input id="calcPrice" type="number" min="0" step="100" value="18995" />
+          </div>
+          <div class="field">
+            <label for="calcTrade">Optional Trade-In Credit ($)</label>
+            <input id="calcTrade" type="number" min="0" step="100" value="0" />
+          </div>
+          <div class="field">
+            <label for="calcTaxRate">MO DMV Sales Tax (%)</label>
+            <input id="calcTaxRate" type="number" min="0" max="15" step="0.05" value="8.6" />
+            <div class="preset-row">
+              <button type="button" class="mini-btn active" data-tax="8.6">64086 Lee's Summit (8.6%)</button>
+              <button type="button" class="mini-btn" data-tax="8.975">Jackson Co. Alt (8.975%)</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="calcDoc">Dealer Doc / Admin Fee ($)</label>
+            <input id="calcDoc" type="number" min="0" step="25" value="550" />
+            <div class="preset-row">
+              <button type="button" class="mini-btn" id="calcDocExactBtn">Dealer Exact</button>
+              <button type="button" class="mini-btn" data-doc="550">~$550 Est.</button>
+              <button type="button" class="mini-btn" data-doc="0">$0 (Private)</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="calcTitle">MO Title, Plates &amp; Inspection ($)</label>
+            <select id="calcTitle">
+              <option value="85">$85 — MO Vehicle (&lt;10 yrs / &lt;150k mi, no safety insp.)</option>
+              <option value="97">$97 — Out-of-State KS→MO ID/OD or Safety Insp. (+$12)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="calcSaved">Cash Already Saved ($)</label>
+            <input id="calcSaved" type="number" min="0" step="250" value="0" />
+          </div>
+        </div>
+
+        <div class="breakdown-box" id="otdBreakdownBox">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <strong id="calcSelectedTitle" style="font-size:0.95rem;">Custom OTD Estimate</strong>
+            <span class="vin-mono" id="calcSelectedVin"></span>
+          </div>
+          <div class="line-item">
+            <div>Base Vehicle Price</div>
+            <strong id="outBase">$0</strong>
+          </div>
+          <div class="line-item" id="outTradeRow" style="display:none;">
+            <div>Trade-In Tax Credit <span class="sub">Reduces MO taxable amount</span></div>
+            <strong id="outTrade" style="color:var(--green)">-$0</strong>
+          </div>
+          <div class="line-item">
+            <div>Dealer Doc / Admin Fee <span class="sub" id="outDocSub">Paid to dealer at signing</span></div>
+            <strong id="outDoc">$550</strong>
+          </div>
+          <div class="line-item">
+            <div>MO DMV Sales Tax (<span id="outTaxPct">8.6</span>%) <span class="sub" id="outTaxBasis">Paid at Lee's Summit DMV within 30 days</span></div>
+            <strong id="outTax">$0</strong>
+          </div>
+          <div class="line-item">
+            <div>MO Title, Plates &amp; Inspection <span class="sub" id="outTitleSub">$85 base or $97 w/ $12 inspection</span></div>
+            <strong id="outTitle">$85</strong>
+          </div>
+          <div class="line-total">
+            <div>Total Est. 64086 OTD</div>
+            <div class="amt" id="outTotal">$0</div>
+          </div>
+          <div class="savings-callout" id="outSavingsBox"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Side-by-Side Comparison -->
+    <div class="section-head" id="compare">
+      <div>
+        <h2>Side-by-Side Comparison</h2>
+        <p>Click ⚖ on up to 4 vehicles to compare OTD price, mileage, MPG, safety, recalls, and price history. Green highlights the category winner.</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="nav-btn" id="cmpShortlistBtn">Load Shortlist into Compare</button>
+        <button type="button" class="nav-btn" id="clearCompareBtn">Clear Compare</button>
+      </div>
+    </div>
+    <section id="compareContainer"></section>
+
+    <!-- Search Profile, Hard Skips & Sweep Runs -->
+    <div class="section-head" id="profile">
+      <div>
+        <h2>Search Profile, Hard Skips &amp; Daily Sweep Log</h2>
+        <p>Automated daily 8:00 AM Central sweeps archive every qualifying match permanently and track price drops without deleting older finds.</p>
+      </div>
+    </div>
+    <section class="two-col">
+      <div class="panel" style="margin-bottom:0;">
+        <h3 style="margin:0 0 10px;font-size:1rem;">Qualifying Models &amp; Trims (2026 IIHS Teen Choices)</h3>
+        <div style="overflow-x:auto;">
+          <table class="simple-table" id="modelsTable">
+            <thead>
+              <tr><th>Model</th><th>Years</th><th>Qualifying Trims</th><th>IIHS</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        <div class="panel" style="margin-bottom:0;">
+          <h3 style="margin:0 0 6px;font-size:1rem;">Strict Hard-Skip Rules</h3>
+          <ul class="skip-list" id="hardSkipsList"></ul>
+        </div>
+        <div class="panel" style="margin-bottom:0;">
+          <h3 style="margin:0 0 10px;font-size:1rem;">Sweep History</h3>
+          <div style="overflow-x:auto;">
+            <table class="simple-table" id="runsTable">
+              <thead>
+                <tr><th>Date</th><th>Summary</th><th>+New</th><th>Drops</th><th>Total</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>KC Car Hunter · Permanent Archive powered by GitHub Pages &amp; NHTSA vPIC / Recalls APIs</div>
+      <div id="footerMeta"></div>
+    </footer>
+  </main>
+
+  <!-- Sticky Compare Tray -->
+  <div class="compare-tray" id="compareTray">
+    <span style="font-size:0.82rem;font-weight:700;" id="trayText">0 selected</span>
+    <a class="nav-btn primary" href="#compare" style="padding:5px 12px;">Compare Now</a>
+    <button type="button" class="nav-btn" id="trayClearBtn" style="padding:5px 10px;">✕</button>
+  </div>
+
+  <!-- NHTSA VIN & Recalls Modal -->
+  <div class="modal-backdrop" id="nhtsaModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle">NHTSA VIN &amp; Recall Audit</h3>
+          <div class="vin-mono" id="modalSub"></div>
+        </div>
+        <button type="button" class="nav-btn" id="closeModalBtn">✕ Close</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="data/dashboard_data.js"></script>
+  <script>
+    (function () {
+      const DATA = window.CAR_HUNTER_DATA || { config: {}, runs: [], vehicles: [] };
+      const CFG = DATA.config || {};
+      const VEHICLES = DATA.vehicles || [];
+      const RUNS = DATA.runs || [];
+
+      const STORAGE_KEYS = {
+        theme: "kc_car_hunter_theme_v1",
+        shortlist: "kc_car_hunter_shortlist_v1",
+        compare: "kc_car_hunter_compare_v1",
+        savedCash: "kc_car_hunter_saved_cash_v1"
+      };
+
+      function safeGet(key, fallback) {
+        try {
+          const raw = window.localStorage.getItem(key);
+          return raw !== null ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+      function safeSet(key, val) {
+        try {
+          window.localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {}
+      }
+
+      const state = {
+        search: "",
+        model: "ALL",
+        corridor: "all",
+        maxMiles: 100000,
+        maxOtd: 35000,
+        sort: "otd_asc",
+        docMode: "exact", // "exact" | "std550"
+        toggles: {
+          shortlist: false,
+          zero_recalls: false,
+          price_drop: false,
+          awd: false,
+          one_owner: false,
+          cpo: false,
+          iihs_best: false
+        },
+        shortlist: new Set(safeGet(STORAGE_KEYS.shortlist, [])),
+        compare: safeGet(STORAGE_KEYS.compare, []).filter(v => VEHICLES.some(c => c.vin === v)),
+        selectedCalcVin: VEHICLES.length ? VEHICLES[0].vin : ""
+      };
+
+      const fmt$ = n => "$" + Math.round(Number(n) || 0).toLocaleString("en-US");
+      const fmtNum = n => (Number(n) || 0).toLocaleString("en-US");
+      const esc = s => String(s == null ? "" : s)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+
+      function getVehicleOtd(v) {
+        const taxRate = (CFG.otd_defaults && CFG.otd_defaults.mo_sales_tax_rate) || 0.086;
+        const stdDoc = (CFG.otd_defaults && CFG.otd_defaults.default_doc_fee) || 550;
+        const base = Number(v.base_price) || 0;
+        const doc = state.docMode === "std550" ? stdDoc : (v.dealer_admin_fee != null ? Number(v.dealer_admin_fee) : stdDoc);
+        const tax = Math.round(base * taxRate);
+        const title = (v.otd_breakdown && v.otd_breakdown.title_reg) ? Number(v.otd_breakdown.title_reg) : (v.state !== "MO" ? 97 : 85);
+        return { base, doc, tax, title, total: base + doc + tax + title };
+      }
+
+      function monthsToMay2027() {
+        const now = new Date();
+        const target = new Date(2027, 4, 1); // May 1, 2027
+        const diffDays = Math.max(1, Math.round((target - now) / (1000 * 60 * 60 * 24)));
+        return Math.max(1, Math.round((diffDays / 30.4375) * 10) / 10);
+      }
+
+      /* Theme */
+      function initTheme() {
+        let theme = safeGet(STORAGE_KEYS.theme, null);
+        if (!theme) {
+          theme = (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) ? "light" : "dark";
+        }
+        applyTheme(theme);
+      }
+      function applyTheme(theme) {
+        document.documentElement.setAttribute("data-theme", theme);
+        const btn = document.getElementById("themeToggle");
+        btn.textContent = theme === "dark" ? "☀️ Light" : "🌙 Dark";
+        safeSet(STORAGE_KEYS.theme, theme);
+      }
+
+      /* Slider Bounds */
+      function initSliderBounds() {
+        const otds = VEHICLES.map(v => getVehicleOtd(v).total);
+        const minOtd = otds.length ? Math.floor(Math.min(...otds) / 500) * 500 : 15000;
+        const maxOtd = otds.length ? Math.ceil(Math.max(...otds) / 500) * 500 : 35000;
+        const slider = document.getElementById("otdSlider");
+        slider.min = String(Math.max(10000, minOtd));
+        slider.max = String(Math.max(maxOtd, 25000));
+        slider.value = slider.max;
+        state.maxOtd = Number(slider.max);
+        document.getElementById("otdSliderVal").textContent = fmt$(state.maxOtd);
+      }
+
+      /* Model Pills */
+      function renderModelPills() {
+        const counts = {};
+        VEHICLES.forEach(v => {
+          const key = `${v.make} ${v.model}`;
+          counts[key] = (counts[key] || 0) + 1;
+        });
+        const entries = Object.entries(counts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+        const wrap = document.getElementById("modelPills");
+        wrap.innerHTML = `<span class="pill-row-label">Models:</span>` +
+          `<button type="button" class="chip ${state.model === "ALL" ? "active" : ""}" data-model="ALL">All (${VEHICLES.length})</button>` +
+          entries.map(([m, cnt]) =>
+            `<button type="button" class="chip ${state.model === m ? "active" : ""}" data-model="${esc(m)}">${esc(m)} (${cnt})</button>`
+          ).join("");
+      }
+
+      function getFilteredVehicles() {
+        const q = state.search.trim().toLowerCase();
+        return VEHICLES.filter(v => {
+          const otd = getVehicleOtd(v).total;
+          if (otd > state.maxOtd) return false;
+          if ((v.mileage || 0) > state.maxMiles) return false;
+          if (state.model !== "ALL" && `${v.make} ${v.model}` !== state.model) return false;
+          if (state.corridor !== "all" && v.corridor !== state.corridor) return false;
+          if (state.toggles.shortlist && !state.shortlist.has(v.vin)) return false;
+          if (state.toggles.zero_recalls && (v.nhtsa_recalls || []).length !== 0) return false;
+          if (state.toggles.price_drop && !(v.price_drop_amount > 0)) return false;
+          if (state.toggles.awd && String(v.drivetrain || "").toUpperCase() !== "AWD") return false;
+          if (state.toggles.one_owner && !v.one_owner) return false;
+          if (state.toggles.cpo && !v.cpo) return false;
+          if (state.toggles.iihs_best && !String(v.iihs_tier || "").toLowerCase().includes("best")) return false;
+          if (q) {
+            const hay = [
+              v.year, v.make, v.model, v.trim, v.body, v.drivetrain,
+              v.vin, v.dealer, v.city, v.state, v.exterior_color, v.engine, v.notes, v.corridor
+            ].join(" ").toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        }).sort((a, b) => {
+          const otdA = getVehicleOtd(a).total;
+          const otdB = getVehicleOtd(b).total;
+          switch (state.sort) {
+            case "score_desc": return (b.value_score || 0) - (a.value_score || 0) || otdA - otdB;
+            case "miles_asc": return (a.mileage || 0) - (b.mileage || 0);
+            case "year_desc": return (b.year || 0) - (a.year || 0) || otdA - otdB;
+            case "dist_asc": return (a.distance_mi || 999) - (b.distance_mi || 999) || otdA - otdB;
+            case "mpg_desc": return (b.mpg_hwy || 0) - (a.mpg_hwy || 0) || otdA - otdB;
+            case "drop_desc": return (b.price_drop_amount || 0) - (a.price_drop_amount || 0) || otdA - otdB;
+            case "otd_asc":
+            default: return otdA - otdB;
+          }
+        });
+      }
+
+      function renderKPIs(filtered) {
+        const active = VEHICLES.filter(v => v.status !== "sold");
+        const drops = VEHICLES.filter(v => (v.price_drop_amount || 0) > 0);
+        const pool = filtered.length ? filtered : active;
+        const otds = pool.map(v => ({ v, otd: getVehicleOtd(v).total })).sort((a, b) => a.otd - b.otd);
+        const milesSorted = pool.map(v => v.mileage || 0).sort((a, b) => a - b);
+        const medianMiles = milesSorted.length ? milesSorted[Math.floor(milesSorted.length / 2)] : 0;
+        const mos = monthsToMay2027();
+
+        document.getElementById("kpiTotal").textContent = String(VEHICLES.length);
+        document.getElementById("kpiActiveSub").textContent = `${active.length} active · never deleted`;
+        document.getElementById("kpiShown").textContent = `${filtered.length} / ${VEHICLES.length}`;
+        if (otds.length) {
+          document.getElementById("kpiMinOtd").textContent = fmt$(otds[0].otd);
+          document.getElementById("kpiMinCar").textContent = `${otds[0].v.year} ${otds[0].v.make} ${otds[0].v.model}`;
+        } else {
+          document.getElementById("kpiMinOtd").textContent = "—";
+          document.getElementById("kpiMinCar").textContent = "Adjust filters";
+        }
+        document.getElementById("kpiDrops").textContent = String(drops.length);
+        document.getElementById("kpiMiles").textContent = `${fmtNum(medianMiles)} mi`;
+        document.getElementById("kpiMonths").textContent = `${mos} mos`;
+        if (otds.length) {
+          const perMo = Math.ceil(otds[0].otd / mos);
+          document.getElementById("kpiSaveRate").textContent = `~${fmt$(perMo)}/mo for lowest OTD`;
+        }
+        document.getElementById("navShortCount").textContent = String(state.shortlist.size);
+        document.getElementById("navCmpCount").textContent = String(state.compare.length);
+      }
+
+      function renderCards(filtered) {
+        const grid = document.getElementById("vehicleGrid");
+        const summary = document.getElementById("resultsSummary");
+        summary.innerHTML = `Showing <strong>${filtered.length}</strong> of <strong>${VEHICLES.length}</strong> permanently archived vehicles ` +
+          `(${state.docMode === "exact" ? "exact dealer admin fees" : "$550 standard doc fee"} + 8.6% 64086 tax + MO title/insp.)`;
+
+        if (!filtered.length) {
+          grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">
+            <h3 style="margin:0 0 6px;">No vehicles match your current filters</h3>
+            <p style="margin:0 0 14px;">Try raising the Max Est. OTD slider or clearing a quick filter.</p>
+            <button type="button" class="nav-btn primary" onclick="document.getElementById('resetFiltersBtn').click()">Reset All Filters</button>
+          </div>`;
+          return;
+        }
+
+        grid.innerHTML = filtered.map(v => {
+          const otd = getVehicleOtd(v);
+          const recalls = v.nhtsa_recalls || [];
+          const isShort = state.shortlist.has(v.vin);
+          const isCmp = state.compare.includes(v.vin);
+          const iihsBest = String(v.iihs_tier || "").toLowerCase().includes("best");
+          const vpic = v.nhtsa_decode || {};
+          const engTxt = vpic.engine_l
+            ? `${Number(vpic.engine_l).toFixed(1)}L I${vpic.cylinders || 4}${String(vpic.turbo || "").toLowerCase().includes("yes") ? " Turbo" : " Non-Turbo"}`
+            : (v.engine || "Verified Engine");
+          const photoBadge = v.photo_type === "exact_vin" ? "Exact Lot Photo" : "Model Match Photo";
+
+          return `<article class="card ${isShort ? "is-shortlisted" : ""} ${isCmp ? "is-compared" : ""}">
+            <div class="card-media">
+              <img src="${esc(v.photo)}" alt="${esc(v.year + " " + v.make + " " + v.model + " " + v.trim)}" loading="lazy"
+                   onerror="this.style.display='none'" />
+              <div class="media-top-left">
+                <span class="overlay-badge badge-score">${v.value_score || 80} Score</span>
+                <span class="overlay-badge ${iihsBest ? "badge-iihs-best" : "badge-iihs-good"}">IIHS ${iihsBest ? "Best" : "Good"}</span>
+              </div>
+              <div class="media-top-right">
+                <button type="button" class="icon-btn ${isShort ? "active-star" : ""}" data-star="${esc(v.vin)}" title="${isShort ? "Remove from Shortlist" : "Add to Shortlist"}">★</button>
+                <button type="button" class="icon-btn ${isCmp ? "active-cmp" : ""}" data-cmp="${esc(v.vin)}" title="${isCmp ? "Remove from Compare" : "Add to Compare (max 4)"}">⚖</button>
+              </div>
+              <div class="media-bot-left">
+                ${v.price_drop_amount > 0 ? `<span class="overlay-badge badge-drop">↓ -${fmt$(v.price_drop_amount)}</span>` : ""}
+                ${v.cpo ? `<span class="overlay-badge badge-cpo">CPO</span>` : ""}
+                ${v.one_owner ? `<span class="overlay-badge badge-owner">1-Owner</span>` : ""}
+              </div>
+              <div class="media-bot-right">
+                <span class="overlay-badge badge-photo-type">${photoBadge}</span>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-title-row">
+                <div>
+                  <h3 class="card-title">${esc(v.year)} ${esc(v.make)} ${esc(v.model)} ${esc(v.trim)}</h3>
+                  <div class="card-sub">${esc(v.body)} · ${esc(v.drivetrain)} · ${esc(v.exterior_color || "Exterior N/A")}</div>
+                </div>
+              </div>
+
+              <div class="price-box">
+                <div>
+                  <div class="otd-label">Est. 64086 OTD</div>
+                  <div class="otd-main">${fmt$(otd.total)}</div>
+                </div>
+                <div class="price-detail">
+                  <div>Base: <strong>${fmt$(otd.base)}</strong></div>
+                  <div>Doc: ${fmt$(otd.doc)} · Tax: ${fmt$(otd.tax)}</div>
+                </div>
+              </div>
+
+              <div class="specs-grid">
+                <div class="spec-item"><span>Mileage</span><strong>${fmtNum(v.mileage)} mi</strong></div>
+                <div class="spec-item"><span>City / Hwy</span><strong>${v.mpg_city || "—"}/${v.mpg_hwy || "—"} MPG</strong></div>
+                <div class="spec-item"><span>Distance</span><strong>${v.distance_mi} mi · ${esc(v.state)}</strong></div>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag tag-ok">✓ Dual BSM</span>
+                <span class="tag tag-ok">✓ Android Auto</span>
+                <span class="tag tag-info">${esc(engTxt)}</span>
+                <button type="button" class="tag ${recalls.length === 0 ? "tag-ok" : "tag-warn"}" data-audit="${esc(v.vin)}" style="border:none;font-family:inherit;">
+                  ${recalls.length === 0 ? "✓ 0 Recalls" : `⚠ ${recalls.length} Model Recall${recalls.length > 1 ? "s" : ""}`}
+                </button>
+              </div>
+
+              ${v.notes ? `<p class="card-notes">${esc(v.notes)}</p>` : ""}
+
+              <div class="dealer-line">
+                <span><strong>${esc(v.dealer)}</strong> · ${esc(v.city)}, ${esc(v.state)}</span>
+                <span class="vin-mono">${esc(v.vin)}</span>
+              </div>
+            </div>
+
+            <div class="card-actions">
+              <button type="button" class="card-btn" data-calc="${esc(v.vin)}">🧮 OTD Calc</button>
+              <button type="button" class="card-btn" data-audit="${esc(v.vin)}">🔍 VIN Audit</button>
+              <a class="card-btn accent-btn" href="${esc(v.listing_url)}" target="_blank" rel="noopener noreferrer">Dealer ↗</a>
+            </div>
+          </article>`;
+        }).join("");
+      }
+
+      /* OTD Calculator */
+      function populateCalcSelect() {
+        const sel = document.getElementById("calcVehicleSelect");
+        sel.innerHTML = `<option value="">— Custom Manual Entry —</option>` +
+          VEHICLES.map(v =>
+            `<option value="${esc(v.vin)}">${v.year} ${esc(v.make)} ${esc(v.model)} ${esc(v.trim)} — Base ${fmt$(v.base_price)} (${esc(v.city)}, ${esc(v.state)})</option>`
+          ).join("");
+        const saved = safeGet(STORAGE_KEYS.savedCash, 0);
+        document.getElementById("calcSaved").value = saved;
+        if (state.selectedCalcVin) {
+          sel.value = state.selectedCalcVin;
+          loadVehicleIntoCalc(state.selectedCalcVin);
+        } else {
+          updateCalcOutput();
+        }
+      }
+
+      function loadVehicleIntoCalc(vin) {
+        const v = VEHICLES.find(c => c.vin === vin);
+        state.selectedCalcVin = vin || "";
+        document.getElementById("calcVehicleSelect").value = state.selectedCalcVin;
+        if (!v) {
+          document.getElementById("calcSelectedTitle").textContent = "Custom OTD Estimate";
+          document.getElementById("calcSelectedVin").textContent = "";
+          updateCalcOutput();
+          return;
+        }
+        document.getElementById("calcPrice").value = v.base_price || 0;
+        document.getElementById("calcDoc").value = v.dealer_admin_fee != null ? v.dealer_admin_fee : 550;
+        const needsInsp = (v.otd_breakdown && v.otd_breakdown.needs_inspection) || v.state !== "MO";
+        document.getElementById("calcTitle").value = needsInsp ? "97" : "85";
+        document.getElementById("calcSelectedTitle").textContent = `${v.year} ${v.make} ${v.model} ${v.trim} (${v.dealer})`;
+        document.getElementById("calcSelectedVin").textContent = v.vin;
+        updateCalcOutput();
+      }
+
+      function updateCalcOutput() {
+        const price = Math.max(0, Number(document.getElementById("calcPrice").value) || 0);
+        const trade = Math.max(0, Number(document.getElementById("calcTrade").value) || 0);
+        const taxPct = Math.max(0, Number(document.getElementById("calcTaxRate").value) || 0);
+        const doc = Math.max(0, Number(document.getElementById("calcDoc").value) || 0);
+        const title = Math.max(0, Number(document.getElementById("calcTitle").value) || 85);
+        const saved = Math.max(0, Number(document.getElementById("calcSaved").value) || 0);
+        safeSet(STORAGE_KEYS.savedCash, saved);
+
+        const taxable = Math.max(0, price - trade);
+        const taxAmt = Math.round(taxable * (taxPct / 100));
+        const netVehicle = Math.max(0, price - trade);
+        const total = netVehicle + doc + taxAmt + title;
+        const dealerCheck = netVehicle + doc;
+        const dmvCheck = taxAmt + title;
+
+        document.getElementById("outBase").textContent = fmt$(price);
+        document.getElementById("outTradeRow").style.display = trade > 0 ? "flex" : "none";
+        document.getElementById("outTrade").textContent = `-${fmt$(trade)}`;
+        document.getElementById("outDoc").textContent = fmt$(doc);
+        document.getElementById("outTaxPct").textContent = String(taxPct);
+        document.getElementById("outTax").textContent = fmt$(taxAmt);
+        document.getElementById("outTaxBasis").textContent = `${taxPct}% × ${fmt$(taxable)} net taxable price · paid at MO DMV within 30 days`;
+        document.getElementById("outTitle").textContent = fmt$(title);
+        document.getElementById("outTitleSub").textContent = title >= 97
+          ? "$85 MO title/plates + $12 MO safety or KS→MO ID/OD inspection"
+          : "$85 MO title & plates (MO-titled vehicle <10 yrs / <150k mi)";
+        document.getElementById("outTotal").textContent = fmt$(total);
+
+        const mos = monthsToMay2027();
+        const remaining = Math.max(0, total - saved);
+        const perMonth = Math.ceil(remaining / mos);
+        const perBiweek = Math.ceil(remaining / (mos * 2.166));
+        document.getElementById("outSavingsBox").innerHTML =
+          `<div><strong>Cash Split:</strong> ${fmt$(dealerCheck)} at dealer + ${fmt$(dmvCheck)} at Lee's Summit DMV</div>` +
+          `<div style="margin-top:4px;"><strong>May 2027 Plan (${mos} mos left):</strong> ` +
+          `${remaining === 0 ? "Fully funded! 🎉" : `Save <strong>${fmt$(perMonth)}/mo</strong> (~${fmt$(perBiweek)}/biweekly) to cover remaining ${fmt$(remaining)}.`}</div>`;
+      }
+
+      /* Comparison Table */
+      function renderCompare() {
+        const wrap = document.getElementById("compareContainer");
+        const tray = document.getElementById("compareTray");
+        const cars = state.compare.map(vin => VEHICLES.find(v => v.vin === vin)).filter(Boolean);
+
+        tray.classList.toggle("visible", cars.length > 0);
+        document.getElementById("trayText").textContent = `${cars.length} car${cars.length === 1 ? "" : "s"} in compare`;
+        document.getElementById("navCmpCount").textContent = String(cars.length);
+
+        if (!cars.length) {
+          wrap.innerHTML = `<div class="empty-state">
+            Click <strong>⚖</strong> on any 2–4 vehicle cards above (or click <em>Load Shortlist into Compare</em>) to compare them side by side.
+          </div>`;
+          return;
+        }
+
+        const otds = cars.map(c => getVehicleOtd(c).total);
+        const minOtd = Math.min(...otds);
+        const minMiles = Math.min(...cars.map(c => c.mileage || 999999));
+        const maxMpg = Math.max(...cars.map(c => c.mpg_hwy || 0));
+        const maxScore = Math.max(...cars.map(c => c.value_score || 0));
+        const minRecalls = Math.min(...cars.map(c => (c.nhtsa_recalls || []).length));
+        const minDist = Math.min(...cars.map(c => c.distance_mi || 999));
+
+        const rows = [
+          {
+            label: "Vehicle",
+            render: c => `<img class="cmp-thumb" src="${esc(c.photo)}" alt="${esc(c.model)}" />
+              <strong>${c.year} ${esc(c.make)} ${esc(c.model)} ${esc(c.trim)}</strong><br/>
+              <span class="vin-mono">${esc(c.vin)}</span><br/>
+              <button type="button" class="mini-btn" style="margin-top:6px;" data-cmp="${esc(c.vin)}">Remove</button>`
+          },
+          {
+            label: "Est. 64086 OTD",
+            render: c => `<strong>${fmt$(getVehicleOtd(c).total)}</strong>`,
+            best: c => getVehicleOtd(c).total === minOtd
+          },
+          {
+            label: "Value Score",
+            render: c => `${c.value_score || 80} / 100`,
+            best: c => (c.value_score || 0) === maxScore
+          },
+          {
+            label: "Base + Doc Fee",
+            render: c => `${fmt$(c.base_price)} + ${fmt$(getVehicleOtd(c).doc)} doc`
+          },
+          {
+            label: "Mileage",
+            render: c => `${fmtNum(c.mileage)} mi`,
+            best: c => c.mileage === minMiles
+          },
+          {
+            label: "Drivetrain & Body",
+            render: c => `${esc(c.drivetrain)} · ${esc(c.body)}`
+          },
+          {
+            label: "MPG (City / Hwy)",
+            render: c => `${c.mpg_city || "—"} / ${c.mpg_hwy || "—"} MPG`,
+            best: c => (c.mpg_hwy || 0) === maxMpg && maxMpg > 0
+          },
+          {
+            label: "NHTSA Engine",
+            render: c => {
+              const d = c.nhtsa_decode || {};
+              return d.engine_l ? `${Number(d.engine_l).toFixed(1)}L ${d.cylinders || 4}-cyl · Turbo: ${esc(d.turbo || "No")}` : esc(c.engine || "—");
+            }
+          },
+          {
+            label: "IIHS Teen Tier",
+            render: c => esc(c.iihs_tier || "Good Choice")
+          },
+          {
+            label: "NHTSA Recalls",
+            render: c => {
+              const n = (c.nhtsa_recalls || []).length;
+              return `<button type="button" class="mini-btn" data-audit="${esc(c.vin)}">${n === 0 ? "✓ 0 Recalls" : `⚠ ${n} Recall${n > 1 ? "s" : ""}`}</button>`;
+            },
+            best: c => (c.nhtsa_recalls || []).length === minRecalls
+          },
+          {
+            label: "History / CPO",
+            render: c => [c.one_owner ? "1-Owner" : "", c.cpo ? "CPO" : "", c.price_drop_amount > 0 ? `-${fmt$(c.price_drop_amount)} Drop` : ""].filter(Boolean).join(" · ") || "Standard"
+          },
+          {
+            label: "Dealer & Distance",
+            render: c => `${esc(c.dealer)}<br/><span style="color:var(--text-muted)">${esc(c.city)}, ${esc(c.state)} (${c.distance_mi} mi)</span>`,
+            best: c => c.distance_mi === minDist
+          },
+          {
+            label: "Actions",
+            render: c => `<div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button type="button" class="mini-btn" data-calc="${esc(c.vin)}">OTD Calc</button>
+              <a class="mini-btn" href="${esc(c.listing_url)}" target="_blank" rel="noopener noreferrer">Dealer ↗</a>
+            </div>`
+          }
+        ];
+
+        wrap.innerHTML = `<div class="table-wrap"><table class="cmp-table"><tbody>` +
+          rows.map(r => `<tr><th>${r.label}</th>` +
+            cars.map(c => `<td class="${r.best && r.best(c) ? "best-cell" : ""}">${r.render(c)}</td>`).join("") +
+            `</tr>`).join("") +
+          `</tbody></table></div>`;
+      }
+
+      /* NHTSA Audit Modal */
+      function openAuditModal(vin) {
+        const v = VEHICLES.find(c => c.vin === vin);
+        if (!v) return;
+        const d = v.nhtsa_decode || {};
+        const recalls = v.nhtsa_recalls || [];
+        const hist = v.price_history || [];
+
+        document.getElementById("modalTitle").textContent = `${v.year} ${v.make} ${v.model} ${v.trim}`;
+        document.getElementById("modalSub").textContent = `VIN: ${v.vin} · Verified ${d.checked_at || v.last_seen || ""}`;
+
+        const kv = [
+          ["Decoded Year/Make", `${d.year || v.year} ${d.make || v.make}`],
+          ["Decoded Model/Trim", `${d.model || v.model} ${d.trim || ""}`.trim()],
+          ["Body Class", d.body || v.body],
+          ["Drive Type", d.drive || v.drivetrain],
+          ["Engine / Cylinders", d.engine_l ? `${Number(d.engine_l).toFixed(1)}L · ${d.cylinders || "?"} cyl` : (v.engine || "—")],
+          ["Turbocharged", d.turbo || "No"],
+          ["Fuel Type", d.fuel || "Gasoline"],
+          ["Assembly Plant", d.plant || "—"],
+          ["vPIC Safety Flags", [d.bsm_vpic ? `BSM: ${d.bsm_vpic}` : "", d.aeb_vpic ? `AEB: ${d.aeb_vpic}` : ""].filter(Boolean).join(" · ") || "Trim-verified BSM"]
+        ];
+
+        document.getElementById("modalBody").innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
+            <span style="font-size:0.84rem;color:var(--text-muted);">Live NHTSA vPIC VIN Decode &amp; Model-Year Recalls</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="nav-btn" onclick="navigator.clipboard && navigator.clipboard.writeText('${esc(v.vin)}')">📋 Copy VIN</button>
+              <a class="nav-btn primary" href="https://www.nhtsa.gov/recalls?vin=${encodeURIComponent(v.vin)}" target="_blank" rel="noopener noreferrer">Official NHTSA VIN Check ↗</a>
+            </div>
+          </div>
+
+          <div class="kv-grid">
+            ${kv.map(([k, val]) => `<div class="kv-box"><span>${esc(k)}</span><strong>${esc(val || "—")}</strong></div>`).join("")}
+          </div>
+
+          <h4 style="margin:14px 0 8px;font-size:0.95rem;">NHTSA Model-Year Recalls (${recalls.length})</h4>
+          <p style="margin:0 0 10px;font-size:0.78rem;color:var(--text-muted);">Note: Model-year campaigns list all recalls ever issued for the ${v.year} ${esc(v.make)} ${esc(v.model)}; always click <strong>Official NHTSA VIN Check ↗</strong> above to confirm open vs. already-completed remedies for this exact VIN.</p>
+          ${recalls.length === 0
+            ? `<div class="recall-item" style="border-color:var(--green);color:var(--green);"><strong>✓ Zero NHTSA Recalls</strong> recorded for the ${v.year} ${esc(v.make)} ${esc(v.model)}.</div>`
+            : recalls.map(r => `<div class="recall-item">
+                <div class="recall-head">
+                  <strong style="color:var(--amber);">Campaign ${esc(r.campaign)}</strong>
+                  <span style="color:var(--text-dim);">${esc(r.date || "")}</span>
+                </div>
+                <div style="font-weight:700;margin-bottom:4px;">${esc(r.component)}</div>
+                <div style="color:var(--text-muted);margin-bottom:6px;">${esc(r.summary)}</div>
+                ${r.remedy ? `<div style="font-size:0.78rem;"><strong>Remedy:</strong> ${esc(r.remedy)}</div>` : ""}
+              </div>`).join("")}
+
+          <h4 style="margin:18px 0 8px;font-size:0.95rem;">Archived Price History (${hist.length} snapshot${hist.length === 1 ? "" : "s"})</h4>
+          <table class="simple-table">
+            <thead><tr><th>Date</th><th>Base Price</th><th>Dealer Doc</th><th>Selling Price</th></tr></thead>
+            <tbody>
+              ${hist.map(h => `<tr>
+                <td>${esc(h.date)}</td>
+                <td>${fmt$(h.base_price)}</td>
+                <td>${fmt$(h.admin_fee)}</td>
+                <td><strong>${fmt$(h.selling_price)}</strong></td>
+              </tr>`).join("")}
+            </tbody>
+          </table>
+        `;
+        document.getElementById("nhtsaModal").classList.add("open");
+      }
+
+      /* Profile & Runs */
+      function renderProfileAndRuns() {
+        const modelsTbody = document.querySelector("#modelsTable tbody");
+        modelsTbody.innerHTML = (CFG.target_models || []).map(m => `<tr>
+          <td><strong>${esc(m.make)} ${esc(m.model)}</strong></td>
+          <td>${m.years[0]}–${m.years[m.years.length - 1]}</td>
+          <td>${esc(m.qualifying_trims)}</td>
+          <td><span class="tag ${String(m.iihs_tier).includes("Best") ? "tag-ok" : "tag-info"}">${esc(m.iihs_tier)}</span></td>
+        </tr>`).join("");
+
+        document.getElementById("hardSkipsList").innerHTML = (CFG.hard_skips || [])
+          .map(s => `<li>${esc(s)}</li>`).join("");
+
+        const runsTbody = document.querySelector("#runsTable tbody");
+        runsTbody.innerHTML = [...RUNS].reverse().map(r => `<tr>
+          <td style="white-space:nowrap;">${esc(r.date)}</td>
+          <td>${esc(r.summary)}</td>
+          <td>+${r.added || 0}</td>
+          <td>${r.price_drops || 0}</td>
+          <td><strong>${r.total_archived || 0}</strong></td>
+        </tr>`).join("");
+
+        const gen = DATA.generated_at ? new Date(DATA.generated_at).toLocaleString("en-US", {
+          month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"
+        }) : "—";
+        document.getElementById("headerSub").textContent = `Lee's Summit 64086 + Columbia Corridor · Updated ${gen}`;
+        document.getElementById("footerMeta").innerHTML = `Last rebuild: ${esc(gen)} · <a href="https://github.com/${esc(CFG.repo || "Hoveys/kc-car-hunter")}" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a> · <a href="REPORT.md" target="_blank">REPORT.md</a> · <a href="watchlist.csv" download>watchlist.csv</a>`;
+      }
+
+      /* CSV Export */
+      function exportFilteredCsv() {
+        const rows = getFilteredVehicles();
+        const cols = ["vin", "year", "make", "model", "trim", "drivetrain", "mileage", "base_price", "dealer_admin_fee", "est_otd", "mpg_city", "mpg_hwy", "dealer", "city", "state", "distance_mi", "iihs_tier", "listing_url"];
+        const csv = [cols.join(",")].concat(rows.map(r => {
+          const otd = getVehicleOtd(r).total;
+          return cols.map(k => {
+            const val = k === "est_otd" ? otd : (r[k] == null ? "" : r[k]);
+            return `"${String(val).replace(/"/g, '""')}"`;
+          }).join(",");
+        })).join("\n");
+        const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `kc-car-hunter-export-${new Date().toISOString().slice(0, 10)}.csv`;
+        a.click();
+      }
+
+      function renderAll() {
+        const filtered = getFilteredVehicles();
+        renderKPIs(filtered);
+        renderCards(filtered);
+        renderCompare();
+      }
+
+      /* Events */
+      function bindEvents() {
+        document.getElementById("themeToggle").addEventListener("click", () => {
+          const cur = document.documentElement.getAttribute("data-theme") || "dark";
+          applyTheme(cur === "dark" ? "light" : "dark");
+        });
+
+        document.getElementById("searchInput").addEventListener("input", e => {
+          state.search = e.target.value;
+          renderAll();
+        });
+        document.getElementById("otdSlider").addEventListener("input", e => {
+          state.maxOtd = Number(e.target.value);
+          document.getElementById("otdSliderVal").textContent = fmt$(state.maxOtd);
+          renderAll();
+        });
+        document.getElementById("milesSelect").addEventListener("change", e => {
+          state.maxMiles = Number(e.target.value);
+          renderAll();
+        });
+        document.getElementById("corridorSelect").addEventListener("change", e => {
+          state.corridor = e.target.value;
+          renderAll();
+        });
+        document.getElementById("sortSelect").addEventListener("change", e => {
+          state.sort = e.target.value;
+          renderAll();
+        });
+
+        document.getElementById("modelPills").addEventListener("click", e => {
+          const btn = e.target.closest("[data-model]");
+          if (!btn) return;
+          state.model = btn.getAttribute("data-model");
+          renderModelPills();
+          renderAll();
+        });
+
+        document.querySelectorAll("[data-toggle]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const key = btn.getAttribute("data-toggle");
+            state.toggles[key] = !state.toggles[key];
+            btn.classList.toggle("active", state.toggles[key]);
+            renderAll();
+          });
+        });
+
+        document.getElementById("navShortlistBtn").addEventListener("click", () => {
+          state.toggles.shortlist = !state.toggles.shortlist;
+          const chip = document.querySelector('[data-toggle="shortlist"]');
+          if (chip) chip.classList.toggle("active", state.toggles.shortlist);
+          document.getElementById("inventory").scrollIntoView({ behavior: "smooth" });
+          renderAll();
+        });
+
+        document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+          state.search = "";
+          state.model = "ALL";
+          state.corridor = "all";
+          state.maxMiles = 100000;
+          state.sort = "otd_asc";
+          Object.keys(state.toggles).forEach(k => state.toggles[k] = false);
+          document.getElementById("searchInput").value = "";
+          document.getElementById("milesSelect").value = "100000";
+          document.getElementById("corridorSelect").value = "all";
+          document.getElementById("sortSelect").value = "otd_asc";
+          document.querySelectorAll("[data-toggle]").forEach(b => b.classList.remove("active"));
+          initSliderBounds();
+          renderModelPills();
+          renderAll();
+        });
+
+        document.getElementById("docModeExact").addEventListener("click", () => {
+          state.docMode = "exact";
+          document.getElementById("docModeExact").classList.add("active");
+          document.getElementById("docModeStd").classList.remove("active");
+          renderAll();
+        });
+        document.getElementById("docModeStd").addEventListener("click", () => {
+          state.docMode = "std550";
+          document.getElementById("docModeStd").classList.add("active");
+          document.getElementById("docModeExact").classList.remove("active");
+          renderAll();
+        });
+
+        document.getElementById("exportCsvBtn").addEventListener("click", exportFilteredCsv);
+
+        /* Delegated Card + Compare actions */
+        document.body.addEventListener("click", e => {
+          const star = e.target.closest("[data-star]");
+          if (star) {
+            const vin = star.getAttribute("data-star");
+            if (state.shortlist.has(vin)) state.shortlist.delete(vin);
+            else state.shortlist.add(vin);
+            safeSet(STORAGE_KEYS.shortlist, Array.from(state.shortlist));
+            renderAll();
+            return;
+          }
+          const cmp = e.target.closest("[data-cmp]");
+          if (cmp) {
+            const vin = cmp.getAttribute("data-cmp");
+            const idx = state.compare.indexOf(vin);
+            if (idx >= 0) state.compare.splice(idx, 1);
+            else {
+              if (state.compare.length >= 4) state.compare.shift();
+              state.compare.push(vin);
+            }
+            safeSet(STORAGE_KEYS.compare, state.compare);
+            renderAll();
+            return;
+          }
+          const calc = e.target.closest("[data-calc]");
+          if (calc) {
+            loadVehicleIntoCalc(calc.getAttribute("data-calc"));
+            document.getElementById("calculator").scrollIntoView({ behavior: "smooth" });
+            return;
+          }
+          const audit = e.target.closest("[data-audit]");
+          if (audit) {
+            openAuditModal(audit.getAttribute("data-audit"));
+            return;
+          }
+        });
+
+        /* Calculator inputs */
+        document.getElementById("calcVehicleSelect").addEventListener("change", e => loadVehicleIntoCalc(e.target.value));
+        ["calcPrice", "calcTrade", "calcTaxRate", "calcDoc", "calcTitle", "calcSaved"].forEach(id => {
+          document.getElementById(id).addEventListener("input", updateCalcOutput);
+          document.getElementById(id).addEventListener("change", updateCalcOutput);
+        });
+        document.querySelectorAll("[data-tax]").forEach(b => {
+          b.addEventListener("click", () => {
+            document.getElementById("calcTaxRate").value = b.getAttribute("data-tax");
+            document.querySelectorAll("[data-tax]").forEach(x => x.classList.remove("active"));
+            b.classList.add("active");
+            updateCalcOutput();
+          });
+        });
+        document.querySelectorAll("[data-doc]").forEach(b => {
+          b.addEventListener("click", () => {
+            document.getElementById("calcDoc").value = b.getAttribute("data-doc");
+            updateCalcOutput();
+          });
+        });
+        document.getElementById("calcDocExactBtn").addEventListener("click", () => {
+          const v = VEHICLES.find(c => c.vin === state.selectedCalcVin);
+          if (v && v.dealer_admin_fee != null) {
+            document.getElementById("calcDoc").value = v.dealer_admin_fee;
+            updateCalcOutput();
+          }
+        });
+
+        /* Compare controls */
+        document.getElementById("cmpShortlistBtn").addEventListener("click", () => {
+          const list = Array.from(state.shortlist).slice(0, 4);
+          if (list.length) {
+            state.compare = list;
+            safeSet(STORAGE_KEYS.compare, state.compare);
+            renderAll();
+          }
+        });
+        const clearCmp = () => {
+          state.compare = [];
+          safeSet(STORAGE_KEYS.compare, []);
+          renderAll();
+        };
+        document.getElementById("clearCompareBtn").addEventListener("click", clearCmp);
+        document.getElementById("trayClearBtn").addEventListener("click", clearCmp);
+
+        /* Modal close */
+        const closeModal = () => document.getElementById("nhtsaModal").classList.remove("open");
+        document.getElementById("closeModalBtn").addEventListener("click", closeModal);
+        document.getElementById("nhtsaModal").addEventListener("click", e => {
+          if (e.target.id === "nhtsaModal") closeModal();
+        });
+        document.addEventListener("keydown", e => {
+          if (e.key === "Escape") closeModal();
+        });
+      }
+
+      /* Init */
+      initTheme();
+      initSliderBounds();
+      renderModelPills();
+      populateCalcSelect();
+      renderProfileAndRuns();
+      bindEvents();
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
