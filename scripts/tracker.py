@@ -378,7 +378,7 @@ def cmd_batch(batch_path, summary):
             continue
 
         existing = by_vin.get(vin)
-        vpic = (existing or {}).get("nhtsa_decode")
+        vpic = (existing or {}).get("nhtsa_decode") or item.get("nhtsa_decode")
         if not vpic or "error" in vpic:
             print(f"Decoding VIN {vin} via NHTSA vPIC...")
             vpic = nhtsa_decode_vin(vin)
@@ -394,9 +394,14 @@ def cmd_batch(batch_path, summary):
         md = item["model"]
         rkey = (yr, mk, md)
         if rkey not in recall_cache:
-            print(f"Checking NHTSA recalls for {yr} {mk} {md}...")
-            recall_cache[rkey] = nhtsa_recalls(yr, mk, md)
-            time.sleep(0.12)
+            if item.get("nhtsa_recalls") is not None:
+                recall_cache[rkey] = item.get("nhtsa_recalls")
+            elif existing and existing.get("nhtsa_recalls") is not None:
+                recall_cache[rkey] = existing.get("nhtsa_recalls")
+            else:
+                print(f"Checking NHTSA recalls for {yr} {mk} {md}...")
+                recall_cache[rkey] = nhtsa_recalls(yr, mk, md)
+                time.sleep(0.12)
         recalls = recall_cache[rkey]
 
         # Photo download / compression (reuse local photo if already present)
