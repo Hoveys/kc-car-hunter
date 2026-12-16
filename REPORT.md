@@ -1,6 +1,6 @@
-# KC & Columbia Safe Teen Car Hunter — Market Archive Report
+# Milo's Car Hunter — Market Archive Report
 
-- **Last Updated:** 2026-12-16T23:21:33Z
+- **Last Updated:** 2026-12-16T23:25:58Z
 - **Live Dashboard:** https://hoveys.github.io/kc-car-hunter/
 - **Total Unique Cars Archived (Never Deleted):** 29 (29 active)
 - **Price Drops Tracked:** 9

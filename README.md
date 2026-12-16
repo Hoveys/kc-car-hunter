@@ -1,4 +1,4 @@
-# KC Car Hunter
+# Milo's Car Hunter
 
 Live interactive dashboard & permanent market archive for finding a safe, reliable, fuel-efficient first car (target: **May 2027**) within a **~100-mile radius of Lee's Summit, MO (64086)** — covering the KC metro, everything in between along I-70/US-50 (Warrensburg, Sedalia, Harrisonville, Marshall, Boonville, Clinton), Lawrence/Topeka/Ottawa KS, St. Joseph MO, and the **Columbia, MO (65203)** corridor.
 
