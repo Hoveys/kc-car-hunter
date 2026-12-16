@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-KC Car Hunter — Permanent Archive Tracker, Hard-Skip Validator, NHTSA Auditor & Site Data Builder.
+Milo's Car Hunter — Permanent Archive Tracker, Hard-Skip Validator, NHTSA Auditor & Site Data Builder.
 
 Usage:
     python3 scripts/tracker.py batch runs/YYYY-MM-DD.json "Short run summary"
@@ -294,7 +294,7 @@ def rebuild_outputs(inventory, runs, cfg):
     latest_run = runs[-1] if runs else {}
 
     lines = [
-        "# KC & Columbia Safe Teen Car Hunter — Market Archive Report",
+        "# Milo's Car Hunter — Market Archive Report",
         "",
         f"- **Last Updated:** {payload['generated_at']}",
         f"- **Live Dashboard:** {cfg['pages_url']}",

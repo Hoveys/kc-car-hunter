@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KC Car Hunter — Lee's Summit 64086 &amp; Columbia Safe Teen Car Archive</title>
+  <title>Milo's Car Hunter — Lee's Summit 64086 &amp; Columbia Safe Teen Car Archive</title>
   <meta name="description" content="Interactive daily-updated vehicle archive for Lee's Summit MO (64086) & Columbia corridor with 8.6% MO OTD calculator, NHTSA VIN/recall audits, shortlisting, and side-by-side comparison." />
   <style>
     :root {
@@ -455,6 +455,12 @@
       background: rgba(15, 23, 42, 0.8);
       color: #e2e8f0;
     }
+    .badge-new {
+      background: rgba(16, 185, 129, 0.94);
+      color: #ecfdf5;
+      border: 1px solid rgba(110, 231, 183, 0.65);
+      letter-spacing: 0.05em;
+    }
     .badge-photo-type {
       background: rgba(15, 23, 42, 0.72);
       color: #cbd5e1;
@@ -595,6 +601,19 @@
       border-top: 1px dashed var(--border);
       padding-top: 8px;
       margin-top: auto;
+    }
+    .dates-line {
+      font-size: 0.73rem;
+      color: var(--text-dim);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding-top: 4px;
+    }
+    .dates-line strong {
+      color: var(--text-muted);
+      font-weight: 600;
     }
     .vin-mono {
       font-family: var(--font-mono);
@@ -934,9 +953,9 @@
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <div class="brand-icon" aria-hidden="true">KC</div>
+        <div class="brand-icon" aria-hidden="true">MH</div>
         <div>
-          <h1>KC Car Hunter</h1>
+          <h1>Milo's Car Hunter</h1>
           <div class="brand-sub" id="headerSub">Lee's Summit 64086 + Columbia Corridor · May 2027 First Car Archive</div>
         </div>
       </div>
@@ -1023,6 +1042,8 @@
           <select id="sortSelect">
             <option value="otd_asc">Lowest Est. OTD</option>
             <option value="score_desc">Best Value Score</option>
+            <option value="added_desc">Newest Added to Tracker</option>
+            <option value="price_updated_desc">Price Last Updated</option>
             <option value="miles_asc">Lowest Mileage</option>
             <option value="year_desc">Newest Model Year</option>
             <option value="dist_asc">Closest to 64086</option>
@@ -1201,7 +1222,7 @@
     </section>
 
     <footer>
-      <div>KC Car Hunter · Permanent Archive powered by GitHub Pages &amp; NHTSA vPIC / Recalls APIs</div>
+      <div>Milo's Car Hunter · Permanent Archive powered by GitHub Pages &amp; NHTSA vPIC / Recalls APIs</div>
       <div id="footerMeta"></div>
     </footer>
   </main>
@@ -1285,6 +1306,35 @@
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;");
+
+      const LATEST_SWEEP_DATE = (() => {
+        const runDates = RUNS.map(r => r && r.date).filter(Boolean).sort();
+        if (runDates.length) return runDates[runDates.length - 1];
+        const carDates = VEHICLES.map(v => v && v.first_seen).filter(Boolean).sort();
+        return carDates.length ? carDates[carDates.length - 1] : "";
+      })();
+
+      function getPriceUpdatedDate(v) {
+        const hist = (v && Array.isArray(v.price_history)) ? v.price_history : [];
+        const dates = hist.map(h => h && h.date).filter(Boolean).sort();
+        if (dates.length) return dates[dates.length - 1];
+        return (v && (v.last_seen || v.first_seen)) || "";
+      }
+
+      function isNewFromLatestSweep(v) {
+        return Boolean(LATEST_SWEEP_DATE && v && v.first_seen && v.first_seen === LATEST_SWEEP_DATE);
+      }
+
+      function fmtDate(iso) {
+        if (!iso) return "—";
+        const parts = String(iso).slice(0, 10).split("-").map(Number);
+        if (parts.length === 3 && parts.every(n => !Number.isNaN(n))) {
+          return new Date(parts[0], parts[1] - 1, parts[2]).toLocaleDateString("en-US", {
+            month: "short", day: "numeric", year: "numeric"
+          });
+        }
+        return String(iso);
+      }
 
       function getVehicleOtd(v) {
         const taxRate = (CFG.otd_defaults && CFG.otd_defaults.mo_sales_tax_rate) || 0.086;
@@ -1375,6 +1425,11 @@
           const otdB = getVehicleOtd(b).total;
           switch (state.sort) {
             case "score_desc": return (b.value_score || 0) - (a.value_score || 0) || otdA - otdB;
+            case "added_desc": return String(b.first_seen || "").localeCompare(String(a.first_seen || "")) || otdA - otdB;
+            case "price_updated_desc":
+              return getPriceUpdatedDate(b).localeCompare(getPriceUpdatedDate(a))
+                || ((b.price_history || []).length - (a.price_history || []).length)
+                || otdA - otdB;
             case "miles_asc": return (a.mileage || 0) - (b.mileage || 0);
             case "year_desc": return (b.year || 0) - (a.year || 0) || otdA - otdB;
             case "dist_asc": return (a.distance_mi || 999) - (b.distance_mi || 999) || otdA - otdB;
@@ -1436,6 +1491,8 @@
           const recalls = v.nhtsa_recalls || [];
           const isShort = state.shortlist.has(v.vin);
           const isCmp = state.compare.includes(v.vin);
+          const isNew = isNewFromLatestSweep(v);
+          const priceUpdated = getPriceUpdatedDate(v);
           const iihsBest = String(v.iihs_tier || "").toLowerCase().includes("best");
           const vpic = v.nhtsa_decode || {};
           const engTxt = vpic.engine_l
@@ -1448,6 +1505,7 @@
               <img src="${esc(v.photo)}" alt="${esc(v.year + " " + v.make + " " + v.model + " " + v.trim)}" loading="lazy"
                    onerror="this.style.display='none'" />
               <div class="media-top-left">
+                ${isNew ? `<span class="overlay-badge badge-new">NEW</span>` : ""}
                 <span class="overlay-badge badge-score">${v.value_score || 80} Score</span>
                 <span class="overlay-badge ${iihsBest ? "badge-iihs-best" : "badge-iihs-good"}">IIHS ${iihsBest ? "Best" : "Good"}</span>
               </div>
@@ -1504,6 +1562,10 @@
               <div class="dealer-line">
                 <span><strong>${esc(v.dealer)}</strong> · ${esc(v.city)}, ${esc(v.state)}</span>
                 <span class="vin-mono">${esc(v.vin)}</span>
+              </div>
+              <div class="dates-line">
+                <span>Added: <strong>${esc(fmtDate(v.first_seen))}</strong></span>
+                <span>Price Last Updated: <strong>${esc(fmtDate(priceUpdated))}</strong></span>
               </div>
             </div>
 
@@ -1620,7 +1682,7 @@
           {
             label: "Vehicle",
             render: c => `<img class="cmp-thumb" src="${esc(c.photo)}" alt="${esc(c.model)}" />
-              <strong>${c.year} ${esc(c.make)} ${esc(c.model)} ${esc(c.trim)}</strong><br/>
+              <strong>${c.year} ${esc(c.make)} ${esc(c.model)} ${esc(c.trim)}</strong>${isNewFromLatestSweep(c) ? ` <span class="tag tag-ok" style="margin-left:4px;vertical-align:middle;">NEW</span>` : ""}<br/>
               <span class="vin-mono">${esc(c.vin)}</span><br/>
               <button type="button" class="mini-btn" style="margin-top:6px;" data-cmp="${esc(c.vin)}">Remove</button>`
           },
@@ -1676,6 +1738,14 @@
             render: c => [c.one_owner ? "1-Owner" : "", c.cpo ? "CPO" : "", c.price_drop_amount > 0 ? `-${fmt$(c.price_drop_amount)} Drop` : ""].filter(Boolean).join(" · ") || "Standard"
           },
           {
+            label: "Added",
+            render: c => `${esc(fmtDate(c.first_seen))}${isNewFromLatestSweep(c) ? ` <span class="tag tag-ok" style="margin-left:4px;">NEW</span>` : ""}`
+          },
+          {
+            label: "Price Last Updated",
+            render: c => esc(fmtDate(getPriceUpdatedDate(c)))
+          },
+          {
             label: "Dealer & Distance",
             render: c => `${esc(c.dealer)}<br/><span style="color:var(--text-muted)">${esc(c.city)}, ${esc(c.state)} (${c.distance_mi} mi)</span>`,
             best: c => c.distance_mi === minDist
@@ -1703,9 +1773,11 @@
         const d = v.nhtsa_decode || {};
         const recalls = v.nhtsa_recalls || [];
         const hist = v.price_history || [];
+        const isNew = isNewFromLatestSweep(v);
+        const priceUpdated = getPriceUpdatedDate(v);
 
-        document.getElementById("modalTitle").textContent = `${v.year} ${v.make} ${v.model} ${v.trim}`;
-        document.getElementById("modalSub").textContent = `VIN: ${v.vin} · Verified ${d.checked_at || v.last_seen || ""}`;
+        document.getElementById("modalTitle").innerHTML = `${esc(v.year)} ${esc(v.make)} ${esc(v.model)} ${esc(v.trim)}${isNew ? ` <span class="tag tag-ok" style="margin-left:6px;vertical-align:middle;">NEW</span>` : ""}`;
+        document.getElementById("modalSub").textContent = `VIN: ${v.vin} · Added ${fmtDate(v.first_seen)} · Price Last Updated ${fmtDate(priceUpdated)}`;
 
         const kv = [
           ["Decoded Year/Make", `${d.year || v.year} ${d.make || v.make}`],
@@ -1716,7 +1788,10 @@
           ["Turbocharged", d.turbo || "No"],
           ["Fuel Type", d.fuel || "Gasoline"],
           ["Assembly Plant", d.plant || "—"],
-          ["vPIC Safety Flags", [d.bsm_vpic ? `BSM: ${d.bsm_vpic}` : "", d.aeb_vpic ? `AEB: ${d.aeb_vpic}` : ""].filter(Boolean).join(" · ") || "Trim-verified BSM"]
+          ["vPIC Safety Flags", [d.bsm_vpic ? `BSM: ${d.bsm_vpic}` : "", d.aeb_vpic ? `AEB: ${d.aeb_vpic}` : ""].filter(Boolean).join(" · ") || "Trim-verified BSM"],
+          ["Added", fmtDate(v.first_seen)],
+          ["Price Last Updated", fmtDate(priceUpdated)],
+          ["Last Checked", fmtDate(v.last_seen || d.checked_at)]
         ];
 
         document.getElementById("modalBody").innerHTML = `
@@ -1751,7 +1826,7 @@
             <thead><tr><th>Date</th><th>Base Price</th><th>Dealer Doc</th><th>Selling Price</th></tr></thead>
             <tbody>
               ${hist.map(h => `<tr>
-                <td>${esc(h.date)}</td>
+                <td>${esc(fmtDate(h.date))}</td>
                 <td>${fmt$(h.base_price)}</td>
                 <td>${fmt$(h.admin_fee)}</td>
                 <td><strong>${fmt$(h.selling_price)}</strong></td>
@@ -1794,18 +1869,18 @@
       /* CSV Export */
       function exportFilteredCsv() {
         const rows = getFilteredVehicles();
-        const cols = ["vin", "year", "make", "model", "trim", "drivetrain", "mileage", "base_price", "dealer_admin_fee", "est_otd", "mpg_city", "mpg_hwy", "dealer", "city", "state", "distance_mi", "iihs_tier", "listing_url"];
+        const cols = ["vin", "year", "make", "model", "trim", "drivetrain", "mileage", "base_price", "dealer_admin_fee", "est_otd", "mpg_city", "mpg_hwy", "dealer", "city", "state", "distance_mi", "iihs_tier", "first_seen", "price_last_updated", "listing_url"];
         const csv = [cols.join(",")].concat(rows.map(r => {
           const otd = getVehicleOtd(r).total;
           return cols.map(k => {
-            const val = k === "est_otd" ? otd : (r[k] == null ? "" : r[k]);
+            const val = k === "est_otd" ? otd : (k === "price_last_updated" ? getPriceUpdatedDate(r) : (r[k] == null ? "" : r[k]));
             return `"${String(val).replace(/"/g, '""')}"`;
           }).join(",");
         })).join("\n");
         const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
-        a.download = `kc-car-hunter-export-${new Date().toISOString().slice(0, 10)}.csv`;
+        a.download = `milos-car-hunter-export-${new Date().toISOString().slice(0, 10)}.csv`;
         a.click();
       }
 
