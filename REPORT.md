@@ -1,7 +1,7 @@
 # Milo's Car Hunter — Market Archive Report
 
-- **Last Updated:** 2026-12-17T14:06:09Z
-- **Live Dashboard:** https://hoveys.github.io/kc-car-hunter/
+- **Last Updated:** 2026-12-17T21:02:18Z
+- **Live Dashboard:** https://cars.oveys.site/
 - **Total Unique Cars Archived (Never Deleted):** 39 (39 active)
 - **Price Drops Tracked:** 11
 - **Latest Sweep:** 2026-12-17 — Daily 8:00 AM CT KC + Columbia sweep

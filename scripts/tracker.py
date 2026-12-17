@@ -11,6 +11,7 @@ import csv
 import datetime
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.error
@@ -502,9 +503,26 @@ def cmd_batch(batch_path, summary):
     })
 
     rebuild_outputs(inventory, runs, cfg)
+    ensure_git_push_settings()
     print(f"\nBatch complete: +{added} added, {updated} updated, {price_drops} price drops, {len(skipped)} skipped. Total archived: {len(inventory)}")
     for vin, why in skipped:
         print(f"  SKIPPED {vin}: {why}")
+
+
+def ensure_git_push_settings():
+    """Set repo-local HTTP/1.1 and postBuffer so git push handles photo commits reliably."""
+    if not os.path.isdir(os.path.join(ROOT, ".git")):
+        return
+    for key, val in [("http.version", "HTTP/1.1"), ("http.postBuffer", "524288000")]:
+        try:
+            subprocess.run(
+                ["git", "-C", ROOT, "config", "--local", key, val],
+                check=False,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+        except Exception:
+            pass
 
 
 def cmd_rebuild():
@@ -512,6 +530,7 @@ def cmd_rebuild():
     inventory = load_json(INVENTORY_PATH, [])
     runs = load_json(RUNS_PATH, [])
     rebuild_outputs(inventory, runs, cfg)
+    ensure_git_push_settings()
     print(f"Rebuilt outputs for {len(inventory)} archived vehicles across {len(runs)} runs.")
 
 
