@@ -1031,13 +1031,16 @@
         <div class="field">
           <label for="corridorSelect">Corridor</label>
           <select id="corridorSelect">
-            <option value="all">All Corridors (~100+ mi)</option>
+            <option value="all">All Markets (Core + Springfield + Stretch)</option>
+            <option value="core_only">Core Only (≤125 mi — Exclude Stretch)</option>
             <option value="Lee's Summit / South KC">Lee's Summit / South KC</option>
             <option value="KC Metro">KC Metro (MO &amp; KS)</option>
             <option value="I-70 / Mid-MO">I-70 / US-50 Mid-MO (Warrensburg, Sedalia, Boonville)</option>
             <option value="South / I-49 Corridor">South / I-49 (Nevada, Butler, Harrisonville, Clinton)</option>
             <option value="KS / North MO">KS / North MO (Lawrence, Topeka, St. Joseph, Ottawa)</option>
-            <option value="Columbia Corridor">Columbia Corridor</option>
+            <option value="Columbia Corridor">Columbia Corridor (Columbia, Jefferson City, Fulton)</option>
+            <option value="Springfield / Joplin">Springfield / Joplin MO (~150–165 mi)</option>
+            <option value="Stretch Markets">Stretch Markets (St. Louis, Omaha, Des Moines, Wichita)</option>
           </select>
         </div>
         <div class="field">
@@ -1407,7 +1410,11 @@
           if (otd > state.maxOtd) return false;
           if ((v.mileage || 0) > state.maxMiles) return false;
           if (state.model !== "ALL" && `${v.make} ${v.model}` !== state.model) return false;
-          if (state.corridor !== "all" && v.corridor !== state.corridor) return false;
+          if (state.corridor === "core_only") {
+            if (v.corridor === "Stretch Markets" || v.corridor === "Springfield / Joplin" || (v.distance_mi || 0) > 130) return false;
+          } else if (state.corridor !== "all" && v.corridor !== state.corridor) {
+            return false;
+          }
           if (state.toggles.shortlist && !state.shortlist.has(v.vin)) return false;
           if (state.toggles.zero_recalls && (v.nhtsa_recalls || []).length !== 0) return false;
           if (state.toggles.price_drop && !(v.price_drop_amount > 0)) return false;
@@ -1865,7 +1872,7 @@
         const gen = DATA.generated_at ? new Date(DATA.generated_at).toLocaleString("en-US", {
           month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"
         }) : "—";
-        document.getElementById("headerSub").textContent = `Lee's Summit 64086 (~100 mi Radius + Columbia) · Updated ${gen}`;
+        document.getElementById("headerSub").textContent = `Lee's Summit 64086 (~100 mi + Columbia, Springfield & Stretch Markets) · Updated ${gen}`;
         document.getElementById("footerMeta").innerHTML = `Last rebuild: ${esc(gen)} · <a href="https://github.com/${esc(CFG.repo || "Hoveys/kc-car-hunter")}" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a> · <a href="REPORT.md" target="_blank">REPORT.md</a> · <a href="watchlist.csv" download>watchlist.csv</a>`;
       }
 

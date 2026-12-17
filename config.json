@@ -14,15 +14,18 @@
     "corridor_city": "Columbia, MO",
     "corridor_zip": "65203",
     "corridor_radius_miles": 125,
+    "stretch_radius_miles": 250,
     "covered_markets": [
       "Lee's Summit / South KC (Belton, Raymore, Harrisonville, Grandview, Blue Springs, Independence, Grain Valley, Oak Grove, Pleasant Hill)",
       "KC Metro MO & KS (Kansas City MO/KS, Overland Park, Olathe, Shawnee, Lenexa, Liberty, Gladstone, Leavenworth, Kearney, Excelsior Springs, Paola)",
       "I-70 / US-50 Mid-MO (Warrensburg, Sedalia, Odessa, Higginsville, Marshall, Boonville, Lexington, Richmond)",
       "South / I-49 Corridor (Harrisonville, Butler, Nevada MO, Clinton MO, El Dorado Springs, Fort Scott KS, Adrian)",
       "KS & North MO ~100-mi Ring (Lawrence KS, Topeka KS, Ottawa KS, St. Joseph MO, Atchison KS, Cameron MO, Chillicothe MO)",
-      "Columbia Corridor (Columbia MO 65202/65203, Fulton, Jefferson City)"
+      "Columbia Corridor (Columbia MO 65202/65203, Fulton, Jefferson City)",
+      "Springfield / Joplin MO (~150-165 mi S on MO-13 / I-49: Springfield, Nixa, Ozark, Republic, Joplin, Bolivar)",
+      "Stretch Markets (~185-250 mi — standout deals beating local OTD by $1,500+ or scarce sub-$23k Toyotas/Hondas/Subarus: St. Louis Metro MO, Omaha NE, Des Moines IA, Wichita KS)"
     ],
-    "search_scope_note": "Search the entire ~100-mile radius around Lee's Summit 64086 in all directions (not just 64086 and 65203), explicitly including Sedalia MO and everything in between along I-70/US-50 (Warrensburg, Sedalia, Odessa, Higginsville, Marshall, Boonville), south down I-49 around Nevada MO (Harrisonville, Butler, Nevada, Clinton, El Dorado Springs, Fort Scott KS), west/north (Lawrence/Topeka/Ottawa KS, St. Joseph/Liberty/Cameron MO), plus the Columbia MO corridor."
+    "search_scope_note": "Search the entire ~100-mile radius around Lee's Summit 64086 in all directions (explicitly including Warrensburg, Sedalia, Nevada, Butler, Lawrence, Topeka, St. Joseph) plus the Columbia/Jefferson City corridor (~125 mi), Springfield/Joplin MO (~150-165 mi, corridor='Springfield / Joplin'), and Stretch Markets (St. Louis Metro MO, Omaha NE, Des Moines IA, Wichita KS, corridor='Stretch Markets') specifically for standout values beating local OTD by $1,500+ or scarce sub-$23k Toyotas, Hondas, Mazdas, and Subarus."
   },
   "goal": {
     "target_date": "2027-05-01",
