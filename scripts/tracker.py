@@ -534,9 +534,40 @@ def cmd_rebuild():
     print(f"Rebuilt outputs for {len(inventory)} archived vehicles across {len(runs)} runs.")
 
 
+def cmd_push(remote="origin", branch="main"):
+    """Push commits to GitHub using $KC_CAR_HUNTER_GH_TOKEN if set, else default git auth."""
+    ensure_git_push_settings()
+    cmd = [
+        "git",
+        "-C",
+        ROOT,
+        "-c",
+        "http.version=HTTP/1.1",
+        "-c",
+        "http.postBuffer=524288000",
+    ]
+    if os.environ.get("KC_CAR_HUNTER_GH_TOKEN"):
+        helper = (
+            '!f() { [ "$1" = get ] && '
+            'printf "username=x-access-token\\npassword=%s\\n" "$KC_CAR_HUNTER_GH_TOKEN"; }; f'
+        )
+        cmd += [
+            "-c",
+            "credential.https://github.com.helper=",
+            "-c",
+            f"credential.https://github.com.helper={helper}",
+        ]
+        print("Pushing to GitHub using saved KC_CAR_HUNTER_GH_TOKEN credential...")
+    else:
+        print("Pushing to GitHub using default git credentials...")
+    cmd += ["push", remote, branch]
+    res = subprocess.run(cmd, check=False)
+    sys.exit(res.returncode)
+
+
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("Usage: tracker.py batch <run.json> <summary> | rebuild")
+        print("Usage: tracker.py batch <run.json> <summary> | rebuild | push [remote] [branch]")
         sys.exit(1)
     cmd = sys.argv[1]
     if cmd == "batch":
@@ -546,6 +577,10 @@ if __name__ == "__main__":
         cmd_batch(sys.argv[2], sys.argv[3])
     elif cmd == "rebuild":
         cmd_rebuild()
+    elif cmd == "push":
+        remote = sys.argv[2] if len(sys.argv) > 2 else "origin"
+        branch = sys.argv[3] if len(sys.argv) > 3 else "main"
+        cmd_push(remote, branch)
     else:
         print(f"Unknown command: {cmd}")
         sys.exit(1)

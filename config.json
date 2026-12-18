@@ -4,8 +4,8 @@
   "repo": "Hoveys/kc-car-hunter",
   "pages_url": "https://cars.oveys.site/",
   "publishing": {
-    "git_push_command": "git -c http.postBuffer=524288000 -c http.version=HTTP/1.1 push origin main",
-    "note": "Always push using HTTP/1.1 and a 500MB postBuffer (tracker.py also sets these in .git/config automatically) to prevent HTTP/2 RPC 403 disconnects when pushing new photo JPEGs."
+    "git_push_command": "python3 scripts/tracker.py push",
+    "note": "Uses HTTP/1.1, a 500MB postBuffer, and automatically authenticates with $KC_CAR_HUNTER_GH_TOKEN when set so unattended scheduled sweeps push cleanly without HTTP 403/HTTP2 errors."
   },
   "area": {
     "home_city": "Lee's Summit, MO",
