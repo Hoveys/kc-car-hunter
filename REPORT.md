@@ -1,20 +1,20 @@
 # Milo's Car Hunter — Market Archive Report
 
-- **Last Updated:** 2026-12-17T21:08:15Z
+- **Last Updated:** 2026-12-18T14:10:00Z
 - **Live Dashboard:** https://cars.oveys.site/
-- **Total Unique Cars Archived (Never Deleted):** 39 (39 active)
+- **Total Unique Cars Archived (Never Deleted):** 45 (45 active)
 - **Price Drops Tracked:** 11
-- **Latest Sweep:** 2026-12-17 — Daily 8:00 AM CT KC + Columbia sweep
+- **Latest Sweep:** 2026-12-18 — Daily 8:00 AM CT KC + Columbia sweep
 
 ## Top 5 Value Picks (Est. Lee's Summit 64086 OTD)
 
 | Score | Vehicle | Miles | Base Price | Dealer Fee | Est. 64086 OTD | Recalls | Dealer & City |
 |---:|---|---:|---:|---:|---:|---:|---|
+| **97** | [2025 Nissan Sentra SV Sedan](https://www.joemachensnissan.com/inventory/used-2025-nissan-sentra-sv-fwd-4d-sedan-3n1ab8cv8sy299902/) | 48,067 | $17,599 | $587 | **$19,785** | 0 | Joe Machens Nissan (Columbia, MO) |
 | **95** | [2024 Nissan Sentra SV Sedan](https://www.joemachensnissan.com/inventory/used-2024-nissan-sentra-sv-fwd-4d-sedan-3n1ab8cv4ry227587/) | 50,018 | $17,499 | $587 | **$19,676** | 0 | Joe Machens Nissan (Columbia, MO) |
 | **95** | [2025 Mazda Mazda3 2.5 S Select Sport Sedan](https://www.mazdaofcomo.com/viewdetails/used/3mzbpabm0sm456457/2025-mazda-mazda3-sedan-4dr-car) | 53,397 | $19,413 | $587 | **$21,755** | 0 | Mazda of Columbia / Joe Machens (Columbia, MO) |
+| **95** | [2025 Mazda Mazda3 2.5 S Select Sport](https://www.bobsightford.com/used/Mazda/2025-Mazda-Mazda3-lee-s-summit-mo-b873a469ac183a54b38bfd6f228cb619.htm) | 46,081 | $20,140 | $620 | **$22,577** | 0 | Bob Sight Ford (Lee's Summit, MO) |
 | **93** | [2024 Nissan Sentra SV](https://www.maxfordnevada.com/used/Nissan/2024-Nissan-Sentra-5c07b0c7ac18027767d8c26327ea7d57.htm) | 56,781 | $16,913 | $580 | **$19,033** | 3 | Max Ford of Nevada (Nevada, MO) |
-| **92** | [2025 Nissan Altima 2.5 SV (Non-Turbo)](https://www.cabledahmerkia.com/used-Lees+Summit-2025-Nissan-Altima-SV-1N4BL4DV7SN349973) | 56,746 | $17,595 | $550 | **$19,743** | 0 | Cable Dahmer Kia of Lee's Summit (Lee's Summit, MO) |
-| **92** | [2024 Mazda Mazda3 2.5 S Select Sport Sedan](https://www.joemachenstoyota.com/auto/used-2024-mazda-mazda3-sedan-25-s-select-sport/127398352/) | 59,723 | $18,104 | $587 | **$20,333** | 1 | Joe Machens Toyota / Mazda of Columbia (Columbia, MO) |
 
 ## Lowest Out-The-Door Prices (Lee's Summit 64086)
 
@@ -23,8 +23,8 @@
 | 2024 Nissan Altima 2.5 SV (Non-Turbo) | 79,521 | **$17,972** | 27/39 | Good Choice | `1N4BL4DV7RN327188` |
 | 2024 Nissan Sentra SV | 56,781 | **$19,033** | 30/40 | Good Choice | `3N1AB8CV1RY304058` |
 | 2021 Nissan Sentra SV | 66,825 | **$19,037** | 29/39 | Good Choice | `3N1AB8CVXMY210592` |
+| 2024 Nissan Sentra SV Sedan | 62,401 | **$19,124** | 30/40 | Good Choice | `3N1AB8CV7RY330695` |
 | 2024 Nissan Sentra SV | 53,624 | **$19,460** | 30/40 | Good Choice | `3N1AB8CV3RY319550` |
-| 2024 Nissan Sentra SV Sedan | 50,018 | **$19,676** | 30/40 | Good Choice | `3N1AB8CV4RY227587` |
 
 ## Tracked Price Drops & Dealer Discounts
 
@@ -40,16 +40,19 @@
 - **2024 Subaru Forester Limited AWD (Nav + Harman Kardon + RAB)** (`JF2SKALC5RH509600`) — **-$5,160** drop -> Est. OTD **$32,990** (Max Ford of Butler, Butler, MO)
 - **2024 Toyota Camry Hybrid XLE (Driver Assist + Cold Weather)** (`4T1F31AKXRU064362`) — **-$3,574** drop -> Est. OTD **$33,050** (McCarthy Chevrolet Lee's Summit, Lee's Summit, MO)
 
-## Full Archive (39 Vehicles)
+## Full Archive (45 Vehicles)
 
 | Year | Make / Model / Trim | Miles | Est. OTD | Recalls | City | VIN |
 |---:|---|---:|---:|---:|---|---|
 | 2024 | Nissan Altima 2.5 SV (Non-Turbo) | 79,521 | $17,972 | 0 | Lee's Summit, MO | `1N4BL4DV7RN327188` |
 | 2024 | Nissan Sentra SV | 56,781 | $19,033 | 3 | Nevada, MO | `3N1AB8CV1RY304058` |
 | 2021 | Nissan Sentra SV | 66,825 | $19,037 | 3 | Lee's Summit, MO | `3N1AB8CVXMY210592` |
+| 2024 | Nissan Sentra SV Sedan | 62,401 | $19,124 | 0 | Columbia, MO | `3N1AB8CV7RY330695` |
 | 2024 | Nissan Sentra SV | 53,624 | $19,460 | 3 | Columbia, MO | `3N1AB8CV3RY319550` |
+| 2024 | Nissan Altima 2.5 SR (Non-Turbo) | 60,804 | $19,574 | 0 | Columbia, MO | `1N4BL4CV1RN382236` |
 | 2024 | Nissan Sentra SV Sedan | 50,018 | $19,676 | 0 | Columbia, MO | `3N1AB8CV4RY227587` |
 | 2025 | Nissan Altima 2.5 SV (Non-Turbo) | 56,746 | $19,743 | 0 | Lee's Summit, MO | `1N4BL4DV7SN349973` |
+| 2025 | Nissan Sentra SV Sedan | 48,067 | $19,785 | 0 | Columbia, MO | `3N1AB8CV8SY299902` |
 | 2024 | Mazda Mazda3 2.5 S Select Sport Sedan | 59,723 | $20,333 | 1 | Columbia, MO | `3MZBPABM3RM426072` |
 | 2024 | Nissan Sentra SV | 59,721 | $20,341 | 3 | Warrensburg, MO | `3N1AB8CVXRY316113` |
 | 2024 | Nissan Altima 2.5 SV (Non-Turbo) | 48,927 | $20,489 | 1 | Olathe, KS | `1N4BL4DV7RN433074` |
@@ -59,6 +62,7 @@
 | 2024 | Nissan Sentra SV | 58,426 | $21,144 | 3 | Nevada, MO | `3N1AB8CV4RY348720` |
 | 2025 | Mazda Mazda3 2.5 S Select Sport Sedan | 53,397 | $21,755 | 0 | Columbia, MO | `3MZBPABM0SM456457` |
 | 2024 | Mazda CX-30 2.5 S Select Sport AWD | 71,568 | $22,348 | 2 | Warrensburg, MO | `3MVDMBBM8RM661642` |
+| 2025 | Mazda Mazda3 2.5 S Select Sport | 46,081 | $22,577 | 0 | Lee's Summit, MO | `3MZBPABM8SM466699` |
 | 2018 | Honda Accord EX-L 1.5T (HondaTrue Used) | 73,482 | $22,854 | 6 | Overland Park, KS | `1HGCV1F51JA236872` |
 | 2023 | Nissan Altima 2.5 SR (SR Premium Pkg, Non-Turbo) | 35,397 | $22,922 | 0 | Columbia, MO | `1N4BL4CV4PN419566` |
 | 2022 | Mazda CX-30 2.5 S Select Package AWD | 34,594 | $23,122 | 1 | Lee's Summit, MO | `3MVDMBBL6NM415786` |
@@ -67,6 +71,7 @@
 | 2020 | Subaru Forester Limited AWD | 62,432 | $23,511 | 0 | Independence, MO | `JF2SKASC0LH428013` |
 | 2022 | Mazda Mazda3 2.5 S Preferred Sedan | 48,376 | $23,523 | 0 | Lee's Summit, MO | `3MZBPACL9NM314117` |
 | 2023 | Mazda CX-30 2.5 S Select Package AWD | 41,637 | $23,578 | 1 | Lee's Summit, MO | `3MVDMBBM6PM560757` |
+| 2024 | Mazda CX-30 2.5 S Select Sport AWD | 45,962 | $23,736 | 0 | Lee's Summit, MO | `3MVDMBBM4RM694668` |
 | 2021 | Mazda CX-5 Grand Touring AWD (GT Premium Pkg) | 82,350 | $23,828 | 0 | Lee's Summit, MO | `JM3KFBDM2M0468177` |
 | 2024 | Nissan Sentra SR (SR Premium Pkg) | 18,892 | $24,574 | 3 | Topeka, KS | `3N1AB8DVXRY343942` |
 | 2019 | Honda Accord Touring 2.0T | 86,576 | $24,771 | 6 | Overland Park, KS | `1HGCV2F92KA017932` |
@@ -80,6 +85,7 @@
 | 2024 | Honda Civic EX Sedan | 31,204 | $28,284 | 3 | Overland Park, KS | `2HGFE1F79RH302936` |
 | 2024 | Honda Civic Sport Touring Hatchback | 67,921 | $29,347 | 3 | Lee's Summit, MO | `19XFL1H87RE015763` |
 | 2024 | Honda Civic Touring Sedan (HondaTrue CPO) | 26,559 | $30,131 | 3 | Overland Park, KS | `2HGFE1F94RH302974` |
+| 2024 | Subaru Forester Limited AWD | 32,222 | $30,629 | 0 | Kansas City, MO | `JF2SKALC0RH477073` |
 | 2024 | Toyota Camry Hybrid SE (Convenience + BSM Pkg) | 26,537 | $32,199 | 1 | Sedalia, MO | `4T1S31AK0RU072050` |
 | 2024 | Subaru Forester Limited AWD (Nav + Harman Kardon + RAB) | 42,857 | $32,990 | 2 | Butler, MO | `JF2SKALC5RH509600` |
 | 2024 | Toyota Camry Hybrid XLE (Driver Assist + Cold Weather) | 60,628 | $33,050 | 1 | Lee's Summit, MO | `4T1F31AKXRU064362` |
