@@ -510,13 +510,34 @@ def cmd_batch(batch_path, summary):
 
 
 def ensure_git_push_settings():
-    """Set repo-local HTTP/1.1 and postBuffer so git push handles photo commits reliably."""
+    """Set repo-local HTTP/1.1, postBuffer, and env-var credential helper for reliable automated pushes."""
     if not os.path.isdir(os.path.join(ROOT, ".git")):
         return
     for key, val in [("http.version", "HTTP/1.1"), ("http.postBuffer", "524288000")]:
         try:
             subprocess.run(
                 ["git", "-C", ROOT, "config", "--local", key, val],
+                check=False,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+        except Exception:
+            pass
+    if os.environ.get("KC_CAR_HUNTER_GH_TOKEN"):
+        helper_key = "credential.https://github.com.helper"
+        helper = (
+            '!f() { [ "$1" = get ] && [ -n "${KC_CAR_HUNTER_GH_TOKEN:-}" ] && '
+            'printf "username=x-access-token\\npassword=%s\\n" "$KC_CAR_HUNTER_GH_TOKEN"; }; f'
+        )
+        try:
+            subprocess.run(
+                ["git", "-C", ROOT, "config", "--local", "--replace-all", helper_key, ""],
+                check=False,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+            subprocess.run(
+                ["git", "-C", ROOT, "config", "--local", "--add", helper_key, helper],
                 check=False,
                 stdout=subprocess.DEVNULL,
                 stderr=subprocess.DEVNULL,
