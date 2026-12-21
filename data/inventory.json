@@ -1,5 +1,100 @@
 [
   {
+    "vin": "3N1AB61E87L643224",
+    "year": 2007,
+    "make": "Nissan",
+    "model": "Sentra",
+    "trim": "2.0 Sedan",
+    "body": "Sedan",
+    "drivetrain": "FWD",
+    "mileage": 134647,
+    "base_price": 4641,
+    "dealer_admin_fee": 580,
+    "selling_price": 5221,
+    "price_drop_amount": 0,
+    "mpg_city": 29,
+    "mpg_hwy": 36,
+    "exterior_color": "Sonoma Sunset Pearl",
+    "interior_color": "Charcoal",
+    "engine": "2.0L DOHC 16V I4",
+    "transmission": "Xtronic CVT",
+    "dealer": "Max CDJR of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/3N1AB61E87L643224.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxcdjrnevada.com/bargain-inventory/index.htm",
+    "notes": "Right in Nevada, MO (,641 base / ,221 upfront w/ 80 doc fee). Cheapest vehicle in Nevada sweep! 2.0L 4-cylinder with 29/36 MPG, 134,647 miles, sold as-is budget unit with MO inspection.",
+    "nhtsa_decode": {
+      "year": "2007",
+      "make": "NISSAN",
+      "model": "Sentra",
+      "trim": "",
+      "body": "Sedan/Saloon",
+      "drive": "4x2",
+      "engine_l": "3.5",
+      "cylinders": "6",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "AGUASCALIENTES CITY, MEXICO",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "08V311000",
+        "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:MASTER CYLINDER",
+        "summary": "NISSAN IS RECALLING 169,202 MY 2007-2008 SENTRA PASSENGER VEHICLES EQUIPPED ROBERT BOSCH MASTER CYLINDER.  DUE TO THE MACHINING IRREGULARITY BY THE SUPPLIER, THE INTERNAL SEAL GROOVE IN THE BODY OF SOME BRAKE MASTER CYLINDERS MAY ALLOW FOR A GAP IN THE GROOVE CONTACT AREA OF THE SEAL.  THIS MAY RESULT IN BRAKE FLUID SLOWLY LEAKING FROM THE MASTER CYLINDER INTO THE BRAKE BOOSTER ASSEMBLY, CAUSING THE BRAKE WARNING LIGHT TO ILLUMINATE.",
+        "remedy": "DEALERS WILL INSPECT THE MASTER CYLINDER/BRAKE BOOSTER ASSEMBLY AND IF BRAKE FLUID LEAKAGE IS DETECTED, THE MASTER CYLINDER WILL BE REPLACED WITH A NEW ONE FREE OF CHARGE.  THE RECALL BEGAN ON AUGUST 20, 2008.  OWNERS MAY CONTACT NISSAN AT 1-800-647-7261.",
+        "date": "11/07/2008"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 4641,
+        "admin_fee": 580,
+        "selling_price": 5221
+      }
+    ],
+    "est_otd": 5717,
+    "otd_breakdown": {
+      "base_price": 4641,
+      "doc_fee": 580,
+      "mo_tax_86": 399,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 5717
+    },
+    "value_score": 59,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 134,647 >= 100,000",
+      "Hard skip: Pre-2020 Nissan (2007)",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
     "vin": "1G1PE5SB1E7359912",
     "year": 2014,
     "make": "Chevrolet",
@@ -8,10 +103,10 @@
     "body": "Sedan",
     "drivetrain": "FWD",
     "mileage": 199500,
-    "base_price": 5000,
+    "base_price": 4980,
     "dealer_admin_fee": 580,
-    "selling_price": 5580,
-    "price_drop_amount": 0,
+    "selling_price": 5560,
+    "price_drop_amount": 20,
     "mpg_city": 26,
     "mpg_hwy": 38,
     "exterior_color": "Tungsten Metallic",
@@ -32,8 +127,8 @@
     "cpo": false,
     "photo": "photos/1G1PE5SB1E7359912.jpg",
     "photo_type": "representative_match",
-    "listing_url": "https://www.maxcdjrnevada.com/bargain-inventory/index.htm",
-    "notes": "Right in Nevada, MO ($5,000 base / $5,580 upfront w/ $580 doc fee). 26/38 MPG commuter sedan sold as-is budget unit with MO safety inspection. High mileage (199.5k mi) — budget transportation pick.",
+    "listing_url": "https://www.maxcdjrnevada.com/used/Chevrolet/2014-Chevrolet-Cruze-67282bbdac1857f472ee086420716ec8.htm",
+    "notes": "Right in Nevada, MO (,980 base / ,560 upfront w/ 80 doc fee). Price dropped 0 today. 26/38 MPG commuter sedan sold as-is budget unit with MO safety inspection.",
     "nhtsa_decode": {
       "year": "2014",
       "make": "CHEVROLET",
@@ -125,25 +220,31 @@
     ],
     "first_seen": "2026-12-21",
     "last_seen": "2026-12-21",
-    "status": "active",
+    "status": "price_drop",
     "price_history": [
       {
         "date": "2026-12-21",
         "base_price": 5000,
         "admin_fee": 580,
         "selling_price": 5580
+      },
+      {
+        "date": "2026-12-21",
+        "base_price": 4980,
+        "admin_fee": 580,
+        "selling_price": 5560
       }
     ],
-    "est_otd": 6107,
+    "est_otd": 6085,
     "otd_breakdown": {
-      "base_price": 5000,
+      "base_price": 4980,
       "doc_fee": 580,
-      "mo_tax_86": 430,
+      "mo_tax_86": 428,
       "title_reg": 97,
       "needs_inspection": true,
-      "est_otd": 6107
+      "est_otd": 6085
     },
-    "value_score": 69,
+    "value_score": 71,
     "lat": 37.8392,
     "lng": -94.3547,
     "distance_nevada_mi": 1,
@@ -157,6 +258,625 @@
     "is_iihs_target": false
   },
   {
+    "vin": "1FMCU0GX8FUA17372",
+    "year": 2015,
+    "make": "Ford",
+    "model": "Escape",
+    "trim": "SE",
+    "body": "SUV",
+    "drivetrain": "FWD",
+    "mileage": 207210,
+    "base_price": 5935,
+    "dealer_admin_fee": 580,
+    "selling_price": 6515,
+    "price_drop_amount": 0,
+    "mpg_city": 23,
+    "mpg_hwy": 32,
+    "exterior_color": "Ruby Red Tinted Clearcoat",
+    "interior_color": "Medium Light Stone",
+    "engine": "1.6L EcoBoost Turbo I4",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Max Ford of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1FMCU0GX8FUA17372.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxfordnevada.com/bargain-inventory/index.htm",
+    "notes": "Local Nevada, MO compact crossover (,935 base / ,515 upfront w/ 80 doc fee). 1.6L EcoBoost turbo, SE package, power driver seat, SYNC Bluetooth, backup camera. High mileage (207k mi).",
+    "nhtsa_decode": {
+      "year": "2015",
+      "make": "FORD",
+      "model": "Escape",
+      "trim": "SE",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "",
+      "engine_l": "1.6",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "LOUISVILLE, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "17V472000",
+        "component": "SEAT BELTS",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2014 Ford F-150 and E-350, 2014-2015 Ford Escape, and 2015 Lincoln MKC vehicles.  Improperly manufactured bolts may have been used to install certain seats, seatbacks, seatbelt buckles, or seatbelt anchors on these vehicles.",
+        "remedy": "Ford will notify owners, and dealers will replace the affected bolts, free of charge.  Interim notices informing owners of the safety risk were mailed September 8, 2017.  Owners will receive a second notice when remedy parts become available in the fourth quarter of 2017.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 17S17.",
+        "date": "25/07/2017"
+      },
+      {
+        "campaign": "16V643000",
+        "component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH",
+        "summary": "Ford Motor Company (Ford) is recalling certain model year 2012-2015 Ford Focus, 2013-2015 Ford Escape and Ford C-MAX, 2015 Lincoln MKC and Ford Mustang, and 2014-2016 Ford Transit Connect vehicles.  A component within the door latches may break, preventing the doors from latching and/or leading the driver or a passenger to believe a door is securely closed when, in fact, it is not.",
+        "remedy": "Ford will notify owners, and dealers will replace the door latches with an improved part, free of charge.  The recall began on January 27, 2017.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 16S30.",
+        "date": "06/09/2016"
+      },
+      {
+        "campaign": "15V406000",
+        "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+        "summary": "Ford Motor Company (Ford) is recalling certain model year 2014-2015 Ford Escape vehicles manufactured May 19, 2014, to February 6, 2015, and Transit Connect vehicles manufactured May 11, 2014, to July 2, 2015.  Due to a software incompatibility issue, the instrument panel cluster be inoperative including a blank multiple functional display (MFD), and non-functional warning chimes, messages and warning lights.  Specific warning chimes, messages and warning lights.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 101, \"Control and Displays.\"",
+        "remedy": "Ford will notify owners, and dealers will update the instrument panel software, free of charge.  The recall began on August 4, 2015.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 15C03.",
+        "date": "24/06/2015"
+      },
+      {
+        "campaign": "15V436000",
+        "component": "ELECTRICAL SYSTEM:IGNITION",
+        "summary": "Ford Motor Company (Ford) is recalling certain model year 2015 Ford Escape vehicles manufactured April 1, 2014, to June 12, 2015, Ford Focus vehicles manufactured June 17, 2014, to June 12, 2015, and Ford C-Max vehicles manufactured April 22, 2014, to June 12, 2015.  In the affected vehicles, the engine may continue to run after the key or the START/STOP engine button is turned to off.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 114, \"Theft Protection and Rollaway Prevention.\"",
+        "remedy": "Ford will notify owners, and dealers will update the body control module software, free of charge.  The recall began on July 27, 2015.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 15C06.",
+        "date": "08/07/2015"
+      },
+      {
+        "campaign": "20V331000",
+        "component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2011-2014 Fiesta, 2013-2014 Fusion, 2015 Mustang, 2013-2015 Escape and C-Max, 2012-2015 Focus, 2014-2016 Transit Connect, 2013-2014 Lincoln MKZ, and 2015 MKC vehicles.  These vehicles were previously recalled and repaired under recalls 15V-246, 16V-643 or 17V-210, however the repair may not have been completed properly.  A component within the door latches may break making the doors difficult to latch and/or leading the driver or a passenger to believe a door is securely closed when, in fact, it is not.",
+        "remedy": "Ford will notify owners, and dealers will inspect the latch date codes to confirm if the repair was done correctly, and replace the side door latches if necessary, free of charge.  Owners will also have the option to inspect their own vehicle's door latches and enter the date codes into a website to determine if the latches are correct.  Owner notification letters were mailed on July 27, 2020.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 20S30.",
+        "date": "08/06/2020"
+      },
+      {
+        "campaign": "22V254000",
+        "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015 Escape vehicles equipped with 2.0L engines.  The bushing that attaches the shifter cable to the transmission may degrade or detach.",
+        "remedy": "Dealers will replace the under hood shifter bushing and add a protective cap over the shift cable bushing, free of charge.  Owner notification letters were mailed May 27, 2022.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 22S25.",
+        "date": "14/04/2022"
+      },
+      {
+        "campaign": "22V413000",
+        "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:GEAR POSITION INDICATION (PRNDL)",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2013-2019 Escape, 2013-2018 C-Max, 2013-2016 Fusion, 2013-2021 Transit Connect, and  2015-2018 Edge vehicles.  The bushing that attaches the shifter cable to the transmission may degrade or detach.",
+        "remedy": "Dealers will replace the under hood shift bushing and add a protective cap over the shift cable bushing, free of charge.  Interim owner notification letters, informing owners of the safety risk, were mailed July 1, 2022.  Remedy parts are expected to be available in 4th Quarter 2022.  Owner notification letters were mailed October 27, 2022.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 22S43.",
+        "date": "10/06/2022"
+      },
+      {
+        "campaign": "25V695000",
+        "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Flex, 2015 Explorer, Lincoln MKT,  Lincoln MKZ, 2015-2016 C-Max, Escape, Taurus, 2016 Fusion, 2018-2019 Taurus, 2019 Lincoln MKT, Fiesta, and 2020 Mustang vehicles.  The rearview camera may display a distorted,  intermittent, or blank image when the vehicle is in reverse.",
+        "remedy": "Dealers will inspect and replace the rearview camera as necessary, free of charge. This is a phased recall. Interim letters, notifying owners of the safety risk, were mailed October 25, 2025. Owner notification letters for 2020 Mustang vehicles were mailed January 2, 2026. Owner notification letters for all remaining vehicles are expected to be mailed in April 2027. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SA9. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 20, 2025.",
+        "date": "13/10/2025"
+      },
+      {
+        "campaign": "26V011000",
+        "component": "EQUIPMENT:ELECTRICAL:ENGINE BLOCK HEATER",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2013-2018 Focus, 2013-2019 Escape, and 2015-2016 MKC vehicles equipped with a 2.0L engine. The engine block heater may crack and develop a coolant leak, causing it to short circuit when the block heater is plugged in.",
+        "remedy": "Owners are advised not to plug in their block heater until the vehicle is remedied. Dealers will replace the block heater, free of charge. Owners will also have a alternative option to replace engine block heater element with a threaded plug, and remove the block heater electrical cord. Interim letters, notifying owners of the safety risk, were mailed March 6, 2026. Additional letters will be sent once the final remedy is available. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S01. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on January 16, 2026.",
+        "date": "15/01/2026"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 5935,
+        "admin_fee": 580,
+        "selling_price": 6515
+      }
+    ],
+    "est_otd": 7122,
+    "otd_breakdown": {
+      "base_price": 5935,
+      "doc_fee": 580,
+      "mo_tax_86": 510,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 7122
+    },
+    "value_score": 67,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 207,210 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1HGEM22562L107457",
+    "year": 2002,
+    "make": "Honda",
+    "model": "Civic",
+    "trim": "LX Coupe",
+    "body": "Coupe",
+    "drivetrain": "FWD",
+    "mileage": 232125,
+    "base_price": 5941,
+    "dealer_admin_fee": 580,
+    "selling_price": 6521,
+    "price_drop_amount": 0,
+    "mpg_city": 30,
+    "mpg_hwy": 38,
+    "exterior_color": "Silver",
+    "interior_color": "Gray",
+    "engine": "1.7L I4",
+    "transmission": "4-Speed Automatic",
+    "dealer": "Max CDJR of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": false,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1HGEM22562L107457.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxcdjrnevada.com/bargain-inventory/index.htm",
+    "notes": "Nevada, MO affordable coupe (,941 base / ,521 upfront w/ 80 doc fee). Proven 1.7L Honda engine with 30/38 MPG highway economy.",
+    "nhtsa_decode": {
+      "year": "2002",
+      "make": "HONDA",
+      "model": "Civic",
+      "trim": "LX",
+      "body": "Coupe",
+      "drive": "",
+      "engine_l": "1.671480528",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "EAST LIBERTY, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "19V182000",
+        "component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE",
+        "summary": "Honda (American Honda Motor Co.) is recalling specific 2003 Acura 3.2CL, 2013-2016 ILX, 2013-2014 ILX Hybrid, 2003-2006 MDX, 2007-2016 RDX, 2002-2003 3.2TL, 2004-2006, and 2009-2014 TL, 2010-2013 ZDX and 2001-2007 and 2009 Honda Accord, 2001-2005 Civic, 2003-2005 Civic Hybrid, 2001-2005 Civic GX NGV, 2002-2007 and 2010-2011 CR-V, 2003-2011 Element, 2007 Fit, 2002-2004 Odyssey, 2003-2008 Pilot, and 2006-2014 Ridgeline vehicles.  The affected vehicles received a replacement driver air bag inflator as part of a previous Takata inflator recall remedy or a replacement driver air bag module containing the same inflator type as a service part.  Due to a manufacturing error, in the event of a crash necessitating deployment of the driver frontal air bag, these inflators may explode.",
+        "remedy": "Honda will notify owners, and dealers will replace the driver's air bag inflator with an alternate inflator, free of charge.  The recall began April 10, 2019.  Honda owners may contact customer service at 1-888-234-2138.  Honda's number for this recall is O41.  Acura owners may contact customer service at 1-888-234-2138.  Acura's number for this recall is U40.",
+        "date": "06/03/2019"
+      },
+      {
+        "campaign": "19V501000",
+        "component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+        "summary": "Honda (American Honda Motor Co.) is recalling certain 2003-2006 Acura MDX, 2005-2012 RL, 2003-2007 Honda Accord, 2001-2005 Civic, 2003-2005 Civic Hybrid, 2001-2005 Civic GX NGV, 2002-2006 CR-V, 2003-2011 Element, 2007-2008 Fit, 2002-2004 Odyssey, 2003-2008 Pilot, and 2006-2014 Ridgeline vehicles. \r\n\r\nThe vehicles are equipped with passenger frontal air bag inflators assembled as a recall remedy part or replacement service part, that may explode due to propellant degradation occurring after long-term exposure to high absolute humidity, temperature and temperature cycling.",
+        "remedy": "Honda will notify owners, and dealers will replace the passenger frontal airbag inflator, free of charge.  The recall began August 12, 2019.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are E5D and X5C.",
+        "date": "27/06/2019"
+      },
+      {
+        "campaign": "19V499000",
+        "component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE",
+        "summary": "Honda (American Honda Motor Co.) is recalling certain 2003 Acura 3.2CL, 2002-2003 3.2TL, 2003-2006 MDX, 2001-2007 Honda Accord, 2001-2005 Civic, 2003-2005 Civic Hybrid, 2001-2005 Civic GX NGV, 2002-2006 CR-V, 2003-2011 Element, 2002-2004 Odyssey, 2003-2008 Pilot and 2006 Ridgeline vehicles.  \r\n\r\nThese vehicles are equipped with driver frontal air bag inflators assembled as a recall remedy part or replacement service part, that may explode due to propellant degradation occurring after long-term exposure to high absolute humidity, temperature and temperature cycling.",
+        "remedy": "Honda will notify owners, and dealers will replace the driver frontal air bag inflator, free of charge.  The recall began August 12, 2019.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are Q5A and Y58.",
+        "date": "27/06/2019"
+      },
+      {
+        "campaign": "14V700000",
+        "component": "AIR BAGS",
+        "summary": "American Honda Motor Co. (Honda) is recalling certain model year 2001-2005 Honda Civic, 2003-2004 Civic CNG and Element, 2002-2005 CR-V, 2002-2004 Odyssey, 2003-2005 Accord, Pilot, Civic Hybrid, and Acura MDX, 2005 Acura RL and 2006 Honda Ridgeline vehicles originally sold, or ever registered, in geographic locations associated with high absolute humidity.  Specifically, vehicles sold, or ever registered, in Alabama, Florida, Georgia, Hawaii, Louisiana, Mississippi, South Carolina, Texas, Puerto Rico, U.S. Virgin Islands, Saipan, Guam, and American Samoa are addressed by this recall.  Upon deployment of the passenger side frontal air bag, excessive internal pressure may cause the inflator to rupture.",
+        "remedy": "Honda will notify owners, and dealers will replace the passenger side air bag inflator, free of charge.  The recall began January 26, 2015.  Owners may contact Honda customer service at 1-800-999-1009.",
+        "date": "04/11/2014"
+      },
+      {
+        "campaign": "18V268000",
+        "component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+        "summary": "Honda (American Honda Motor Co.) is recalling certain 2003-2012 Honda Accord and Pilot, 2010 Accord Crosstour, 2001-2011 Civic, 2002-2011 CR-V, 2003-2004, 2006-2008 and 2011 Element, 2007 and 2009-2013 Fit, 2010-2012 Insight, 2002-2004 Odyssey, and 2012 Ridgeline vehicles.  The front passenger air bag may have been installed incorrectly during replacement.",
+        "remedy": "Honda will notify owners, and dealers will inspect and, if necessary, replace the passenger frontal air bag module assembly, free of charge.  The recall began June 22, 2018.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are K1P, and M1O.",
+        "date": "26/04/2018"
+      },
+      {
+        "campaign": "15V320000",
+        "component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE",
+        "summary": "Honda (American Honda Motor Co.) is recalling certain model year 2001-2007 Accord, 2001-2005 Civic, 2001-2004 Honda Civic GX, 2003-2005 Honda Civic Hybrid, 2002-2006 CR-V, 2003-2011 Element, 2002-2004 Odyssey, 2003-2008 Pilot, 2006 Ridgeline, 2003 Acura 3.2CL, 2003-2006 Acura MDX, and 2002-2003 Acura 3.2TL vehicles.  The affected vehicles are equipped with a dual-stage driver frontal air bag that may be susceptible to moisture intrusion and other factors, including manufacturing variability that, over time, could cause the inflator to rupture.",
+        "remedy": "Honda will notify owners, and dealers will replace the driver frontal air bag inflator, free of charge.  The recall began on July 1, 2015.  Owners may contact Honda customer service at 1-888-234-2138.  Owners may contact Acura customer service at 1-800-382-2238, select option 4.  Note: Vehicles that have had their driver frontal air bag replaced previously as part of a recall remedy prior to September 12, 2014 need to have their air bag replaced under this recall as well.  Vehicles that, on or after September 12, 2014, received a remedy for a prior driver frontal air bag inflator recall already received an inflator of a different design, and therefore are not included in this recall and do not require additional servicing.  Note: This recall fully supersedes recalls 08V-593, 09V-259, 10V-041, 11V-260, 14V-351 and 15V-153.  Honda's numbers for this recall are JQ9, JR0, JR1, JR2, JR3, JR4, JR5, JR6, JR7, and JR8.",
+        "date": "28/05/2015"
+      },
+      {
+        "campaign": "15V370000",
+        "component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+        "summary": "Honda (American Honda Motor Co.) is recalling certain model year 2001-2005 Honda Civic vehicles manufactured March 21, 2000, to January 20, 2005, 2001-2004 Honda Civic GX vehicles manufactured June 14, 2000, to August 19, 2004, 2003-2005 Honda Civic Hybrid vehicles manufactured February 24, 2002, to January 18, 2005, 2003-2007 Honda Accord vehicles manufactured February 21, 2002, to August 28, 2007, 2002-2004 Honda CR-V vehicles, 2002-2003 Honda Odyssey vehicles manufactured June 19, 2001, to July 12, 2003, 2003 Acura MDX vehicles manufactured September 19, 2002, to June 19, 2003, 2003 Honda Element vehicles manufactured June 25, 2002, to July 31, 2003, and 2003 Honda Pilot vehicles manufactured November 26, 2001, to August 21, 2003.  The affected vehicles have a passenger side frontal air bag that may be susceptible to moisture intrusion which, over time, could cause the inflator to rupture upon its deployment.",
+        "remedy": "Honda will notify owners, and dealers will replace the passenger air bag inflator, free of charge.  The recall began on July 1, 2015.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are JU4, JU5, JU6, and JU7.  Note: Vehicles that have already received a replacement passenger air bag inflator as part of the recall remedy for an earlier campaign such as 14V353 or 14V700 (Honda recall numbers S95, JH6, JH7, JH8, JH9, JJ0, JJ1, JJ2, JJ6, JM5 and JM6) are not included in this recall.  However, this recall does supersede 13V132 and 14V349.  Note: On December 18, 2015 Honda informed NHTSA of an expansion of this recall to include certain model year 2004 Honda CR-V vehicles in addition to additional model year 2003 CR-V vehicles.",
+        "date": "15/06/2015"
+      },
+      {
+        "campaign": "12V136000",
+        "component": "EXTERIOR LIGHTING:HEADLIGHTS:SWITCH",
+        "summary": "HONDA IS RECALLING CERTAIN MODEL YEAR 2002 THROUGH 2004 CR-V; MODEL YEAR 2003 THROUGH 2005 PILOT; AND MODEL YEAR 2002 AND 2003 CIVIC VEHICLES.  IN MARCH 2012, HONDA FILED A DEFECT REPORT TO RECALL CERTAIN MODEL YEAR 2002 THROUGH 2004 CR-V AND CERTAIN MODEL YEAR 2003 PILOT VEHICLES.  IN AUGUST 2012, HONDA INFORMED THE AGENCY THAT IT WAS INCLUDING AN ADDITIONAL 820,789 VEHICLES INCLUDING CERTAIN MODEL YEAR 2004 AND 2005 PILOTS AND MODEL YEAR 2002 AND 2003 CIVICS.  THE TOTAL NUMBER OF VEHICLES BEING RECALLED IS NOW 1,375,217.  DUE TO TENSION FROM THE COMBINATION SWITCH WIRING HARNESS, WEAR ON THE SURFACE OF THE ELECTRICAL TERMINAL CAN OCCUR, YIELDING COPPER OXIDE, WHICH INCREASES ELECTRICAL RESISTANCE.  INCREASED ELECTRICAL RESISTANCE MAY CAUSE THE TERMINAL ENDS TO MELT WITHIN THE WIRING HARNESS CONNECTOR.",
+        "remedy": "HONDA WILL NOTIFY OWNERS, AND DEALERS WILL REPAIR THE LOW BEAM TERMINAL HARNESS OR REPLACE THE LIGHTING SWITCH AS NECESSARY, FREE OF CHARGE.  THE ORIGINAL RECALL BEGAN IN APRIL 2012.  OWNERS OF VEHICLES INVOLVED IN THE SEPTEMBER 2012 EXPANSION WILL BE NOTIFIED IN SEPTEMBER 2012.  OWNERS MAY CONTACT HONDA CUSTOMER SERVICE AT 1-800-999-1009.",
+        "date": "30/03/2012"
+      },
+      {
+        "campaign": "08E050000",
+        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+        "summary": "K2 MOTOR IS RECALLING 1,921 AFTERMARKET HEADLAMPS OF VARIOUS MODELS SOLD FOR USE ON THE ABOVE LISTED VEHICLES.  THESE HEADLAMPS ARE MISSING THE AMBER SIDE REFLEX REFLECTOR WHICH FAILS TO CONFORM WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"",
+        "remedy": "K2 MOTOR WILL NOTIFY OWNERS AND OFFER A FULL REFUND.  THE RECALL BEGAN ON DECEMEBER 17, 2008.  OWNERS MAY CONTACT K2 MOTOR AT 1-909-839-2992.",
+        "date": "11/08/2008"
+      },
+      {
+        "campaign": "07E104000",
+        "component": "VISIBILITY:GLASS, SIDE/REAR",
+        "summary": "CERTAIN CURVED TEMPERED REPLACEMENT GLASS MANUFACTURED BY HANGZHOU SAFETY GLASS LTD AND SUPPLIED TO SAFELITE BY AUTO TEMP INC., IDENTIFIED AS DOT-430, AND SOLD FOR USE ON CERTAIN DOMESTIC AND FOREIGN VEHICLES MAY NOT BREAK INTO SMALL PIECES AS EXPECTED OF TEMPERED GLASS AND FAILS TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 205, \"GLAZING MATERIALS.\"",
+        "remedy": "SAFELITE WILL NOTIFY ITS RETAIL CUSTOMERS AND REPLACE THE GLASS FREE OF CHARGE. RETAIL CUSTOMERS CAN CONTACT SAFELITE TOLL FREE AT 1-888-843-2906. SAFELITE WILL NOTIFY ITS WHOLESALE CUSTOMERS AND REIMBURSE WHOLESALE CUSTOMERS FOR CURRENT INVENTORY AND AT A SPECIFIED RATE FOR REPLACING THEIR CUSTOMER'S GLASS. WHOLESALE CUSTOMERS CAN CONTACT SAFELITE'S WHOLESALE DIVISION, SERVICE AUTOGLASS TOLL FREE AT 1-888-246-6298. THE RECALL BEGAN ON JANUARY 15, 2008.",
+        "date": "11/12/2007"
+      },
+      {
+        "campaign": "06E060000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN AAI MOTORSPORTS COMBINATION LAMPS SOLD AS REPLACEMENT LAMPS FOR USE ON THE ABOVE LIST PASSENGER VEHICLES.  COMBINATION LAMPS NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"",
+        "remedy": "AAI MOTORSPORTS WILL NOTIFY OWNERS AND REPLACE THE LAMPS FREE OF CHARGE.  THE RECALL BEGAN ON AUGUST 1, 2006.  OWNERS MAY CONTACT AAI MOTORSPORTS AT 909-923-9188.",
+        "date": "29/06/2006"
+      },
+      {
+        "campaign": "06E038000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN ALFAOTTO COMBINATION HEADLAMPS SOLD AS REPLACEMENT LAMPS FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  SOME COMBINATION LAMPS THAT ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "ALFAOTTO WILL NOTIFY OWNERS AND REPLACE THE HEADLAMPS FREE OF CHARGE.  THE RECALL BEGAN ON MAY 10, 2006.  OWNERS MAY CONTACT ALFAOTTO AT 626-656-2992 OR VISIT THEIR WEBSITE AT WWW.ALFAOTTO.COM.",
+        "date": "08/05/2006"
+      },
+      {
+        "campaign": "09E025000",
+        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+        "summary": "DOPE, INC. IS RECALLING 42,540 COMBINATION CORNER AND BUMPER LAMP ASSEMBLIES OF VARIOUS PART NUMBERS SOLD FOR USE AS AFTERMARKET EQUIPMENT FOR VARIOUS PASSENGER VEHICLES.  THESE HEADLAMPS FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"  THESE LAMPS DO NOT CONTAIN THE REQUIRED AMBER SIDE REFLECTORS.",
+        "remedy": "DOPE, INC. WILL NOTIFY OWNERS AND OFFER A FULL REFUND FOR THE NONCOMPLIANT COMBINATION LAMPS.  THE SAFETY RECALL BEGAN ON JULY 28, 2009.  OWNERS MAY CONTACT DOPE, INC. AT 1-626-272-1798.",
+        "date": "11/05/2009"
+      },
+      {
+        "campaign": "06E040000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN E SPEED RACING COMBINATION LAMPS SOLD AS REPLACEMENT EQUIPMENT FOR USE ON CERTAIN PASSENGER VEHICLES LISTED ABOVE.  SOME COMBINATION LAMPS THAT ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "E SPEED RACING WILL NOTIFY OWNERS AND OFFER TO REPURCHASE THE LAMPS.  THE RECALL BEGAN MAY 10, 2006.  OWNERS MAY CONTACT E SPEED RACING 909-923-3636.",
+        "date": "15/05/2006"
+      },
+      {
+        "campaign": "06E023000",
+        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+        "summary": "CERTAIN ANZO COMBINATION HEADLAMP ASSEMBLIES SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES.  SOME COMBINATION LAMPS ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS WHICH FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"",
+        "remedy": "ANZO WILL NOTIFY OWNERS AND REPLACE THE HEADLAMPS FREE OF CHARGE.  THE RECALL BEGAN MAY 9, 2006.  OWNERS MAY CONTACT ANZO USA AT 909-468-3688.",
+        "date": "13/03/2006"
+      },
+      {
+        "campaign": "06E064000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN TRADESONIC COMBINATION LAMPS SOLD AS REPLACEMENT LAMPS FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  COMBINATION LAMPS NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "TRADESONIC WILL NOTIFY OWNERS AND REPLACE THE LAMPS FREE OF CHARGE.  THE RECALL IS EXPECTED TO BEGIN DURING JULY 2006.  OWNERS MAY CONTACT TRADESONIC AT 626-934-8884.",
+        "date": "17/07/2006"
+      },
+      {
+        "campaign": "09E012000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "SABERSPORT IS RECALLING 16,270 COMBINATION CORNER AND BUMPER LAMP ASSEMBLIES OF VARIOUS PART NUMBERS SOLD FOR USE AS AFTERMARKET EQUIPMENT FOR VARIOUS PASSENGER VEHICLES.  THESE HEADLAMPS FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"  THESE LAMPS DO NOT CONTAIN THE REQUIRED AMBER SIDE REFLECTORS.",
+        "remedy": "SABERSPORT WILL NOTIFY OWNERS AND OFFER A FULL REFUND FOR THE NONCOMPLIANT COMBINATION LAMPS.  THE SAFETY RECALL BEGAN ON MAY 11, 2009.  OWNERS MAY CONTACT SABERSPORT AT 1-909-598-7589.",
+        "date": "07/04/2009"
+      },
+      {
+        "campaign": "06E026000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN PRO-A MOTORS CORNER LAMPS, TURN SIGNALS, AND HEADLIGHTS SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES LISTED ABOVE.  SOME COMBINATION LAMPS THAT ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "PRO-A MOTORS WILL NOTIFY OWNERS AND OFFER TO REPURCHASE THE LAMPS.  THE RECALL BEGAN ON APRIL 3, 2006.  OWNERS MAY CONTACT PRO-A MOTORS AT 323-838-2988.",
+        "date": "23/03/2006"
+      },
+      {
+        "campaign": "06E025000",
+        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+        "summary": "CERTAIN POLI-AUTO COMBINATION HEADLAMP ASSEMBLIES, P/NOS. 11-728, 11-728D, 11-710, 11-419, 11-713, 11-703, 11-704, 11-708P, 11-735, 11-725, 11-726, 11-716 (P&C), 11-721-1, 11-733, 11-729, 11-730, AND 11-732, SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES.  SOME COMBINATION LAMPS THAT ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"",
+        "remedy": "POLI-AUTO WILL NOTIFY OWNERS AND OFFER TO REPURCHASE THE HEADLAMPS AT ITS ORIGINAL PURCHASE PRICE.  THE RECALL IS EXPECTED TO BEGIN DURING APRIL 2006.  OWNERS MAY CONTACT POLI-AUTO AT 305-477-1356.",
+        "date": "21/03/2006"
+      },
+      {
+        "campaign": "07V512000",
+        "component": "FUEL SYSTEM, OTHER:STORAGE:TANK ASSEMBLY",
+        "summary": "ON CERTAIN COMPRESSED NATURAL GAS (CNG) VEHICLES, IN THE EVENT OF A SEVERE INTERIOR FIRE IN THE AREA OF THE REAR SEAT, THE CNG TANK MAY BE HEATED UNEVENLY, PREVENTING THE PRESSURE RELIEF DEVICE FROM VENTING THE CONTENTS OF THE TANK AS DESIGNED.",
+        "remedy": "DEALERS WILL INSTALL A HEAT INSULATOR MATERIAL TO THE REAR SEAT BACK.  AN INTERIM OWNER LETTER WAS MAILED TO OWNERS BEGINNING  NOVEMBER 26, 2007.  WHEN PARTS ARE AVAILABLE, OWNERS WILL BE RENOTIFIED ASKING THEM TO BRING IN THEIR VEHICLE FOR REPAIR.  OWNERS MAY CONTACT HONDA AT 1-800-999-1009.",
+        "date": "01/11/2007"
+      },
+      {
+        "campaign": "06E032000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN EAGLE EYES AND SONAR HEADLIGHTS AND CORNER LIGHTS SOLD AS AFTERMARKET FOR USE ON 1988-2005 HONDA CIVIC, 1990-2005 HONDA ACCORD, AND 1990-2001 ACURA INTEGRA PASSENGER VEHICLES LISTED ABOVE.   HEADLIGHTS AND CORNER LIGHTS THAT ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "TOM MOTORSPORT WILL NOTIFY OWNERS AND OFFER REIMBURSEMENT FOR THE PURCHASE OF NONCOMPLIANT LIGHTS.  THE RECALL BEGAN APRIL 17, 2006.  OWNERS MAY CONTACT TOM MOTORSPORT AT 626-968-4007.",
+        "date": "18/04/2006"
+      },
+      {
+        "campaign": "06E044000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN J & A AUTO ACCESSORIES COMBINATION HEADLAMPS SOLD AS REPLACEMENT LAMPS FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  SOME COMBINATION LAMPS THAT ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "J & A AUTO ACCESSORIES WILL NOTIFY OWNERS AND OFFER TO REPURCHASE THE HEADLAMPS.  THE RECALL BEGAN ON JULY 10, 2006.  OWNERS MAY CONTACT J & A AUTO ACCESSORIES AT 310-327-4981.",
+        "date": "22/05/2006"
+      },
+      {
+        "campaign": "04V086000",
+        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+        "summary": "ON CERTAIN PASSENGER VEHICLES, THE LOW-BEAM TERMINAL ON THE HEAD LIGHT WIRE HARNESS CAN OVERHEAT AND COULD CAUSE THE LOW BEAMS TO FAIL WITHOUT WARNING.",
+        "remedy": "DEALERS WILL INSPECT THE HEAD LIGHT SWITCH AND COUPLER FOR SIGNS OF HEAT DAMAGE.  IF HEAT DAMAGE IS PRESENT, THE DEALER WILL REPLACE THE SWITCH AND COUPLER.  IF NO HEAT DAMAGE IS PRESENT, THE DEALER WILL REPLACE THE HEAD LIGHT SWITCH AND ONE MATING PIN IN THE COUPLER. OWNER NOTIFICATION BEGAN ON APRIL 5, 2004.  OWNERS SHOULD CONTACT  HONDA AT 1-800-999-1009.",
+        "date": "24/02/2004"
+      },
+      {
+        "campaign": "01V329000",
+        "component": "ENGINE AND ENGINE COOLING:ENGINE",
+        "summary": "VEHICLE DESCRIPTION:  PASSENGER VEHICLES.   DURING THE ASSEMBLY PROCESS, THE AIR CLEANER BOX COVER MAY HAVE BEEN DAMAGED, AND A BROKEN PLASTIC PIECE COULD TRAVEL INTO THE INTAKE CHAMBER.",
+        "remedy": "DEALERS WILL INSPECT THE AIR CLEANER BOX FOR DAMAGE.  IF DAMAGE IS FOUND, THE DEALER WILL LOCATE AND REMOVE THE BROKEN PLASTIC PIECE, AND REPLACE THE AIR CLEANER BOX LID.  OWNER NOTIFICATION BEGAN ON OCTOBER 25, 2001.  OWNERS WHO TAKE THEIR VEHICLES TO AN AUTHORIZED DEALER ON AN AGREED UPON SERVICE DATE AND DO NOT RECEIVE THE FREE REMEDY WITHIN A REASONABLE TIME SHOULD CONTACT HONDA AT 1-800-999-1009.",
+        "date": "22/10/2001"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 5941,
+        "admin_fee": 580,
+        "selling_price": 6521
+      }
+    ],
+    "est_otd": 7129,
+    "otd_breakdown": {
+      "base_price": 5941,
+      "doc_fee": 580,
+      "mo_tax_86": 511,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 7129
+    },
+    "value_score": 49,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 232,125 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "2GKFLVEKXF6144037",
+    "year": 2015,
+    "make": "GMC",
+    "model": "Terrain",
+    "trim": "SLE-1",
+    "body": "SUV",
+    "drivetrain": "FWD",
+    "mileage": 193619,
+    "base_price": 6270,
+    "dealer_admin_fee": 580,
+    "selling_price": 6850,
+    "price_drop_amount": 0,
+    "mpg_city": 20,
+    "mpg_hwy": 29,
+    "exterior_color": "Dark Sapphire Blue Metallic",
+    "interior_color": "Black",
+    "engine": "2.4L I4",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Max CDJR of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/2GKFLVEKXF6144037.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxcdjrnevada.com/bargain-inventory/index.htm",
+    "notes": "Local Nevada, MO midsize SUV (,270 base / ,850 upfront w/ 80 doc fee). Rear vision camera, touchscreen display, 7-speaker sound, 20/29 MPG.",
+    "nhtsa_decode": {
+      "year": "2015",
+      "make": "GMC",
+      "model": "Terrain",
+      "trim": "SLE 1",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "AWD/All-Wheel Drive",
+      "engine_l": "2.4",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "CAMI, CANADA",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "15V666000",
+        "component": "AIR BAGS:SIDE/WINDOW",
+        "summary": "General Motors LLC (GM) is recalling certain model year 2015 Buick LaCrosse, Cadillac XTS, Chevrolet Camaro, Equinox, Malibu, and GMC Terrain vehicles.  The affected vehicles have front seat-mounted side impact air bags whose inflator may rupture upon its deployment.",
+        "remedy": "GM will notify owners, and dealers will replace the side impact air bag modules, free of charge. The recall began on October 19, 2015.  Owners may contact Buick customer service at 1-800-521-7300, Chevrolet customer service at 1-800-222-1020, Cadillac customer service at 1-800-458-8006, or GMC customer service at 1-800-462-8782.  GM's number for this recall is 01320.",
+        "date": "16/10/2015"
+      },
+      {
+        "campaign": "22V137000",
+        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+        "summary": "General Motors, LLC (GM) is recalling certain 2010-2017 GMC Terrain vehicles.  A reflection caused by the headlight housings may illuminate areas above the vehicle and outside of the driver's view with excessively bright light.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+        "remedy": "Dealers will install headlamp appliques, free of charge.  Owner notification letters were mailed September 8, 2022.  Owners may contact GMC customer service at 1-800-462-8782.  GM's number for this recall is N222363740.",
+        "date": "08/03/2022"
+      },
+      {
+        "campaign": "22V165000",
+        "component": "VISIBILITY:WINDSHIELD WIPER/WASHER:MOTOR",
+        "summary": "General Motors, LLC (GM) is recalling certain 2014-2015 Chevrolet Equinox and GMC Terrain vehicles.  The ball joints in the windshield wiper module may corrode, causing one or both windshield wipers to fail.",
+        "remedy": "Dealers will inspect the wiper module, and repair or replace it as necessary, free of charge.  Interim owner notification letters informing owners of the safety risk were mailed on April 21, 2022.  Owner notification letters were mailed on October 25, 2022.  Owners may contact Chevrolet customer service at 1-800-222-1020 and GMC customer service at 1-800-462-8782.  GM's number for this recall is N212352530.",
+        "date": "17/03/2022"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 6270,
+        "admin_fee": 580,
+        "selling_price": 6850
+      }
+    ],
+    "est_otd": 7486,
+    "otd_breakdown": {
+      "base_price": 6270,
+      "doc_fee": 580,
+      "mo_tax_86": 539,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 7486
+    },
+    "value_score": 69,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 193,619 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1G1BC5SM3K7117717",
+    "year": 2019,
+    "make": "Chevrolet",
+    "model": "Cruze",
+    "trim": "LS Sedan",
+    "body": "Sedan",
+    "drivetrain": "FWD",
+    "mileage": 127657,
+    "base_price": 6855,
+    "dealer_admin_fee": 580,
+    "selling_price": 7435,
+    "price_drop_amount": 2145,
+    "mpg_city": 28,
+    "mpg_hwy": 38,
+    "exterior_color": "Red Hot",
+    "interior_color": "Black",
+    "engine": "1.4L Turbo I4",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Max Ford of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Budget Pick",
+    "bsm_verified": false,
+    "android_auto_verified": true,
+    "bluetooth_verified": true,
+    "search_profile": "budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1G1BC5SM3K7117717.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxfordnevada.com/used/Chevrolet/2019-Chevrolet-Cruze-4919f5f8ac181d9801f3d3769f0af167.htm",
+    "notes": "Right in Nevada, MO (,855 base / ,435 upfront)! MASSIVE ,145 price drop from yesterday (,000 base). Chevrolet Infotainment 3 with Android Auto & Apple CarPlay, backup camera, 28/38 MPG.",
+    "nhtsa_decode": {
+      "year": "2019",
+      "make": "CHEVROLET",
+      "model": "Cruze",
+      "trim": "LS",
+      "body": "Sedan/Saloon",
+      "drive": "",
+      "engine_l": "1.4",
+      "cylinders": "4",
+      "turbo": "Yes",
+      "fuel": "Gasoline",
+      "plant": "LORDSTOWN, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "20V668000",
+        "component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+        "summary": "General Motors LLC (GM) is recalling certain 2018-2019 Chevrolet Cruze and Buick LaCrosse, 2018-2020 Chevrolet Equinox, Chevrolet Traverse and GMC Terrain, 2018 Chevrolet Malibu, 2019-2020 Buick Encore, Buick Enclave, Cadillac XT4, Chevrolet Blazer and GMC Acadia, and 2020 Cadillac XT6 vehicles.  The start/stop accumulator endcap may have missing bolts.",
+        "remedy": "GM will notify owners, and dealers will inspect the start-stop transmission accumulator and replace it if any bolts are missing, free of charge.  The recall began December 15, 2020.  Owners may contact GMC customer service at 1-888-988-7267, Buick Customer service at 1-866-608-8080, Chevrolet customer service at 1-800-222-1020 or Cadillac customer service at 1-800-458-8006.  GM's number for this recall is N202313440.",
+        "date": "29/10/2020"
+      },
+      {
+        "campaign": "18V576000",
+        "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:CALIPER",
+        "summary": "General Motors LLC (GM) is recalling certain 2018-2019 Chevrolet Equinox, Impala, Cruze, Volt and Bolt EV vehicles, GMC Terrain vehicles, Buick Lacrosse and Regal vehicles, Cadillac XTS and XTS Professional vehicles and 2018 Chevrolet Malibu vehicles. The rear brake caliper pistons may have an insufficient coating causing gas pockets to form, potentially reducing rear brake performance.",
+        "remedy": "GM will notify owners, and dealers will bleed the vehicle's brake system, free of charge.  The recall began October 11, 2018.  Owners may contact Buick customer service at 1-800-521-7300, Cadillac customer service at 1-800-458-8006, Chevrolet customer service at 1-800-222-1020, or GMC customer service at 1-800-462-8782.  GM's number for this recall is 18279.",
+        "date": "30/08/2018"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "price_drop",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 9000,
+        "admin_fee": 580,
+        "selling_price": 9580
+      },
+      {
+        "date": "2026-12-21",
+        "base_price": 6855,
+        "admin_fee": 580,
+        "selling_price": 7435
+      }
+    ],
+    "est_otd": 8110,
+    "otd_breakdown": {
+      "base_price": 6855,
+      "doc_fee": 580,
+      "mo_tax_86": 590,
+      "title_reg": 85,
+      "needs_inspection": false,
+      "est_otd": 8110
+    },
+    "value_score": 81,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 127,657 >= 100,000",
+      "Dual-side BSM not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
     "vin": "2C4RC1GG1HR512651",
     "year": 2017,
     "make": "Chrysler",
@@ -165,9 +885,9 @@
     "body": "Minivan",
     "drivetrain": "FWD",
     "mileage": 200288,
-    "base_price": 7000,
+    "base_price": 7500,
     "dealer_admin_fee": 580,
-    "selling_price": 7580,
+    "selling_price": 8080,
     "price_drop_amount": 0,
     "mpg_city": 19,
     "mpg_hwy": 28,
@@ -189,8 +909,8 @@
     "cpo": false,
     "photo": "photos/2C4RC1GG1HR512651.jpg",
     "photo_type": "representative_match",
-    "listing_url": "https://www.maxcdjrnevada.com/bargain-inventory/index.htm",
-    "notes": "Local Nevada, MO Limited-trim minivan ($7,000 base / $7,580 upfront) with CARFAX Great Value badge, 3.6L V6, Stow 'n Go versatility, and 19/28 MPG.",
+    "listing_url": "https://www.maxcdjrnevada.com/used/Chrysler/2017-Chrysler-Pacifica-d7c4851cac1852839bb3a6f8190e18f4.htm",
+    "notes": "Local Nevada, MO Limited-trim minivan (,500 base / ,080 upfront) with CARFAX Great Value badge, 3.6L V6, Stow 'n Go versatility, and 19/28 MPG.",
     "nhtsa_decode": {
       "year": "2017",
       "make": "CHRYSLER",
@@ -296,16 +1016,22 @@
         "base_price": 7000,
         "admin_fee": 580,
         "selling_price": 7580
+      },
+      {
+        "date": "2026-12-21",
+        "base_price": 7500,
+        "admin_fee": 580,
+        "selling_price": 8080
       }
     ],
-    "est_otd": 8267,
+    "est_otd": 8810,
     "otd_breakdown": {
-      "base_price": 7000,
+      "base_price": 7500,
       "doc_fee": 580,
-      "mo_tax_86": 602,
+      "mo_tax_86": 645,
       "title_reg": 85,
       "needs_inspection": false,
-      "est_otd": 8267
+      "est_otd": 8810
     },
     "value_score": 69,
     "lat": 37.8392,
@@ -314,6 +1040,435 @@
     "meets_milo_rules": false,
     "milo_rule_notes": [
       "Mileage 200,288 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1C4PJMCB2FW691490",
+    "year": 2015,
+    "make": "Jeep",
+    "model": "Cherokee",
+    "trim": "Latitude 4x4",
+    "body": "SUV",
+    "drivetrain": "4WD",
+    "mileage": 181082,
+    "base_price": 7700,
+    "dealer_admin_fee": 580,
+    "selling_price": 8280,
+    "price_drop_amount": 0,
+    "mpg_city": 21,
+    "mpg_hwy": 28,
+    "exterior_color": "Granite Crystal Metallic",
+    "interior_color": "Black",
+    "engine": "2.4L Tigershark I4",
+    "transmission": "9-Speed Automatic",
+    "dealer": "Max CDJR of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1C4PJMCB2FW691490.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxcdjrnevada.com/bargain-inventory/index.htm",
+    "notes": "Nevada, MO 4x4 SUV (,700 base / ,280 upfront w/ 80 doc fee). Jeep Active Drive I 4WD, Selec-Terrain system, roof rails, Uconnect 5.0 with Bluetooth.",
+    "nhtsa_decode": {
+      "year": "2015",
+      "make": "JEEP",
+      "model": "Cherokee",
+      "trim": "Latitude",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "4WD/4-Wheel Drive/4x4",
+      "engine_l": "2.4",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "TOLEDO, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "18V332000",
+        "component": "ELECTRICAL SYSTEM:WIRING",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2014-2018 Dodge Journey, Charger and Durango, RAM 2500, 3500, 3500 Cab Chassis (more than 10,000lb), 4500 Cab Chassis and 5500 Cab Chassis, Jeep Cherokee and Grand Cherokee and Chrysler 300, 2014-2019 RAM 1500, 2015-2018 Dodge Challenger, 2015-2017 Chrysler 200, 2016-2018 RAM 3500 Cab Chassis (less than 10,000 lb), 2017-2018 Chrysler Pacifica and 2018 Jeep Wrangler vehicles.  These vehicles are being recalled to address a defect that could prevent the cruise control system from disengaging.  If, when using cruise control, there is a short circuit within the vehicle's wiring, the driver may not be able to shut off the cruise control either by depressing the brake pedal or manually turning the system off once it has been engaged, resulting in either the vehicle maintaining its current speed or possibly accelerating.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect the software, and perform a software flash on the engine or powertrain control module, free of charge.  The recall began June 4, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Note: Owners are advised to stop using cruise control until the software update has been performed.  In the event that cruise control cannot be disengaged while driving, owners should firmly and steadily apply the brakes and shift the transmission to neutral, placing the vehicle in park once it has stopped.",
+        "date": "17/05/2018"
+      },
+      {
+        "campaign": "15V393000",
+        "component": "STRUCTURE:BODY:HATCHBACK/LIFTGATE",
+        "summary": "Chrysler (FCA US LLC) is recalling certain model year 2014-2015 Jeep Cherokee vehicles manufactured January 4, 2013, to February 18, 2015 and equipped with a Power Liftgate option.  In the affected vehicles, water may enter the Power Liftgate Control Module and cause a high resistance short circuit in the module.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect the power liftgate control module and connectors for corrosion, substitute a bolt for the threaded grommet installed to seal an attachment point used in non-power liftgate vehicles and cover the power liftgate control module in a foam water shield, free of charge.  The recall began on October 26, 2015.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is R27. This recall is superseded by NHTSA recall 23V-338.",
+        "date": "22/06/2015"
+      },
+      {
+        "campaign": "17V824000",
+        "component": "EQUIPMENT",
+        "summary": "Chrysler (FCA US LLC) is recalling various Dodge, Chrysler, and RAM vehicles equipped with Kidde Plastic-Handle or Push Button 'Pindicator' Fire Extinguishers.  A list of the affected trailer models is available at: https://static.nhtsa.gov/odi/rcl/2017/RMISC-17V824-0103.pdf.  These extinguishers may become clogged, preventing the extinguisher from discharging as expected or requiring excessive force to activate the extinguisher.  Additionally, in certain models, the nozzle may detach from the valve assembly with enough force that it could cause injury and also render the product inoperable.  For a full list of the affected fire extinguisher models visit: https://static.nhtsa.gov/odi/rcl/2017/RMISC-17E062-5427.pdf",
+        "remedy": "Chrysler will notify owners instructing them to contact Kidde for a replacement fire extinguisher, free of charge.  The recall began February 14, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403 or Kidde customer service service toll-free at 1-855-262-3540, or online at www.kidde.com and click on \"Product Safety Recall\" for more information. Chrysler's number for this recall is T82.",
+        "date": "21/12/2017"
+      },
+      {
+        "campaign": "16V590000",
+        "component": "SEATS",
+        "summary": "Chrysler (FCA US LLC) is recalling certain model year 2014-2016 Jeep Cherokee vehicles manufactured July 29, 2013, to February 5, 2016.  The seat fasteners on the first or second row seats may not have been tightened to the proper torque specification.",
+        "remedy": "Chrysler will notify owners, and dealers will replace the seats or seat sets, free of charge.  The recall is expected to begin during September 2016.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall S63.",
+        "date": "10/08/2016"
+      },
+      {
+        "campaign": "16V529000",
+        "component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+        "summary": "Chrysler (FCA US LLC) is recalling certain model year 2014-2015 Jeep Cherokee and 2015 Chrysler 200, Jeep Renegade, RAM ProMaster, and 2016 Fiat 500X vehicles equipped with 9-speed automatic transmissions.  The transmission sensor clusters may have insufficient crimps in the transmission wire harness, and as a result, the transmission may unexpectedly shift to neutral.  On August 29, 2016 Chrysler added the 2016 Fiat 500X vehicles to this recall.",
+        "remedy": "Chrysler will notify owners, dealers will reprogram the Powertrain Control Module and the Transmission Control Module and if necessary replace the transaxle range sensor wire harness, free of charge.  The recall began on November 7, 2016.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is S55.",
+        "date": "12/07/2016"
+      },
+      {
+        "campaign": "15V461000",
+        "component": "EQUIPMENT:ELECTRICAL:RADIO/TAPE DECK/CD ETC.",
+        "summary": "Chrysler (FCA US LLC) is recalling certain model year 2013-2015 Ram 1500, 2500, 3500, 4500, and 5500, 2015 Chrysler 200, Chrysler 300, Dodge Charger, and Dodge Challenger, 2014-2015 Jeep Grand Cherokee, Cherokee, and Dodge Durango, and 2013-2015 Dodge Viper vehicles.  The affected vehicles are equipped with radios that have software vulnerabilities that can allow third-party access to certain networked vehicle control systems.",
+        "remedy": "Chrysler will notify and mail affected owners a USB drive that includes a software update that eliminates the vulnerability, free of charge.  Optionally, owners may download the update to their own USB drive from http://www.driveuconnect.com/software-update/ or take their vehicle to a Chrysler dealer for immediate installation.  In an effort to mitigate the effects of this security vulnerability, Chrysler has had the wireless service provider close the open cellular connection to the vehicle that provided unauthorized access to the vehicle network.   This measure may not have been implemented on all vehicles and does not address access by other means that will be remedied by the software update.  The recall began on August 25, 2015.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is R40.",
+        "date": "23/07/2015"
+      },
+      {
+        "campaign": "15V041000",
+        "component": "AIR BAGS:SIDE/WINDOW",
+        "summary": "Chrysler is recalling certain model year 2014-2015 Jeep Cherokee vehicles manufactured January 1, 2013, to November 19, 2014.  The affected vehicles may experience unintended side curtain and seat air bag deployment during vehicle operation.",
+        "remedy": "Chrysler will notify owners, and dealers will re-flash the occupant restraint control module software, free of charge. The recall began on March 4, 2015. Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is R05.",
+        "date": "28/01/2015"
+      },
+      {
+        "campaign": "15V826000",
+        "component": "ELECTRICAL SYSTEM:WIRING: REAR COMPARTMENT/TRUNK",
+        "summary": "Chrysler (FCA US LLC) is recalling certain model year 2015-2016 Jeep Cherokee vehicles manufactured February 18, 2015, to September 10, 2015 and equipped with the power liftgate option.  In the affected vehicles, water may leak into the Power Liftgate Control Module and result in a high resistance short circuit.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect the module and connectors for corrosion, replacing the damaged components as necessary.  The mastic shield will be removed and the module will be covered with a water shield.  These repairs will be performed free of charge.  The recall began on February 1, 2016.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is R67.  This recall is superseded by NHTSA recall 23V-338.",
+        "date": "09/12/2015"
+      },
+      {
+        "campaign": "15V676000",
+        "component": "ENGINE AND ENGINE COOLING:EXHAUST SYSTEM",
+        "summary": "Chrysler (FCA US LLC) is recalling certain model year 2015 Jeep Cherokee vehicles manufactured October 1, 2014, to June 18, 2015.  The affected vehicles may have a misrouted air conditioning suction/discharge hose.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect the routing of the air conditioning hose.  Any hose that is misrouted will be replaced and installed correctly.  This work will be performed free of charge.  The recall began on November 23, 2015.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is R57.",
+        "date": "19/10/2015"
+      },
+      {
+        "campaign": "20V343000",
+        "component": "POWER TRAIN:DRIVELINE:DIFFERENTIAL UNIT",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2014-2017 Jeep Cherokee vehicles equipped with a two-speed Power Transfer Unit (PTU).  Relative movement in the Power Transfer Unit (PTU) between the differential input splines and the transmission output shaft may cause some input spline teeth to wear off, which may eventually cause a loss of engagement between the transmission and the differential inside the PTU.  If this occurs, power cannot be transferred between the front wheels and the transmission which results in a loss of drive while the vehicle is in motion and a loss of the Park function while stationary.",
+        "remedy": "FCA US LLC will notify owners, and dealers will perform a software update that will maintain vehicle propulsion by engaging rear wheel drive and prevent rolling in Park by activating the electronic parking brake if a failed input spline occurs.  This recall began July 14, 2020.  Owners may contact FCA USA LLC customer service at 1-800-853-1403.  FCA's number for this recall is W47.",
+        "date": "11/06/2020"
+      },
+      {
+        "campaign": "23V338000",
+        "component": "ELECTRICAL SYSTEM:WIRING: REAR COMPARTMENT/TRUNK",
+        "summary": "Chrysler (FCA US, LLC) is recalling certain 2014-2016 Jeep Cherokee vehicles equipped with a power liftgate.  An electrical short in the power liftgate module may lead to a vehicle fire with the ignition on or off.",
+        "remedy": "Owners are advised to park outside and away from structures until the recall repair is complete.  Dealers will relocate the power liftgate module and add a water shield.  In addition, dealers will inspect for corrosion and replace the module and electrical connectors, if necessary.  Repairs will be performed free of charge.  Owner letters were mailed March 1, 2024.  Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's number for this recall is 49A.  This recall supersedes recalls 15V-393 and 15V-826.  Vehicles repaired under the prior recalls will still need to have the new remedy performed.",
+        "date": "11/05/2023"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 7700,
+        "admin_fee": 580,
+        "selling_price": 8280
+      }
+    ],
+    "est_otd": 9039,
+    "otd_breakdown": {
+      "base_price": 7700,
+      "doc_fee": 580,
+      "mo_tax_86": 662,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 9039
+    },
+    "value_score": 66,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 181,082 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1FTCR14A9RPA22448",
+    "year": 1994,
+    "make": "Ford",
+    "model": "Ranger",
+    "trim": "Super Cab XL",
+    "body": "Truck",
+    "drivetrain": "RWD",
+    "mileage": 100000,
+    "base_price": 8000,
+    "dealer_admin_fee": 580,
+    "selling_price": 8580,
+    "price_drop_amount": 0,
+    "mpg_city": 21,
+    "mpg_hwy": 26,
+    "exterior_color": "Blue",
+    "interior_color": "Gray",
+    "engine": "2.3L I4",
+    "transmission": "5-Speed Manual",
+    "dealer": "Max Ford of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": false,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1FTCR14A9RPA22448.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxfordnevada.com/bargain-inventory/index.htm",
+    "notes": "Nevada, MO midsize pickup (,000 base / ,580 upfront w/ 80 doc fee). Rare 5-speed manual, extended SuperCab, 100k miles, legendary bulletproof 2.3L 4-cylinder.",
+    "nhtsa_decode": {
+      "year": "1994",
+      "make": "FORD",
+      "model": "Ranger",
+      "trim": "XL",
+      "body": "Pickup",
+      "drive": "4x2",
+      "engine_l": "2.3",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "ST. PAUL, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "09E025000",
+        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+        "summary": "DOPE, INC. IS RECALLING 42,540 COMBINATION CORNER AND BUMPER LAMP ASSEMBLIES OF VARIOUS PART NUMBERS SOLD FOR USE AS AFTERMARKET EQUIPMENT FOR VARIOUS PASSENGER VEHICLES.  THESE HEADLAMPS FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"  THESE LAMPS DO NOT CONTAIN THE REQUIRED AMBER SIDE REFLECTORS.",
+        "remedy": "DOPE, INC. WILL NOTIFY OWNERS AND OFFER A FULL REFUND FOR THE NONCOMPLIANT COMBINATION LAMPS.  THE SAFETY RECALL BEGAN ON JULY 28, 2009.  OWNERS MAY CONTACT DOPE, INC. AT 1-626-272-1798.",
+        "date": "11/05/2009"
+      },
+      {
+        "campaign": "08E050000",
+        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+        "summary": "K2 MOTOR IS RECALLING 1,921 AFTERMARKET HEADLAMPS OF VARIOUS MODELS SOLD FOR USE ON THE ABOVE LISTED VEHICLES.  THESE HEADLAMPS ARE MISSING THE AMBER SIDE REFLEX REFLECTOR WHICH FAILS TO CONFORM WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"",
+        "remedy": "K2 MOTOR WILL NOTIFY OWNERS AND OFFER A FULL REFUND.  THE RECALL BEGAN ON DECEMEBER 17, 2008.  OWNERS MAY CONTACT K2 MOTOR AT 1-909-839-2992.",
+        "date": "11/08/2008"
+      },
+      {
+        "campaign": "09E012000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "SABERSPORT IS RECALLING 16,270 COMBINATION CORNER AND BUMPER LAMP ASSEMBLIES OF VARIOUS PART NUMBERS SOLD FOR USE AS AFTERMARKET EQUIPMENT FOR VARIOUS PASSENGER VEHICLES.  THESE HEADLAMPS FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"  THESE LAMPS DO NOT CONTAIN THE REQUIRED AMBER SIDE REFLECTORS.",
+        "remedy": "SABERSPORT WILL NOTIFY OWNERS AND OFFER A FULL REFUND FOR THE NONCOMPLIANT COMBINATION LAMPS.  THE SAFETY RECALL BEGAN ON MAY 11, 2009.  OWNERS MAY CONTACT SABERSPORT AT 1-909-598-7589.",
+        "date": "07/04/2009"
+      },
+      {
+        "campaign": "06E026000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN PRO-A MOTORS CORNER LAMPS, TURN SIGNALS, AND HEADLIGHTS SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES LISTED ABOVE.  SOME COMBINATION LAMPS THAT ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "PRO-A MOTORS WILL NOTIFY OWNERS AND OFFER TO REPURCHASE THE LAMPS.  THE RECALL BEGAN ON APRIL 3, 2006.  OWNERS MAY CONTACT PRO-A MOTORS AT 323-838-2988.",
+        "date": "23/03/2006"
+      },
+      {
+        "campaign": "00T005000",
+        "component": "TIRES:TREAD/BELT",
+        "summary": "TIRE DESCRIPTION:  FIRESTONE WILDERNESS AT, SIZE P235/75R15, PRODUCED AT THE DECATUR, ILLINOIS TIRE PLANT AND ALL FIRESTONE RADIAL ATX AND RADIAL ATX II TIRES, SIZE P235/75R15.  OPERATION OF THESE TIRES AT LOW INFLATION PRESSURES, HIGH SPEED, AND IN HOT WEATHER, CAN CONTRIBUTE TO SEPARATION OF THE TIRE TREAD.",
+        "remedy": "THE REPLACEMENT/REIMBURSEMENT PROGRAM FOR THIS CAMPAIGN EXPIRED ON AUGUST 29, 2001.  HOWEVER, CUSTOMERS SHOULD CONTACT FIRESTONE CUSTOMER SERVICE AT 1-800-465-1904 FOR POSSIBLE ASSISTANCE.",
+        "date": "21/08/2000"
+      },
+      {
+        "campaign": "01X001000",
+        "component": "TIRES:TREAD/BELT",
+        "summary": "THIS IS NOT A SAFETY RECALL IN ACCORDANCE WITH THE SAFETY ACT.  HOWEVER, IT IS DEEMED A SAFETY IMPROVEMENT CAMPAIGN BY THE AGENCY.  \r\n\r\n EQUIPMENT DESCRIPTION:  FORD IS REPLACING ALL FIRESTONE WILDERNESS AT 15, 16, AND 17 INCH TIRES MOUNTED ON FORD TRUCKS AND SUVS.  FORD REPORTS TREAD SEPARATION CAN OCCUR DUE TO A COMBINATION OF THE SENSITIVITY OF THE TIRE DESIGN TO STRESS, AGING, AND MANUFACTURING DIFFERENCES BETWEEN PLANTS. FORD IS REPLACING THESE TIRES TO PREVENT POSSIBLE PREMATURE TIRE FAILURE.  \r\n\r\nVEHICLE DESCRIPTION:  THE VEHICLES LISTED BELOW MAY HAVE BEEN ORIGINALLY EQUIPPED WITH FIRESTONE WILDERNESS AT TIRES OR MAY HAVE HAD WILDERNESS AT TIRES INSTALLED DURING THE FIRESTONE RECALL LAUNCHED IN AUGUST 2000.\r\n\r\nCERTAIN 1991 THROUGHT 2002 FORD EXPLORER\r\nCERTAIN 2001 THROUGHT 2002 EXPLORER SPORT, AND SPORT TRAC\r\nCERTAIN 1997 THROUGH 2002 MERCURY MOUNTAINEER\r\nCERTAIN 1991 THROUGH 2001 RANGER\r\nCERTAIN 1999 THROUGH 2001 EXPEDITION\r\nCERTAIN 1991 THROUGH 1994, AND 1997 MODEL YEAR F-SERIES\r\nCERTAIN 1991 THROUGH 1994 BRONCO\r\n\r\nNOTE:  BOTH ORIGINAL EQUIPMENT AND REPLACEMENT TIRES ARE AFFECTED.",
+        "remedy": "THE REPLACEMENT/REIMBURSEMENT PROGRAM FOR THIS CAMPAIGN EXPIRED ON MARCH 31, 2002.  HOWEVER, CUSTOMERS CAN CONTACT FORD AT 1-877-917-3673 OR GO ON-LINE TO WWW.FORD.COM FOR POSSIBLE ASSISTANCE.",
+        "date": "22/05/2001"
+      },
+      {
+        "campaign": "96V024001",
+        "component": "SERVICE BRAKES, HYDRAULIC:POWER ASSIST:HYDRAULIC",
+        "summary": "THE STUDS WHICH ATTACH THE BRAKE MASTER CYLINDER TO THE POWER BRAKE VACUUM BOOSTER ASSEMBLY CAN DEVELOP STRESS CORROSION CRACKING AFTER BEING OPERATED FOR AN EXTENDED PERIOD OF TIME IN THE SOUTHERN CALIFORNIA LOCATION.",
+        "remedy": "DEALERS WILL REPLACE THE POWER BRAKE VACUUM BOOSTER ASSEMBLY.",
+        "date": "05/02/1996"
+      },
+      {
+        "campaign": "94V169001",
+        "component": "PARKING BRAKE:CONVENTIONAL",
+        "summary": "THE PARKING BRAKE CONTROL SELF-ADJUST PAWL DOES NOT LINE UP PROPERLY WITH THE SELF-ADJUST RACHET CAUSING THE PAWL TO SLIP OVER ONE OR MORE TEETH IN THE RACHET.",
+        "remedy": "A WEDGE WILL BE INSTALLED WHICH WILL SERVE TO LOCK THE PARKING BRAKE SELF-ADJUST MECHANISM PAWL INTO ENGAGEMENT WITH THE RACHET. ALSO, OWNERS WILL BE ADVISED TO RELEASE AND REAPPLY THE PARKING BRAKE WHENEVER TOOTH SKIP OCCURS AND WILL BE REMINDED TO ALWAYS TURN OFF THE ENGINE AND LEAVE THE VEHICLE IN GEAR WHEN THE VEHICLE IS PARKED.",
+        "date": "07/09/1994"
+      },
+      {
+        "campaign": "95V231001",
+        "component": "VEHICLE SPEED CONTROL",
+        "summary": "DURING EXTREME COLD, NORTHERN CLIMATE WINTER CONDITIONS, ICE CAN FORM IN THE THROTTLE BODY OF THE ENGINE CAUSING THE THROTTLE PLATE TO REMAIN IN THE HIGHWAY CRUISING POSITION AFTER THE ACCELERATOR IS RELEASED OR THE SPEED CONTROL IS DEACTIVATED.",
+        "remedy": "DEALERS WILL REPLACE THE AIR INTAKE DUCT AND VALVE ASSEMBLY WITH REVISED UNITS.",
+        "date": "05/12/1995"
+      },
+      {
+        "campaign": "94V111001",
+        "component": "FUEL SYSTEM, GASOLINE:DELIVERY:HOSES, LINES/PIPING, AND FITTINGS",
+        "summary": "THE FRONT FUEL LINES HAVE A SECTION OF FLEXIBLE HOSE THAT IS SUSCEPTIBLE TO CRACKING WHICH CAN ALLOW FUEL LEAKAGE.",
+        "remedy": "DEALERS WILL INSPECT AND, IF NECESSARY, REPLACE THE FRONT FUEL LINE ASSEMBLY.",
+        "date": "13/06/1994"
+      },
+      {
+        "campaign": "98E010000",
+        "component": "SERVICE BRAKES, AIR:DISC:ROTOR",
+        "summary": "EQUIPMENT DESCRIPTION:  AFTERMARKET BRAKE ROTORS FOR USE ON CERTAIN FORD AND MAZDA TRUCKS.  CRACKED CASTINGS CAUSED CRACKS TO APPEAR ON THE OUTER DIAMETER OF THE ROTOR HAT OR AROUND THE STUD HOLE.",
+        "remedy": "AIMCO WILL REIMBURSE CONSUMERS/INSTALLERS FOR THE COST OF REPLACEMENT ROTORS AND INSTALLATION.  CONSUMERS ARE REQUESTED TO RETURN TO THE LOCATION WHERE THE ROTORS WERE ORIGINALLY PURCHASED/INSTALLED FOR REPLACEMENT.",
+        "date": "08/04/1998"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 8000,
+        "admin_fee": 580,
+        "selling_price": 8580
+      }
+    ],
+    "est_otd": 9365,
+    "otd_breakdown": {
+      "base_price": 8000,
+      "doc_fee": 580,
+      "mo_tax_86": 688,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 9365
+    },
+    "value_score": 45,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 100,000 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "ZACCJBCT7GPC50206",
+    "year": 2016,
+    "make": "Jeep",
+    "model": "Renegade",
+    "trim": "Trailhawk 4x4",
+    "body": "SUV",
+    "drivetrain": "4WD",
+    "mileage": 137869,
+    "base_price": 8242,
+    "dealer_admin_fee": 580,
+    "selling_price": 8822,
+    "price_drop_amount": 0,
+    "mpg_city": 21,
+    "mpg_hwy": 29,
+    "exterior_color": "Alpine White",
+    "interior_color": "Black",
+    "engine": "2.4L MultiAir I4",
+    "transmission": "9-Speed Automatic",
+    "dealer": "Max CDJR of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/ZACCJBCT7GPC50206.jpg",
+    "photo_type": "exact_vin",
+    "listing_url": "https://www.maxcdjrnevada.com/used/Jeep/2016-Jeep-Renegade-77e4db6aac182cdbbea8f0cd477d4c3f.htm",
+    "notes": "Local Nevada, MO Trailhawk off-road trim (,242 base / ,822 upfront w/ 80 fee). Massive price drop to ,822 upfront. Active 4x4 with low range, skid plates, red tow hooks, and Selec-Terrain.",
+    "nhtsa_decode": {
+      "year": "2016",
+      "make": "JEEP",
+      "model": "Renegade",
+      "trim": "Trailhawk",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "AWD/All-Wheel Drive",
+      "engine_l": "2.4",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "MELFI, ITALY",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "16E013000",
+        "component": "SUSPENSION:REAR",
+        "summary": "Daystar Products International, Inc. (Daystar) is recalling certain aftermarket replacement rear control arm brackets included in Daystar's 2015-2016 Jeep Renegade 1.5\" spacer kit, part KJ09168BK, shipped from Daystar to distributors between October 27, 2015 and November 5, 2015.  The affected spacers may have improper or incomplete welds on the top flange on the rear control arm bracket, that can allow the rear axle to shift while driving.",
+        "remedy": "Daystar will notify owners, and direct them to repair shops to have the brackets inspected and replaced as needed, free of charge.  The recall began on March 11, 2016.  Owners may contact Daystar customer service at 1-623-907-0081 or by email at Jbilyeu@daystarweb.com.  Daystar's number for this recall is 16-01.",
+        "date": "18/02/2016"
+      },
+      {
+        "campaign": "16V545000",
+        "component": "TRAILER HITCHES",
+        "summary": "Chrysler (FCA US LLC) is recalling certain model year 2015-2016 Jeep Renegade vehicles manufactured August 25, 2014, to June 25, 2016, equipped with a factory-installed optional trailer hitch package.  The trailer hitch assembly may have been attached with only a single fastener per side, not three per side as required.",
+        "remedy": "Chrysler will notify owners, and dealers will install two additional fasteners per side, free of charge.  The recall began on October 13, 2016.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is S62.",
+        "date": "20/07/2016"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 8242,
+        "admin_fee": 580,
+        "selling_price": 8822
+      }
+    ],
+    "est_otd": 9628,
+    "otd_breakdown": {
+      "base_price": 8242,
+      "doc_fee": 580,
+      "mo_tax_86": 709,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 9628
+    },
+    "value_score": 70,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 137,869 >= 100,000",
       "Dual-side BSM not verified",
       "Android Auto not verified",
       "Not on 2026 IIHS Teen list"
@@ -354,7 +1509,7 @@
     "photo": "photos/KL8CB6SA2GC594737.jpg",
     "photo_type": "representative_match",
     "listing_url": "https://www.landerscadillacjoplin.com/priced-under-10k/",
-    "notes": "Standout low-mileage under-$10k find (~60 mi S of Nevada in Joplin)! Only 33,423 miles, 1-Owner Clean CARFAX (MO-owned since new), 30/39 MPG, MyLink w/ Android Auto & Apple CarPlay, backup camera.",
+    "notes": "Standout low-mileage under-0k find (~60 mi S of Nevada in Joplin)! Only 33,423 miles, 1-Owner Clean CARFAX (MO-owned since new), 30/39 MPG, MyLink w/ Android Auto & Apple CarPlay, backup camera.",
     "nhtsa_decode": {
       "year": "2016",
       "make": "CHEVROLET",
@@ -413,6 +1568,107 @@
     "is_iihs_target": false
   },
   {
+    "vin": "1GCRKSE79CZ167296",
+    "year": 2012,
+    "make": "Chevrolet",
+    "model": "Silverado 1500",
+    "trim": "LT 4WD",
+    "body": "Truck",
+    "drivetrain": "4WD",
+    "mileage": 291755,
+    "base_price": 8420,
+    "dealer_admin_fee": 580,
+    "selling_price": 9000,
+    "price_drop_amount": 0,
+    "mpg_city": 15,
+    "mpg_hwy": 21,
+    "exterior_color": "Victory Red",
+    "interior_color": "Ebony",
+    "engine": "5.3L Vortec V8",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Max CDJR of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1GCRKSE79CZ167296.jpg",
+    "photo_type": "exact_vin",
+    "listing_url": "https://www.maxcdjrnevada.com/used/Chevrolet/2012-Chevrolet-Silverado-1500-4466193dac1808fcfd0c708f3916fff5.htm",
+    "notes": "Local Nevada, MO full-size 4x4 pickup (,420 base / ,000 upfront w/ 80 doc fee). 5.3L V8, 4WD, tow package, bedliner, sold as-is bargain work truck.",
+    "nhtsa_decode": {
+      "year": "2012",
+      "make": "CHEVROLET",
+      "model": "Silverado",
+      "trim": "LTZ",
+      "body": "Pickup",
+      "drive": "4WD/4-Wheel Drive/4x4",
+      "engine_l": "5.3",
+      "cylinders": "8",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "ROANOKE, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "21V054000",
+        "component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+        "summary": "General Motors, LLC (GM) is recalling certain 2014 Cadillac Escalade, Escalade ESV, Chevrolet Silverado 2500, Silverado 3500, Suburban, Tahoe, GMC Sierra 2500, Sierra 3500, Yukon, and Yukon XL vehicles originally sold, or ever registered, in the states of AL, CA, FL, GA, HI, LA, MS, SC, TX, PR, AS, GU, the MP, and VI or \"Zone A.\"  \r\n\r\nAdditionally GM is recalling certain 2011-2014 Cadillac Escalade, Escalade ESV, Chevrolet Silverado 2500, Silverado 3500, Suburban, Tahoe, GMC Sierra 2500, Sierra 3500, Yukon, Yukon XL and 2011-2013 Cadillac Escalade EXT, Chevrolet Avalanche, Silverado 1500, and GMC Sierra 1500 vehicles originally sold, or ever registered, in the states of AZ, AR, DE, DC, IL, IN, KS, KY, MD, MO, NE, NV, NJ, NM, NC, OH, OK, PA, TN, VA, and WV or \"Zone B.\" \r\n\r\nAdditionally, GM is recalling certain 2010-2014 Cadillac Escalade, Escalade ESV, Chevrolet Silverado 2500, Silverado 3500, Suburban, Tahoe, GMC Sierra 2500, Sierra 3500, Yukon, and Yukon XL and 2010-2013 Cadillac Escalade EXT, Chevrolet Avalanche, Silverado 1500, and GMC Sierra 1500 vehicles originally sold, or ever registered, in the states of AK, CO, CT, ID, IA, ME, MA, MI, MN, MT, NH, NY, ND, OR, RI, SD, UT, VT, WA, WI, and WY or \"Zone C.\"  \r\n\r\nThese vehicles are equipped with non-desiccated passenger frontal inflators containing phase-stabilized ammonium nitrate (PSAN) propellant.  These inflators may explode due to propellant degradation occurring after long-term exposure to high absolute humidity, high temperatures, and high temperature cycling.",
+        "remedy": "GM will notify owners, and dealers will replace the front passenger air bag inflator with an alternate one, free of charge.  Interim letters notifying owners of the safety risk were mailed on February 25, 2021.  Second notification letters will be mailed once the remedy is available.  Owner notification letters were mailed to 40 VIN owners on May 11, 2021.  A second owner notification letter was mailed to all other owners on January 24, 2022.  Owners may contact Chevrolet customer service at 1-800-222-1020; Cadillac customer service at 1-800-458-8006; and GMC customer service at 1-800-462-8782.  GM's number for this recall is N212328800.",
+        "date": "05/02/2021"
+      },
+      {
+        "campaign": "21V051000",
+        "component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+        "summary": "General Motors, LLC (GM) is recalling certain 2012 Cadillac Escalade, Escalade ESV, Escalade EXT, Chevrolet Avalanche, Silverado 1500, Silverado 2500/3500, Suburban, Tahoe, GMC Sierra 1500, Sierra 2500/3500, Yukon, and Yukon XL originally sold, or ever registered, in the states of Alabama, California, Florida, Georgia, Hawaii, Louisiana, Mississippi, South Carolina, Texas, Puerto Rico, American Samoa, Guam, the Northern Mariana Islands (Saipan), and the U.S. Virgin Islands or \"Zone A.\"\r\n\r\nThese vehicles are equipped with non-desiccated passenger frontal inflators containing phase-stabilized ammonium nitrate (PSAN) propellant.  These inflators may explode due to propellant degradation occurring after long-term exposure to high absolute humidity, high temperatures, and high temperature cycling.",
+        "remedy": "GM will notify owners, and dealers will replace the front passenger air bag inflator with an alternate one, free of charge.  Interim letters notifying owners of the safety risk were mailed on February 22, 2021.  Second notification letters will be mailed once the remedy is available.  Owner notification letters were mailed on May 11, 2021.  Owners may contact Cadillac customer service at 1-800-458-8006; Chevrolet customer service at 1-800-222-1020; and GMC customer service at 1-800-462-8782.  GM's number for this recall is N212328770.",
+        "date": "05/02/2021"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 8420,
+        "admin_fee": 580,
+        "selling_price": 9000
+      }
+    ],
+    "est_otd": 9821,
+    "otd_breakdown": {
+      "base_price": 8420,
+      "doc_fee": 580,
+      "mo_tax_86": 724,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 9821
+    },
+    "value_score": 63,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 291,755 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
     "vin": "WBAVM1C52FV498721",
     "year": 2015,
     "make": "BMW",
@@ -446,7 +1702,7 @@
     "photo": "photos/WBAVM1C52FV498721.jpg",
     "photo_type": "representative_match",
     "listing_url": "https://www.roperauto.com/inventory/used/bmw/x1/2015",
-    "notes": "Under 100k miles (90,913 mi) at Roper Used Cars in Joplin ($8,995 base + low $225 doc fee = $9,220). 2.0L turbo I4, 8-speed auto, 23/34 MPG, leather seats, Bluetooth.",
+    "notes": "Under 100k miles (90,913 mi) at Roper Used Cars in Joplin (,995 base + low 25 doc fee = ,220). 2.0L turbo I4, 8-speed auto, 23/34 MPG, leather seats, Bluetooth.",
     "nhtsa_decode": {
       "year": "2015",
       "make": "BMW",
@@ -552,8 +1808,8 @@
     "cpo": false,
     "photo": "photos/JN8AF5MR2GT606406.jpg",
     "photo_type": "exact_vin",
-    "listing_url": "https://www.maxmotors71.com/used/Nissan/2016-Nissan-Juke-498baaf9ac18119335225975fa1357ec.htm",
-    "notes": "Right in Nevada, MO ($8,700 base / $9,280 upfront after -$1,550 Max Discount)! CARFAX 1-Owner, Clean CARFAX, power moonroof, Rockford Fosgate audio, backup camera, push-button start, 28/32 MPG.",
+    "listing_url": "https://www.maxfordnevada.com/used/Nissan/2016-Nissan-Juke-498baaf9ac18119335225975fa1357ec.htm",
+    "notes": "Right in Nevada, MO (,700 base / ,280 upfront after -,550 Max Discount)! CARFAX 1-Owner, Clean CARFAX, power moonroof, Rockford Fosgate audio, backup camera, push-button start, 28/32 MPG.",
     "nhtsa_decode": {
       "year": "2016",
       "make": "NISSAN",
@@ -649,7 +1905,7 @@
     "photo": "photos/5LMCJ1C99HUL31490.jpg",
     "photo_type": "representative_match",
     "listing_url": "https://www.capitalone.com/cars/vehicle-details/2017/Lincoln/MKC/Premiere/5LMCJ1C99HUL31490",
-    "notes": "Joplin compact luxury crossover ($9,184 base + low $299 Skyway doc fee). Heated leather seats, power liftgate, remote start, rear parking sensors, SYNC 3 w/ Android Auto & Apple CarPlay.",
+    "notes": "Joplin compact luxury crossover (,184 base + low 99 Skyway doc fee). Heated leather seats, power liftgate, remote start, rear parking sensors, SYNC 3 w/ Android Auto & Apple CarPlay.",
     "nhtsa_decode": {
       "year": "2017",
       "make": "LINCOLN",
@@ -723,52 +1979,52 @@
     "is_iihs_target": false
   },
   {
-    "vin": "1G1BC5SM3K7117717",
-    "year": 2019,
-    "make": "Chevrolet",
-    "model": "Cruze",
-    "trim": "LS Sedan",
-    "body": "Sedan",
-    "drivetrain": "FWD",
-    "mileage": 127657,
+    "vin": "1FMPU16525LA16732",
+    "year": 2005,
+    "make": "Ford",
+    "model": "Expedition",
+    "trim": "XLT 4WD",
+    "body": "SUV",
+    "drivetrain": "4WD",
+    "mileage": 176373,
     "base_price": 9000,
     "dealer_admin_fee": 580,
     "selling_price": 9580,
-    "price_drop_amount": 0,
-    "mpg_city": 28,
-    "mpg_hwy": 38,
-    "exterior_color": "Red Hot",
-    "interior_color": "Black",
-    "engine": "1.4L Turbo I4",
-    "transmission": "6-Speed Automatic",
-    "dealer": "Max Ford of Nevada",
+    "price_drop_amount": 1000,
+    "mpg_city": 14,
+    "mpg_hwy": 18,
+    "exterior_color": "Medium Wedgewood Blue Metallic",
+    "interior_color": "Gray",
+    "engine": "5.4L Triton V8",
+    "transmission": "4-Speed Automatic",
+    "dealer": "Max CDJR of Nevada",
     "city": "Nevada",
     "state": "MO",
     "distance_mi": 87,
     "corridor": "South / I-49 Corridor",
     "iihs_tier": "Budget Pick",
     "bsm_verified": false,
-    "android_auto_verified": true,
-    "bluetooth_verified": true,
+    "android_auto_verified": false,
+    "bluetooth_verified": false,
     "search_profile": "budget",
     "one_owner": false,
     "cpo": false,
-    "photo": "photos/1G1BC5SM3K7117717.jpg",
+    "photo": "photos/1FMPU16525LA16732.jpg",
     "photo_type": "representative_match",
-    "listing_url": "https://www.maxfordnevada.com/used/Chevrolet/2019-Chevrolet-Cruze-4919f5f8ac181d9801f3d3769f0af167.htm",
-    "notes": "Right in Nevada, MO ($9,000 base / $9,580 upfront)! Fresh tires, LS Convenience Package with Remote Start, Chevrolet Infotainment 3 with Android Auto & Apple CarPlay, backup camera, 28/38 MPG.",
+    "listing_url": "https://www.maxcdjrnevada.com/used/Ford/2005-Ford-Expedition-2f5cf128ac1851f08c488474bd79fee4.htm",
+    "notes": "Local Nevada, MO full-size 4WD SUV (,000 base / ,580 upfront). ,000 price drop today (was 0,000 base). 5.4L V8 and 3-row seating.",
     "nhtsa_decode": {
-      "year": "2019",
-      "make": "CHEVROLET",
-      "model": "Cruze",
-      "trim": "LS",
-      "body": "Sedan/Saloon",
-      "drive": "",
-      "engine_l": "1.4",
-      "cylinders": "4",
-      "turbo": "Yes",
+      "year": "2005",
+      "make": "FORD",
+      "model": "Expedition",
+      "trim": "XLT",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "4WD/4-Wheel Drive/4x4",
+      "engine_l": "5.4",
+      "cylinders": "8",
+      "turbo": "No",
       "fuel": "Gasoline",
-      "plant": "LORDSTOWN, UNITED STATES (USA)",
+      "plant": "WAYNE, UNITED STATES (USA)",
       "bsm_vpic": "",
       "fcw_vpic": "",
       "aeb_vpic": "",
@@ -776,18 +2032,230 @@
     },
     "nhtsa_recalls": [
       {
-        "campaign": "20V668000",
-        "component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
-        "summary": "General Motors LLC (GM) is recalling certain 2018-2019 Chevrolet Cruze and Buick LaCrosse, 2018-2020 Chevrolet Equinox, Chevrolet Traverse and GMC Terrain, 2018 Chevrolet Malibu, 2019-2020 Buick Encore, Buick Enclave, Cadillac XT4, Chevrolet Blazer and GMC Acadia, and 2020 Cadillac XT6 vehicles.  The start/stop accumulator endcap may have missing bolts.",
-        "remedy": "GM will notify owners, and dealers will inspect the start-stop transmission accumulator and replace it if any bolts are missing, free of charge.  The recall began December 15, 2020.  Owners may contact GMC customer service at 1-888-988-7267, Buick Customer service at 1-866-608-8080, Chevrolet customer service at 1-800-222-1020 or Cadillac customer service at 1-800-458-8006.  GM's number for this recall is N202313440.",
-        "date": "29/10/2020"
+        "campaign": "06E064000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN TRADESONIC COMBINATION LAMPS SOLD AS REPLACEMENT LAMPS FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  COMBINATION LAMPS NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "TRADESONIC WILL NOTIFY OWNERS AND REPLACE THE LAMPS FREE OF CHARGE.  THE RECALL IS EXPECTED TO BEGIN DURING JULY 2006.  OWNERS MAY CONTACT TRADESONIC AT 626-934-8884.",
+        "date": "17/07/2006"
       },
       {
-        "campaign": "18V576000",
-        "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:CALIPER",
-        "summary": "General Motors LLC (GM) is recalling certain 2018-2019 Chevrolet Equinox, Impala, Cruze, Volt and Bolt EV vehicles, GMC Terrain vehicles, Buick Lacrosse and Regal vehicles, Cadillac XTS and XTS Professional vehicles and 2018 Chevrolet Malibu vehicles. The rear brake caliper pistons may have an insufficient coating causing gas pockets to form, potentially reducing rear brake performance.",
-        "remedy": "GM will notify owners, and dealers will bleed the vehicle's brake system, free of charge.  The recall began October 11, 2018.  Owners may contact Buick customer service at 1-800-521-7300, Cadillac customer service at 1-800-458-8006, Chevrolet customer service at 1-800-222-1020, or GMC customer service at 1-800-462-8782.  GM's number for this recall is 18279.",
-        "date": "30/08/2018"
+        "campaign": "09E012000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "SABERSPORT IS RECALLING 16,270 COMBINATION CORNER AND BUMPER LAMP ASSEMBLIES OF VARIOUS PART NUMBERS SOLD FOR USE AS AFTERMARKET EQUIPMENT FOR VARIOUS PASSENGER VEHICLES.  THESE HEADLAMPS FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"  THESE LAMPS DO NOT CONTAIN THE REQUIRED AMBER SIDE REFLECTORS.",
+        "remedy": "SABERSPORT WILL NOTIFY OWNERS AND OFFER A FULL REFUND FOR THE NONCOMPLIANT COMBINATION LAMPS.  THE SAFETY RECALL BEGAN ON MAY 11, 2009.  OWNERS MAY CONTACT SABERSPORT AT 1-909-598-7589.",
+        "date": "07/04/2009"
+      },
+      {
+        "campaign": "06E056000",
+        "component": "FUEL SYSTEM, GASOLINE",
+        "summary": "CERTAIN AFTERMARKET FUEL FILTERS SOLD UNDER THE PUROLATOR BRAND NAME, P/N F65277, SHIPPED FROM JANUARY 16 THROUGH JUNE 2, 2006, FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  DUE TO INCORRECT DESIGN, THE QUICK CONNECTORS MAY NOT FULLY SEAT WITH THE TUBE INTERFACE, EVEN THOUGH THE PERSON MAKING THE CONNECTION MAY BELIEVE THAT THE QUICK CONNECTOR IS FULLY ATTACHED.",
+        "remedy": "UFI WILL NOTIFY OWNERS AND REPLACE THE FILTERS FREE OF CHARGE.  THE RECALL BEGAN ON AUGUST 4, 2006.  OWNERS MAY CONTACT UFI FILTERS USA AT 800-230-5876.",
+        "date": "13/06/2006"
+      },
+      {
+        "campaign": "06E026000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN PRO-A MOTORS CORNER LAMPS, TURN SIGNALS, AND HEADLIGHTS SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES LISTED ABOVE.  SOME COMBINATION LAMPS THAT ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "PRO-A MOTORS WILL NOTIFY OWNERS AND OFFER TO REPURCHASE THE LAMPS.  THE RECALL BEGAN ON APRIL 3, 2006.  OWNERS MAY CONTACT PRO-A MOTORS AT 323-838-2988.",
+        "date": "23/03/2006"
+      },
+      {
+        "campaign": "06E023000",
+        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+        "summary": "CERTAIN ANZO COMBINATION HEADLAMP ASSEMBLIES SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES.  SOME COMBINATION LAMPS ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS WHICH FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"",
+        "remedy": "ANZO WILL NOTIFY OWNERS AND REPLACE THE HEADLAMPS FREE OF CHARGE.  THE RECALL BEGAN MAY 9, 2006.  OWNERS MAY CONTACT ANZO USA AT 909-468-3688.",
+        "date": "13/03/2006"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "price_drop",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 10000,
+        "admin_fee": 580,
+        "selling_price": 10580
+      },
+      {
+        "date": "2026-12-21",
+        "base_price": 9000,
+        "admin_fee": 580,
+        "selling_price": 9580
+      }
+    ],
+    "est_otd": 10451,
+    "otd_breakdown": {
+      "base_price": 9000,
+      "doc_fee": 580,
+      "mo_tax_86": 774,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 10451
+    },
+    "value_score": 51,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 176,373 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1FTEX1E87GFC94073",
+    "year": 2016,
+    "make": "Ford",
+    "model": "F-150",
+    "trim": "XL SuperCab 4WD",
+    "body": "Truck",
+    "drivetrain": "4WD",
+    "mileage": 169321,
+    "base_price": 9000,
+    "dealer_admin_fee": 580,
+    "selling_price": 9580,
+    "price_drop_amount": 0,
+    "mpg_city": 17,
+    "mpg_hwy": 23,
+    "exterior_color": "Magnetic Metallic",
+    "interior_color": "Dark Earth Gray",
+    "engine": "3.5L V6 Ti-VCT",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Max Ford of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1FTEX1E87GFC94073.jpg",
+    "photo_type": "exact_vin",
+    "listing_url": "https://www.maxfordnevada.com/used/Ford/2016-Ford-F-150-1d50f5faac180700629ab5bcbee5bcb0.htm",
+    "notes": "Local Nevada, MO full-size 4WD truck (,000 base / ,580 upfront w/ 80 doc fee). SuperCab with 6.5ft bed, 3.5L V6, 4x4 shift-on-the-fly, tow package.",
+    "nhtsa_decode": {
+      "year": "2016",
+      "make": "FORD",
+      "model": "F-150",
+      "trim": "",
+      "body": "Pickup",
+      "drive": "4WD/4-Wheel Drive/4x4",
+      "engine_l": "3.5",
+      "cylinders": "6",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "DEARBORN, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "18V894000",
+        "component": "ENGINE",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Ford F-150 and 2017-2019 Ford F-250 Super Duty, F-350 Super Duty, F-450 Super Duty, and F-550 Super Duty pick-up trucks equipped with an engine block heater.   Water and contaminants may get into the block heater cable's splice connector causing corrosion and damage.",
+        "remedy": "Ford will notify owners, and dealers will disable the block heater cable, free of charge.  Once parts are available, Dealers will replace the engine block heater cable, free of charge.  The recall began June 3, 2019.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 18S45.",
+        "date": "18/12/2018"
+      },
+      {
+        "campaign": "19V278000",
+        "component": "ENGINE",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Ford F-150 and 2017-2019 Ford F-250 Super Duty, F-350 Super Duty, F-450 Super Duty, and F-550 Super Duty pick-up trucks equipped with an engine block heater and previously remedied under recall 18V894.   During the previous repair, the block heater cable's splice connector may have been damaged.",
+        "remedy": "Ford will notify owners, and dealers will disable the engine block heater from being used.  When replacement cables become available, a second notice will be mailed and dealers will replace the engine block heater cord, free of charge.  The recall began May 31, 2019.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 19S11.",
+        "date": "08/04/2019"
+      },
+      {
+        "campaign": "18V568000",
+        "component": "SEAT BELTS:PRETENSIONER",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2018 Ford F-150 Regular Cab and SuperCrew Cab vehicles.  If a front seat belt pretensioner deploys as the result of a crash, the sparks may ignite materials such as carpeting or insulation within the B-pillar area.",
+        "remedy": "Ford will notify owners, and dealers will remove the B-pillar insulation material and wiring harness tape, and install heat resistant tape, free of charge. The recall began September 28, 2018.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 18S27.",
+        "date": "31/08/2018"
+      },
+      {
+        "campaign": "17V652000",
+        "component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2017 Ford F-150, and 2017 F-250, F-350, F-450, and F-550 Super Duty trucks.  The doors on these vehicles may have a bent or kinked actuation cable or the door latches may freeze after water gets into the latch.  Either condition can result in the doors opening while driving although they appear to be closed.",
+        "remedy": "Ford will notify owners, and dealers will inspect the door latch actuation cables and repair if necessary, and install water shields over the door latches, free of charge.  The recall began October 12, 2018.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 17S33.",
+        "date": "16/10/2017"
+      },
+      {
+        "campaign": "17V526000",
+        "component": "SEAT BELTS:REAR/OTHER",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2017 F-150, and 2017 F-250 and F-350 trucks equipped with a crew cab.  The left rear inflatable seat belt buckle assembly may be inadequately attached to its mounting bracket.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 210, \"Seat Belt Assembly Anchorages.\"",
+        "remedy": "Ford will notify owners, and dealers will inspect the seat belt assembly, replacing the attaching rivet as necessary, free of charge.  Interim notices informing owners of the safety risk were mailed October 18, 2017.  Owners will receive a second notice when the remedy becomes available.  Owners may contact Ford Customer Service at 1-866-436-7332.  Ford's number for this recall is 17C12.",
+        "date": "28/08/2017"
+      },
+      {
+        "campaign": "17V331000",
+        "component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2017 F-150, and 2017 F-250, F-350, F-450, and F-550 vehicles originally produced with black or body colored exterior door handles that may have been subsequently equipped with a chrome exterior door handle cover accessory kit purchased from a Ford dealer.  These accessory door handle covers may cause the doors to unlatch in a side impact collision.  As such, these vehicles may fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 206, \"Door Locks and Door Retention Components.\"",
+        "remedy": "Ford will notify owners, and dealers will remove the accessory covers and refund the purchase price.  The recall began July 13, 2017.  Owners may contact Ford at 1-866-436-7332.  Ford's number for the recall is 17C09.",
+        "date": "22/05/2017"
+      },
+      {
+        "campaign": "16V475000",
+        "component": "SEATS:FRONT ASSEMBLY:RECLINER",
+        "summary": "Ford Motor Company (Ford) is recalling certain model year 2016 Ford Explorer and F-150 vehicles equipped with a manual recline driver's seat.  The seat back frame may have insufficient welds which may not meet the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 202, \"Head Restraints\" and 207, \"Seating Systems.\"",
+        "remedy": "Ford will notify owners, and dealers will inspect and, if necessary, replace the seat back frame, free of charge.  The recall begin on August 18, 2016.  Owners may contact Ford at 1-800-392-3673.  Ford's number for this recall is 16C11.",
+        "date": "28/06/2016"
+      },
+      {
+        "campaign": "17V767000",
+        "component": "SEATS",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2016 F-150 and Explorer vehicles.  Loose power seat adjuster pivot bolts may cause the front seat cushions to detach and not properly restrain the seat occupant in the event of a crash.",
+        "remedy": "Ford will notify owners, and dealers will inspect the tightness of the power seat track upper pivot link bolt, either applying threadlocker or replacing the lift link and hardware, free of charge.  Interim letters are expected to go out January 15, 2018.  Owners will receive a second notice when the remedy becomes available.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 17S40.",
+        "date": "29/11/2017"
+      },
+      {
+        "campaign": "16V110000",
+        "component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION",
+        "summary": "Ford Motor Company (Ford) is recalling certain model year 2016 F-150 trucks manufactured April 27, 2015, to November 22, 2015, and equipped with Multi-Contour Seats (MCS).  The front passenger seat Occupant Classification System (OCS) that calibrates the air bag deployment level may incorrectly classify an adult as a child when the seat massage feature is activated.",
+        "remedy": "Ford will notify owners, and dealers will update the Occupant Classification System Module (OCSM) with new software, free of charge.  The recall began on March 11, 2016.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 16S05.",
+        "date": "25/02/2016"
+      },
+      {
+        "campaign": "20V098000",
+        "component": "ENGINE",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2016 F-150 pick-up trucks equipped with 3.5L GTDI engines and block immersion heaters that were potentially relocated from their originally installed location.  The incorrect location could put the heater too close to hot engine components, possibly resulting in a damaged cable.",
+        "remedy": "Ford will notify owners, and dealers will inspect the block heater's location and its cable, replacing components as necessary, free of charge.  If the replacement parts are not available, dealers will disable the existing block heater cable from being used until parts become available.  The recall began April 9, 2020.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 20S08.",
+        "date": "21/02/2020"
+      },
+      {
+        "campaign": "20V332000",
+        "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:MASTER CYLINDER",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2014-2017 F-150 pickup trucks equipped with 3.5L Ecoboost engines.  The brake master cylinder may leak brake fluid into the brake booster.",
+        "remedy": "Ford will notify owners, and dealers will replace the brake master cylinder and inspect the brake booster, replacing it as necessary, free of charge.  Ford issued owners an interim notification on June 30, 2020.  The recall began on October 28, 2020.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 20S31.",
+        "date": "08/06/2020"
+      },
+      {
+        "campaign": "21E027000",
+        "component": "SUSPENSION:FRONT:CONTROL ARM:UPPER BALL JOINT",
+        "summary": "Tenneco Automotive (DRiV) is recalling certain MOOG K500359 ball joints, for aftermarket installation on 2015-2018 Ford F-150 trucks.  The ball joint may have a misaligned dust boot and may be missing alignment hole and installation warning tag, which may lead to improper alignment of the ball joint.",
+        "remedy": "DRiV will notify owners, and dealers will inspect, and if necessary replace the ball joint, free of charge.  Owner letters were mailed May 5, 2021.  Owners may contact Tenneco Automotive customer service at 1-877-489-6659.",
+        "date": "12/04/2021"
+      },
+      {
+        "campaign": "22V150000",
+        "component": "SERVICE BRAKES, HYDRAULIC:POWER ASSIST",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2016-2017 Ford Expedition, Lincoln Navigator, and 2016-2018 F-150 vehicles equipped with 3.5L Ecoboost engines.  The brake master cylinder may allow brake fluid to leak from the front wheel circuit into the brake booster.",
+        "remedy": "Dealers will replace the brake master cylinder.  If the master cylinder is leaking, the brake booster will also be replaced.  Repairs will be performed free of charge.  An interim owner notification letter notifying customers of the safety defect were mailed on April 29, 2022.  Owner notification letters were mailed April 29, 2022.  This recall is an expansion of NHTSA recall number 20V-332.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 22S11.",
+        "date": "11/03/2022"
+      },
+      {
+        "campaign": "26V237000",
+        "component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2017 F-150 vehicles. A loss of signal between the transmission range sensor and the powertrain control module can cause the transmission to unexpectedly downshift into second gear.",
+        "remedy": "Dealers will update the powertrain control module software, free of charge. Owner notification letters were mailed July 24, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26S28. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on April 15, 2026.",
+        "date": "14/04/2026"
       }
     ],
     "first_seen": "2026-12-21",
@@ -801,23 +2269,24 @@
         "selling_price": 9580
       }
     ],
-    "est_otd": 10439,
+    "est_otd": 10451,
     "otd_breakdown": {
       "base_price": 9000,
       "doc_fee": 580,
       "mo_tax_86": 774,
-      "title_reg": 85,
-      "needs_inspection": false,
-      "est_otd": 10439
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 10451
     },
-    "value_score": 79,
+    "value_score": 66,
     "lat": 37.8392,
     "lng": -94.3547,
     "distance_nevada_mi": 1,
     "meets_milo_rules": false,
     "milo_rule_notes": [
-      "Mileage 127,657 >= 100,000",
+      "Mileage 169,321 >= 100,000",
       "Dual-side BSM not verified",
+      "Android Auto not verified",
       "Not on 2026 IIHS Teen list"
     ],
     "is_iihs_target": false
@@ -856,7 +2325,7 @@
     "photo": "photos/5XYPG4A53LG621601.jpg",
     "photo_type": "representative_match",
     "listing_url": "https://www.maxfordnevada.com/used/Kia/2020-Kia-Sorento-47cd71e7ac181d126e686eebf6410478.htm",
-    "notes": "Right in Nevada, MO ($9,598 base / $10,178 upfront)! 3-row 7-passenger SUV with 3.3L V6 + 8-speed auto, 7\" touchscreen with Android Auto & Apple CarPlay, heated mirrors, MO safety inspected.",
+    "notes": "Right in Nevada, MO (,598 base / 0,178 upfront)! 3-row 7-passenger SUV with 3.3L V6 + 8-speed auto, 7 inch touchscreen with Android Auto & Apple CarPlay, heated mirrors, MO safety inspected.",
     "nhtsa_decode": {
       "year": "2020",
       "make": "KIA",
@@ -917,128 +2386,6 @@
     "is_iihs_target": false
   },
   {
-    "vin": "1FMPU16525LA16732",
-    "year": 2005,
-    "make": "Ford",
-    "model": "Expedition",
-    "trim": "XLT 4WD",
-    "body": "SUV",
-    "drivetrain": "4WD",
-    "mileage": 176373,
-    "base_price": 10000,
-    "dealer_admin_fee": 580,
-    "selling_price": 10580,
-    "price_drop_amount": 0,
-    "mpg_city": 14,
-    "mpg_hwy": 18,
-    "exterior_color": "Medium Wedgewood Blue Metallic",
-    "interior_color": "Gray",
-    "engine": "5.4L Triton V8",
-    "transmission": "4-Speed Automatic",
-    "dealer": "Max CDJR of Nevada",
-    "city": "Nevada",
-    "state": "MO",
-    "distance_mi": 87,
-    "corridor": "South / I-49 Corridor",
-    "iihs_tier": "Budget Pick",
-    "bsm_verified": false,
-    "android_auto_verified": false,
-    "bluetooth_verified": false,
-    "search_profile": "budget",
-    "one_owner": false,
-    "cpo": false,
-    "photo": "photos/1FMPU16525LA16732.jpg",
-    "photo_type": "representative_match",
-    "listing_url": "https://www.maxcdjrnevada.com/bargain-inventory/index.htm",
-    "notes": "Local Nevada, MO full-size 4WD SUV ($10,000 base / $10,580 upfront) with 5.4L V8 and 3-row seating.",
-    "nhtsa_decode": {
-      "year": "2005",
-      "make": "FORD",
-      "model": "Expedition",
-      "trim": "XLT",
-      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
-      "drive": "4WD/4-Wheel Drive/4x4",
-      "engine_l": "5.4",
-      "cylinders": "8",
-      "turbo": "No",
-      "fuel": "Gasoline",
-      "plant": "WAYNE, UNITED STATES (USA)",
-      "bsm_vpic": "",
-      "fcw_vpic": "",
-      "aeb_vpic": "",
-      "checked_at": "2026-12-21"
-    },
-    "nhtsa_recalls": [
-      {
-        "campaign": "06E064000",
-        "component": "EXTERIOR LIGHTING",
-        "summary": "CERTAIN TRADESONIC COMBINATION LAMPS SOLD AS REPLACEMENT LAMPS FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  COMBINATION LAMPS NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
-        "remedy": "TRADESONIC WILL NOTIFY OWNERS AND REPLACE THE LAMPS FREE OF CHARGE.  THE RECALL IS EXPECTED TO BEGIN DURING JULY 2006.  OWNERS MAY CONTACT TRADESONIC AT 626-934-8884.",
-        "date": "17/07/2006"
-      },
-      {
-        "campaign": "09E012000",
-        "component": "EXTERIOR LIGHTING",
-        "summary": "SABERSPORT IS RECALLING 16,270 COMBINATION CORNER AND BUMPER LAMP ASSEMBLIES OF VARIOUS PART NUMBERS SOLD FOR USE AS AFTERMARKET EQUIPMENT FOR VARIOUS PASSENGER VEHICLES.  THESE HEADLAMPS FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"  THESE LAMPS DO NOT CONTAIN THE REQUIRED AMBER SIDE REFLECTORS.",
-        "remedy": "SABERSPORT WILL NOTIFY OWNERS AND OFFER A FULL REFUND FOR THE NONCOMPLIANT COMBINATION LAMPS.  THE SAFETY RECALL BEGAN ON MAY 11, 2009.  OWNERS MAY CONTACT SABERSPORT AT 1-909-598-7589.",
-        "date": "07/04/2009"
-      },
-      {
-        "campaign": "06E056000",
-        "component": "FUEL SYSTEM, GASOLINE",
-        "summary": "CERTAIN AFTERMARKET FUEL FILTERS SOLD UNDER THE PUROLATOR BRAND NAME, P/N F65277, SHIPPED FROM JANUARY 16 THROUGH JUNE 2, 2006, FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  DUE TO INCORRECT DESIGN, THE QUICK CONNECTORS MAY NOT FULLY SEAT WITH THE TUBE INTERFACE, EVEN THOUGH THE PERSON MAKING THE CONNECTION MAY BELIEVE THAT THE QUICK CONNECTOR IS FULLY ATTACHED.",
-        "remedy": "UFI WILL NOTIFY OWNERS AND REPLACE THE FILTERS FREE OF CHARGE.  THE RECALL BEGAN ON AUGUST 4, 2006.  OWNERS MAY CONTACT UFI FILTERS USA AT 800-230-5876.",
-        "date": "13/06/2006"
-      },
-      {
-        "campaign": "06E026000",
-        "component": "EXTERIOR LIGHTING",
-        "summary": "CERTAIN PRO-A MOTORS CORNER LAMPS, TURN SIGNALS, AND HEADLIGHTS SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES LISTED ABOVE.  SOME COMBINATION LAMPS THAT ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
-        "remedy": "PRO-A MOTORS WILL NOTIFY OWNERS AND OFFER TO REPURCHASE THE LAMPS.  THE RECALL BEGAN ON APRIL 3, 2006.  OWNERS MAY CONTACT PRO-A MOTORS AT 323-838-2988.",
-        "date": "23/03/2006"
-      },
-      {
-        "campaign": "06E023000",
-        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
-        "summary": "CERTAIN ANZO COMBINATION HEADLAMP ASSEMBLIES SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES.  SOME COMBINATION LAMPS ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS WHICH FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"",
-        "remedy": "ANZO WILL NOTIFY OWNERS AND REPLACE THE HEADLAMPS FREE OF CHARGE.  THE RECALL BEGAN MAY 9, 2006.  OWNERS MAY CONTACT ANZO USA AT 909-468-3688.",
-        "date": "13/03/2006"
-      }
-    ],
-    "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
-    "status": "active",
-    "price_history": [
-      {
-        "date": "2026-12-21",
-        "base_price": 10000,
-        "admin_fee": 580,
-        "selling_price": 10580
-      }
-    ],
-    "est_otd": 11537,
-    "otd_breakdown": {
-      "base_price": 10000,
-      "doc_fee": 580,
-      "mo_tax_86": 860,
-      "title_reg": 97,
-      "needs_inspection": true,
-      "est_otd": 11537
-    },
-    "value_score": 49,
-    "lat": 37.8392,
-    "lng": -94.3547,
-    "distance_nevada_mi": 1,
-    "meets_milo_rules": false,
-    "milo_rule_notes": [
-      "Mileage 176,373 >= 100,000",
-      "Dual-side BSM not verified",
-      "Android Auto not verified",
-      "Not on 2026 IIHS Teen list"
-    ],
-    "is_iihs_target": false
-  },
-  {
     "vin": "1C4PJLDBXJD565522",
     "year": 2018,
     "make": "Jeep",
@@ -1072,7 +2419,7 @@
     "photo": "photos/1C4PJLDBXJD565522.jpg",
     "photo_type": "representative_match",
     "listing_url": "https://www.roperauto.com/inventory",
-    "notes": "Just above $10k ($10,995 base + $225 Roper doc fee = $11,220) in Joplin! Limited trim includes Blind-Spot Monitoring, Cross-Traffic Alert, heated leather seats, heated steering wheel, power liftgate & remote start.",
+    "notes": "Just above 0k (0,995 base + 25 Roper doc fee = 1,220) in Joplin! Limited trim includes Blind-Spot Monitoring, Cross-Traffic Alert, heated leather seats, heated steering wheel, power liftgate & remote start.",
     "nhtsa_decode": {
       "year": "2018",
       "make": "JEEP",

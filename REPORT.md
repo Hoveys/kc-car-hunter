@@ -1,11 +1,11 @@
 # Milo's Car Hunter — Market Archive Report
 
-- **Last Updated:** 2026-12-21T14:11:40Z
+- **Last Updated:** 2026-12-21T14:42:36Z
 - **Live Dashboard:** https://cars.oveys.site/
 - **Nevada, MO Under-$10K Preset:** https://cars.oveys.site/?profile=nevada
-- **Total Unique Cars Archived (Never Deleted):** 69 (59 Milo Teen Rules · 10 Open/Budget)
-- **Price Drops Tracked:** 16
-- **Latest Sweep:** 2026-12-21 — Daily 8:00 AM CT KC + Columbia sweep
+- **Total Unique Cars Archived (Never Deleted):** 78 (59 Milo Teen Rules · 19 Open/Budget)
+- **Price Drops Tracked:** 19
+- **Latest Sweep:** 2026-12-21 — Daily 8:30 AM CT Nevada, MO & Joplin Under-$10K sweep
 
 ## Top 5 Milo Teen Value Picks (Est. Lee's Summit 64086 OTD)
 
@@ -27,24 +27,36 @@
 | 2024 Nissan Sentra SV Sedan | 62,401 | **$19,124** | 30/40 | Good Choice | `3N1AB8CV7RY330695` |
 | 2024 Nissan Sentra SV | 53,624 | **$19,460** | 30/40 | Good Choice | `3N1AB8CV3RY319550` |
 
-## Open / Budget Archive — Nevada, MO & Surrounding (10 Vehicles)
+## Open / Budget Archive — Nevada, MO & Surrounding (19 Vehicles)
 
 | Vehicle | Miles | Base Price | Dealer & City | Dist. from Nevada | VIN |
 |---|---:|---:|---|---:|---|
-| [2014 Chevrolet Cruze 2LT Sedan](https://www.maxcdjrnevada.com/bargain-inventory/index.htm) | 199,500 | **$5,000** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `1G1PE5SB1E7359912` |
-| [2017 Chrysler Pacifica Limited](https://www.maxcdjrnevada.com/bargain-inventory/index.htm) | 200,288 | **$7,000** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `2C4RC1GG1HR512651` |
+| [2007 Nissan Sentra 2.0 Sedan](https://www.maxcdjrnevada.com/bargain-inventory/index.htm) | 134,647 | **$4,641** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `3N1AB61E87L643224` |
+| [2014 Chevrolet Cruze 2LT Sedan](https://www.maxcdjrnevada.com/used/Chevrolet/2014-Chevrolet-Cruze-67282bbdac1857f472ee086420716ec8.htm) | 199,500 | **$4,980** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `1G1PE5SB1E7359912` |
+| [2015 Ford Escape SE](https://www.maxfordnevada.com/bargain-inventory/index.htm) | 207,210 | **$5,935** | Max Ford of Nevada (Nevada, MO) | 1 mi | `1FMCU0GX8FUA17372` |
+| [2002 Honda Civic LX Coupe](https://www.maxcdjrnevada.com/bargain-inventory/index.htm) | 232,125 | **$5,941** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `1HGEM22562L107457` |
+| [2015 GMC Terrain SLE-1](https://www.maxcdjrnevada.com/bargain-inventory/index.htm) | 193,619 | **$6,270** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `2GKFLVEKXF6144037` |
+| [2019 Chevrolet Cruze LS Sedan](https://www.maxfordnevada.com/used/Chevrolet/2019-Chevrolet-Cruze-4919f5f8ac181d9801f3d3769f0af167.htm) | 127,657 | **$6,855** | Max Ford of Nevada (Nevada, MO) | 1 mi | `1G1BC5SM3K7117717` |
+| [2017 Chrysler Pacifica Limited](https://www.maxcdjrnevada.com/used/Chrysler/2017-Chrysler-Pacifica-d7c4851cac1852839bb3a6f8190e18f4.htm) | 200,288 | **$7,500** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `2C4RC1GG1HR512651` |
+| [2015 Jeep Cherokee Latitude 4x4](https://www.maxcdjrnevada.com/bargain-inventory/index.htm) | 181,082 | **$7,700** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `1C4PJMCB2FW691490` |
+| [1994 Ford Ranger Super Cab XL](https://www.maxfordnevada.com/bargain-inventory/index.htm) | 100,000 | **$8,000** | Max Ford of Nevada (Nevada, MO) | 1 mi | `1FTCR14A9RPA22448` |
+| [2016 Jeep Renegade Trailhawk 4x4](https://www.maxcdjrnevada.com/used/Jeep/2016-Jeep-Renegade-77e4db6aac182cdbbea8f0cd477d4c3f.htm) | 137,869 | **$8,242** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `ZACCJBCT7GPC50206` |
+| [2012 Chevrolet Silverado 1500 LT 4WD](https://www.maxcdjrnevada.com/used/Chevrolet/2012-Chevrolet-Silverado-1500-4466193dac1808fcfd0c708f3916fff5.htm) | 291,755 | **$8,420** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `1GCRKSE79CZ167296` |
 | [2016 Chevrolet Spark LS](https://www.landerscadillacjoplin.com/priced-under-10k/) | 33,423 | **$8,489** | Landers Cadillac of Joplin (Joplin, MO) | 62 mi | `KL8CB6SA2GC594737` |
-| [2016 Nissan Juke SV](https://www.maxmotors71.com/used/Nissan/2016-Nissan-Juke-498baaf9ac18119335225975fa1357ec.htm) | 150,319 | **$8,700** | Max Motors of Nevada (Nevada, MO) | 1 mi | `JN8AF5MR2GT606406` |
+| [2016 Nissan Juke SV](https://www.maxfordnevada.com/used/Nissan/2016-Nissan-Juke-498baaf9ac18119335225975fa1357ec.htm) | 150,319 | **$8,700** | Max Motors of Nevada (Nevada, MO) | 1 mi | `JN8AF5MR2GT606406` |
 | [2015 BMW X1 sDrive28i](https://www.roperauto.com/inventory/used/bmw/x1/2015) | 90,913 | **$8,995** | Roper Used Cars (Joplin, MO) | 62 mi | `WBAVM1C52FV498721` |
-| [2019 Chevrolet Cruze LS Sedan](https://www.maxfordnevada.com/used/Chevrolet/2019-Chevrolet-Cruze-4919f5f8ac181d9801f3d3769f0af167.htm) | 127,657 | **$9,000** | Max Ford of Nevada (Nevada, MO) | 1 mi | `1G1BC5SM3K7117717` |
+| [2005 Ford Expedition XLT 4WD](https://www.maxcdjrnevada.com/used/Ford/2005-Ford-Expedition-2f5cf128ac1851f08c488474bd79fee4.htm) | 176,373 | **$9,000** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `1FMPU16525LA16732` |
+| [2016 Ford F-150 XL SuperCab 4WD](https://www.maxfordnevada.com/used/Ford/2016-Ford-F-150-1d50f5faac180700629ab5bcbee5bcb0.htm) | 169,321 | **$9,000** | Max Ford of Nevada (Nevada, MO) | 1 mi | `1FTEX1E87GFC94073` |
 | [2017 Lincoln MKC Premiere](https://www.capitalone.com/cars/vehicle-details/2017/Lincoln/MKC/Premiere/5LMCJ1C99HUL31490) | 128,611 | **$9,184** | Skyway Buick GMC (Joplin, MO) | 62 mi | `5LMCJ1C99HUL31490` |
 | [2020 Kia Sorento 3.3L LX V6](https://www.maxfordnevada.com/used/Kia/2020-Kia-Sorento-47cd71e7ac181d126e686eebf6410478.htm) | 141,845 | **$9,598** | Max Ford of Nevada (Nevada, MO) | 1 mi | `5XYPG4A53LG621601` |
-| [2005 Ford Expedition XLT 4WD](https://www.maxcdjrnevada.com/bargain-inventory/index.htm) | 176,373 | **$10,000** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `1FMPU16525LA16732` |
 | [2018 Jeep Cherokee Limited](https://www.roperauto.com/inventory) | 133,698 | **$10,995** | Roper Used Cars (Joplin, MO) | 62 mi | `1C4PJLDBXJD565522` |
 
 ## Tracked Price Drops & Dealer Discounts
 
+- **2014 Chevrolet Cruze 2LT Sedan** (`1G1PE5SB1E7359912`) — **-$20** drop -> Est. OTD **$6,085** (Max CDJR of Nevada, Nevada, MO)
+- **2019 Chevrolet Cruze LS Sedan** (`1G1BC5SM3K7117717`) — **-$2,145** drop -> Est. OTD **$8,110** (Max Ford of Nevada, Nevada, MO)
 - **2016 Nissan Juke SV** (`JN8AF5MR2GT606406`) — **-$1,550** drop -> Est. OTD **$10,125** (Max Motors of Nevada, Nevada, MO)
+- **2005 Ford Expedition XLT 4WD** (`1FMPU16525LA16732`) — **-$1,000** drop -> Est. OTD **$10,451** (Max CDJR of Nevada, Nevada, MO)
 - **2019 Subaru Forester Limited AWD (Nav + Harman Kardon)** (`JF2SKAUC8KH404294`) — **-$386** drop -> Est. OTD **$20,252** (Van Subaru, Kansas City, MO)
 - **2025 Nissan Altima 2.5 SV** (`1N4BL4DV6SN399523`) — **-$3,000** drop -> Est. OTD **$20,253** (Cable Dahmer Buick GMC of KC, Kansas City, MO)
 - **2024 Nissan Sentra SV** (`3N1AB8CVXRY316113`) — **-$1,847** drop -> Est. OTD **$20,341** (Warrensburg CDJR / Warrensburg Ford, Warrensburg, MO)
@@ -61,19 +73,28 @@
 - **2024 Subaru Forester Limited AWD (Nav + Harman Kardon + RAB)** (`JF2SKALC5RH509600`) — **-$5,160** drop -> Est. OTD **$32,990** (Max Ford of Butler, Butler, MO)
 - **2024 Toyota Camry Hybrid XLE (Driver Assist + Cold Weather)** (`4T1F31AKXRU064362`) — **-$3,574** drop -> Est. OTD **$33,050** (McCarthy Chevrolet Lee's Summit, Lee's Summit, MO)
 
-## Full Archive (69 Vehicles)
+## Full Archive (78 Vehicles)
 
 | Year | Make / Model / Trim | Miles | Base Price | Est. OTD | Profile | City | VIN |
 |---:|---|---:|---:|---:|---|---|---|
-| 2014 | Chevrolet Cruze 2LT Sedan | 199,500 | $5,000 | $6,107 | Open/Budget | Nevada, MO | `1G1PE5SB1E7359912` |
-| 2017 | Chrysler Pacifica Limited | 200,288 | $7,000 | $8,267 | Open/Budget | Nevada, MO | `2C4RC1GG1HR512651` |
+| 2007 | Nissan Sentra 2.0 Sedan | 134,647 | $4,641 | $5,717 | Open/Budget | Nevada, MO | `3N1AB61E87L643224` |
+| 2014 | Chevrolet Cruze 2LT Sedan | 199,500 | $4,980 | $6,085 | Open/Budget | Nevada, MO | `1G1PE5SB1E7359912` |
+| 2015 | Ford Escape SE | 207,210 | $5,935 | $7,122 | Open/Budget | Nevada, MO | `1FMCU0GX8FUA17372` |
+| 2002 | Honda Civic LX Coupe | 232,125 | $5,941 | $7,129 | Open/Budget | Nevada, MO | `1HGEM22562L107457` |
+| 2015 | GMC Terrain SLE-1 | 193,619 | $6,270 | $7,486 | Open/Budget | Nevada, MO | `2GKFLVEKXF6144037` |
+| 2019 | Chevrolet Cruze LS Sedan | 127,657 | $6,855 | $8,110 | Open/Budget | Nevada, MO | `1G1BC5SM3K7117717` |
+| 2017 | Chrysler Pacifica Limited | 200,288 | $7,500 | $8,810 | Open/Budget | Nevada, MO | `2C4RC1GG1HR512651` |
+| 2015 | Jeep Cherokee Latitude 4x4 | 181,082 | $7,700 | $9,039 | Open/Budget | Nevada, MO | `1C4PJMCB2FW691490` |
+| 1994 | Ford Ranger Super Cab XL | 100,000 | $8,000 | $9,365 | Open/Budget | Nevada, MO | `1FTCR14A9RPA22448` |
+| 2016 | Jeep Renegade Trailhawk 4x4 | 137,869 | $8,242 | $9,628 | Open/Budget | Nevada, MO | `ZACCJBCT7GPC50206` |
 | 2016 | Chevrolet Spark LS | 33,423 | $8,489 | $9,815 | Open/Budget | Joplin, MO | `KL8CB6SA2GC594737` |
+| 2012 | Chevrolet Silverado 1500 LT 4WD | 291,755 | $8,420 | $9,821 | Open/Budget | Nevada, MO | `1GCRKSE79CZ167296` |
 | 2015 | BMW X1 sDrive28i | 90,913 | $8,995 | $10,091 | Open/Budget | Joplin, MO | `WBAVM1C52FV498721` |
 | 2016 | Nissan Juke SV | 150,319 | $8,700 | $10,125 | Open/Budget | Nevada, MO | `JN8AF5MR2GT606406` |
 | 2017 | Lincoln MKC Premiere | 128,611 | $9,184 | $10,358 | Open/Budget | Joplin, MO | `5LMCJ1C99HUL31490` |
-| 2019 | Chevrolet Cruze LS Sedan | 127,657 | $9,000 | $10,439 | Open/Budget | Nevada, MO | `1G1BC5SM3K7117717` |
+| 2005 | Ford Expedition XLT 4WD | 176,373 | $9,000 | $10,451 | Open/Budget | Nevada, MO | `1FMPU16525LA16732` |
+| 2016 | Ford F-150 XL SuperCab 4WD | 169,321 | $9,000 | $10,451 | Open/Budget | Nevada, MO | `1FTEX1E87GFC94073` |
 | 2020 | Kia Sorento 3.3L LX V6 | 141,845 | $9,598 | $11,088 | Open/Budget | Nevada, MO | `5XYPG4A53LG621601` |
-| 2005 | Ford Expedition XLT 4WD | 176,373 | $10,000 | $11,537 | Open/Budget | Nevada, MO | `1FMPU16525LA16732` |
 | 2018 | Jeep Cherokee Limited | 133,698 | $10,995 | $12,251 | Open/Budget | Joplin, MO | `1C4PJLDBXJD565522` |
 | 2024 | Nissan Altima 2.5 SV (Non-Turbo) | 79,521 | $15,900 | $17,972 | Milo Teen | Lee's Summit, MO | `1N4BL4DV7RN327188` |
 | 2024 | Nissan Sentra SV | 56,781 | $16,913 | $19,033 | Milo Teen | Nevada, MO | `3N1AB8CV1RY304058` |
