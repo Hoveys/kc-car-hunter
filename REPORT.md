@@ -1,21 +1,21 @@
 # Milo's Car Hunter — Market Archive Report
 
-- **Last Updated:** 2026-12-21T01:46:20Z
+- **Last Updated:** 2026-12-21T14:11:40Z
 - **Live Dashboard:** https://cars.oveys.site/
 - **Nevada, MO Under-$10K Preset:** https://cars.oveys.site/?profile=nevada
-- **Total Unique Cars Archived (Never Deleted):** 65 (55 Milo Teen Rules · 10 Open/Budget)
-- **Price Drops Tracked:** 14
-- **Latest Sweep:** 2026-12-21 — Initial Nevada, MO & Joplin Under-$10K budget sweep
+- **Total Unique Cars Archived (Never Deleted):** 69 (59 Milo Teen Rules · 10 Open/Budget)
+- **Price Drops Tracked:** 16
+- **Latest Sweep:** 2026-12-21 — Daily 8:00 AM CT KC + Columbia sweep
 
 ## Top 5 Milo Teen Value Picks (Est. Lee's Summit 64086 OTD)
 
 | Score | Vehicle | Miles | Base Price | Dealer Fee | Est. 64086 OTD | Recalls | Dealer & City |
 |---:|---|---:|---:|---:|---:|---:|---|
+| **99** | [2025 Nissan Altima 2.5 SV](https://www.cabledahmerbuickgmcofkc.com/used-Kansas+City-2025-Nissan-Altima-25+SV-1N4BL4DV6SN399523) | 40,632 | $18,000 | $620 | **$20,253** | 0 | Cable Dahmer Buick GMC of KC (Kansas City, MO) |
 | **97** | [2025 Nissan Sentra SV Sedan](https://www.joemachensnissan.com/inventory/used-2025-nissan-sentra-sv-fwd-4d-sedan-3n1ab8cv8sy299902/) | 48,067 | $17,599 | $587 | **$19,785** | 0 | Joe Machens Nissan (Columbia, MO) |
 | **95** | [2024 Nissan Sentra SV Sedan](https://www.joemachensnissan.com/inventory/used-2024-nissan-sentra-sv-fwd-4d-sedan-3n1ab8cv4ry227587/) | 50,018 | $17,499 | $587 | **$19,676** | 0 | Joe Machens Nissan (Columbia, MO) |
 | **95** | [2025 Mazda Mazda3 2.5 S Select Sport Sedan](https://www.mazdaofcomo.com/viewdetails/used/3mzbpabm0sm456457/2025-mazda-mazda3-sedan-4dr-car) | 53,397 | $19,413 | $587 | **$21,755** | 0 | Mazda of Columbia / Joe Machens (Columbia, MO) |
-| **95** | [2025 Mazda Mazda3 2.5 S Select Sport](https://www.bobsightford.com/used/Mazda/2025-Mazda-Mazda3-lee-s-summit-mo-b873a469ac183a54b38bfd6f228cb619.htm) | 46,081 | $20,140 | $620 | **$22,577** | 0 | Bob Sight Ford (Lee's Summit, MO) |
-| **93** | [2024 Nissan Sentra SV](https://www.maxfordnevada.com/used/Nissan/2024-Nissan-Sentra-5c07b0c7ac18027767d8c26327ea7d57.htm) | 56,781 | $16,913 | $580 | **$19,033** | 3 | Max Ford of Nevada (Nevada, MO) |
+| **95** | [2025 Nissan Altima 2.5 SV](https://www.cabledahmerchevykc.com/used-Kansas+City-2025-Nissan-Altima-25+SV-1N4BL4DV3SN316369) | 45,270 | $19,500 | $620 | **$21,882** | 0 | Cable Dahmer Chevrolet of KC (Kansas City, MO) |
 
 ## Lowest Out-The-Door Prices — Milo Teen Rules (Lee's Summit 64086)
 
@@ -46,8 +46,10 @@
 
 - **2016 Nissan Juke SV** (`JN8AF5MR2GT606406`) — **-$1,550** drop -> Est. OTD **$10,125** (Max Motors of Nevada, Nevada, MO)
 - **2019 Subaru Forester Limited AWD (Nav + Harman Kardon)** (`JF2SKAUC8KH404294`) — **-$386** drop -> Est. OTD **$20,252** (Van Subaru, Kansas City, MO)
+- **2025 Nissan Altima 2.5 SV** (`1N4BL4DV6SN399523`) — **-$3,000** drop -> Est. OTD **$20,253** (Cable Dahmer Buick GMC of KC, Kansas City, MO)
 - **2024 Nissan Sentra SV** (`3N1AB8CVXRY316113`) — **-$1,847** drop -> Est. OTD **$20,341** (Warrensburg CDJR / Warrensburg Ford, Warrensburg, MO)
 - **2024 Nissan Altima 2.5 SV (Non-Turbo)** (`1N4BL4DV9RN409276`) — **-$3,196** drop -> Est. OTD **$21,050** (Warrensburg CDJR / Warrensburg Ford, Warrensburg, MO)
+- **2025 Nissan Altima 2.5 SV** (`1N4BL4DV3SN316369`) — **-$1,500** drop -> Est. OTD **$21,882** (Cable Dahmer Chevrolet of KC, Kansas City, MO)
 - **2024 Mazda CX-30 2.5 S Select Sport AWD** (`3MVDMBBM8RM661642`) — **-$2,284** drop -> Est. OTD **$22,348** (Warrensburg CDJR / Warrensburg Ford, Warrensburg, MO)
 - **2023 Nissan Altima 2.5 SR (SR Premium Pkg, Non-Turbo)** (`1N4BL4CV4PN419566`) — **-$2,525** drop -> Est. OTD **$22,922** (Joe Machens Nissan, Columbia, MO)
 - **2022 Mazda Mazda3 2.5 S Preferred Sedan** (`3MZBPACL9NM314117`) — **-$220** drop -> Est. OTD **$23,285** (Luther Mazda of Lee's Summit, Lee's Summit, MO)
@@ -59,7 +61,7 @@
 - **2024 Subaru Forester Limited AWD (Nav + Harman Kardon + RAB)** (`JF2SKALC5RH509600`) — **-$5,160** drop -> Est. OTD **$32,990** (Max Ford of Butler, Butler, MO)
 - **2024 Toyota Camry Hybrid XLE (Driver Assist + Cold Weather)** (`4T1F31AKXRU064362`) — **-$3,574** drop -> Est. OTD **$33,050** (McCarthy Chevrolet Lee's Summit, Lee's Summit, MO)
 
-## Full Archive (65 Vehicles)
+## Full Archive (69 Vehicles)
 
 | Year | Make / Model / Trim | Miles | Base Price | Est. OTD | Profile | City | VIN |
 |---:|---|---:|---:|---:|---|---|---|
@@ -84,6 +86,7 @@
 | 2025 | Nissan Altima 2.5 SV (Non-Turbo) | 56,746 | $17,595 | $19,743 | Milo Teen | Lee's Summit, MO | `1N4BL4DV7SN349973` |
 | 2025 | Nissan Sentra SV Sedan | 48,067 | $17,599 | $19,785 | Milo Teen | Columbia, MO | `3N1AB8CV8SY299902` |
 | 2019 | Subaru Forester Limited AWD (Nav + Harman Kardon) | 92,666 | $17,999 | $20,252 | Milo Teen | Kansas City, MO | `JF2SKAUC8KH404294` |
+| 2025 | Nissan Altima 2.5 SV | 40,632 | $18,000 | $20,253 | Milo Teen | Kansas City, MO | `1N4BL4DV6SN399523` |
 | 2024 | Mazda Mazda3 2.5 S Select Sport Sedan | 59,723 | $18,104 | $20,333 | Milo Teen | Columbia, MO | `3MZBPABM3RM426072` |
 | 2024 | Nissan Sentra SV | 59,721 | $18,081 | $20,341 | Milo Teen | Warrensburg, MO | `3N1AB8CVXRY316113` |
 | 2024 | Nissan Altima 2.5 SV (Non-Turbo) | 48,927 | $18,318 | $20,489 | Milo Teen | Olathe, KS | `1N4BL4DV7RN433074` |
@@ -92,6 +95,7 @@
 | 2024 | Nissan Sentra SV | 58,426 | $18,857 | $21,144 | Milo Teen | Nevada, MO | `3N1AB8CV4RY348720` |
 | 2025 | Nissan Sentra SV | 22,471 | $19,298 | $21,630 | Milo Teen | Columbia, MO | `3N1AB8CV9SY324709` |
 | 2025 | Mazda Mazda3 2.5 S Select Sport Sedan | 53,397 | $19,413 | $21,755 | Milo Teen | Columbia, MO | `3MZBPABM0SM456457` |
+| 2025 | Nissan Altima 2.5 SV | 45,270 | $19,500 | $21,882 | Milo Teen | Kansas City, MO | `1N4BL4DV3SN316369` |
 | 2024 | Mazda CX-30 2.5 S Select Sport AWD | 71,568 | $19,929 | $22,348 | Milo Teen | Warrensburg, MO | `3MVDMBBM8RM661642` |
 | 2025 | Mazda Mazda3 2.5 S Select Sport | 46,081 | $20,140 | $22,577 | Milo Teen | Lee's Summit, MO | `3MZBPABM8SM466699` |
 | 2018 | Honda Accord EX-L 1.5T (HondaTrue Used) | 73,482 | $20,435 | $22,854 | Milo Teen | Overland Park, KS | `1HGCV1F51JA236872` |
@@ -119,6 +123,8 @@
 | 2024 | Toyota Corolla SE | 36,465 | $24,498 | $26,702 | Milo Teen | Kansas City, KS | `JTDP4MCE8R3521867` |
 | 2019 | Honda Accord EX-L 1.5T (HondaTrue Used) | 32,854 | $24,000 | $26,726 | Milo Teen | Overland Park, KS | `1HGCV1F59KA110227` |
 | 2023 | Subaru Forester Touring AWD | 62,798 | $23,990 | $26,758 | Milo Teen | Kansas City, MO | `JF2SKARCXPH535873` |
+| 2025 | Mazda CX-5 2.5 S Select Package AWD | 35,015 | $24,245 | $26,814 | Milo Teen | Lee's Summit, MO | `JM3KFBBL0S0698825` |
+| 2025 | Mazda CX-5 2.5 S Preferred Package AWD | 42,848 | $24,515 | $27,107 | Milo Teen | Lee's Summit, MO | `JM3KFBCL3S0621218` |
 | 2024 | Toyota Corolla Hatchback XSE (Toyota Gold Certified) | 30,260 | $24,898 | $27,136 | Milo Teen | Kansas City, KS | `JTNC4MBE4R3231198` |
 | 2021 | Mazda CX-5 Grand Touring AWD (GT Premium Pkg) | 42,033 | $25,495 | $28,172 | Milo Teen | Lee's Summit, MO | `JM3KFBDM3M1492045` |
 | 2024 | Honda Civic EX Sedan | 31,204 | $25,435 | $28,284 | Milo Teen | Overland Park, KS | `2HGFE1F79RH302936` |

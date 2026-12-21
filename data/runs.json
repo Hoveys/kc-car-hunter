@@ -88,5 +88,15 @@
     "price_drops": 1,
     "skipped": 0,
     "total_archived": 65
+  },
+  {
+    "date": "2026-12-21",
+    "timestamp_utc": "2026-12-21T14:11:40Z",
+    "summary": "Daily 8:00 AM CT KC + Columbia sweep",
+    "added": 4,
+    "updated": 5,
+    "price_drops": 2,
+    "skipped": 0,
+    "total_archived": 69
   }
 ]
