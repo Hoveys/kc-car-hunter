@@ -1,5 +1,1179 @@
 [
   {
+    "vin": "1G1PE5SB1E7359912",
+    "year": 2014,
+    "make": "Chevrolet",
+    "model": "Cruze",
+    "trim": "2LT Sedan",
+    "body": "Sedan",
+    "drivetrain": "FWD",
+    "mileage": 199500,
+    "base_price": 5000,
+    "dealer_admin_fee": 580,
+    "selling_price": 5580,
+    "price_drop_amount": 0,
+    "mpg_city": 26,
+    "mpg_hwy": 38,
+    "exterior_color": "Tungsten Metallic",
+    "interior_color": "Black",
+    "engine": "1.4L ECOTEC Turbo I4",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Max CDJR of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Budget Pick",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1G1PE5SB1E7359912.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxcdjrnevada.com/bargain-inventory/index.htm",
+    "notes": "Right in Nevada, MO ($5,000 base / $5,580 upfront w/ $580 doc fee). 26/38 MPG commuter sedan sold as-is budget unit with MO safety inspection. High mileage (199.5k mi) — budget transportation pick.",
+    "nhtsa_decode": {
+      "year": "2014",
+      "make": "CHEVROLET",
+      "model": "Cruze",
+      "trim": "2LT",
+      "body": "Sedan/Saloon",
+      "drive": "",
+      "engine_l": "1.4",
+      "cylinders": "4",
+      "turbo": "Yes",
+      "fuel": "Gasoline",
+      "plant": "LORDSTOWN, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "16V502000",
+        "component": "ELECTRICAL SYSTEM:IGNITION",
+        "summary": "General Motors LLC (GM) is recalling certain model year 2016-2017 Buick Verano and 2016 Chevrolet Malibu as the electronic park lock lever may allow the ignition key to be removed without the transmission being in PARK.  Also, certain 2013 Buick Encore,  2011 Buick Regal, 2013-2014 Buick Verano, 2011-2016 Chevrolet Cruze, 2010-2013 Chevrolet Equinox  2013-2015 Chevrolet Malibu, and 2011-2013 GMC Terrain vehicles may have been serviced with similar defective replacement electronic park lock levers.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 114, \"Theft Protection and Rollaway Prevention.\"",
+        "remedy": "GM will notify owners, and dealers will inspect and if necessary replace the key cylinder lock housing, free of charge.  The recall began on October 14, 2016.  Owners may contact Chevrolet customer service at 1-800-222-1020, Buick 1-800-521-7300, and GMC 1-800-462-8782.  GM's number for this recall is 50490 and 50491.",
+        "date": "05/07/2016"
+      },
+      {
+        "campaign": "14V417000",
+        "component": "EQUIPMENT:ELECTRICAL",
+        "summary": "General Motors LLC (GM) is recalling certain model year 2013-2014 Buick Encore all-wheel-drive vehicles manufactured August 23, 2012, to September 9, 2013; Verano vehicles manufactured August 8, 2012, to June 20, 2013; Chevrolet Cruze vehicles manufactured August 7, 2012, to August 16, 2013, and 2012-2014 Chevrolet Sonic vehicles manufactured May 10, 2011, to August 16, 2012 equipped with a Calix oil pan/block heater.  In cold temperatures, the insulation on the engine block heater cord can become damaged, allowing the wires to be exposed.",
+        "remedy": "GM will notify owners, and dealers will replace the engine oil pan/block heater cord with a new cord that is rated for temperatures of minus 40 degree Celsius.  The recall began in August 2014.  Owners may contact Buick customer service at 1-800-521-7300 or Chevrolet customer service at 1-800-222-1020.  GM's number for this recall is 14257.",
+        "date": "02/07/2014"
+      },
+      {
+        "campaign": "15V442000",
+        "component": "STEERING",
+        "summary": "General Motors LLC (GM) is recalling certain model year 2014-2015 Chevrolet Cruze vehicles manufactured November 8, 2013, to March 12, 2015, and 2015 Chevrolet Volt vehicles manufactured April 11, 2014.  In the affected vehicles, the inner tie rod may not be tightened to specification allowing the tie rod to separate from the steering gear.",
+        "remedy": "GM will notify owners, and dealers will replace the steering gear assembly, free of charge. The recall began on July 28, 2015. Owners may contact Chevrolet customer service at 1-800-222-1020. GM's number for this recall is 15386.",
+        "date": "10/07/2015"
+      },
+      {
+        "campaign": "14V151000",
+        "component": "POWER TRAIN:AXLE ASSEMBLY:AXLE SHAFT",
+        "summary": "General Motors LLC (GM) is recalling certain model year 2013 and 2014 Chevrolet Cruze vehicles equipped with a 1.4L turbo engine, and manufactured between November 28, 2012, and March 7, 2014.  On the affected vehicles, the right front half shaft may fracture and separate.",
+        "remedy": "GM will notify owners, and dealers will inspect and replace the right half shaft, as needed, free of charge.  Parts for the remedy are not currently available.  GM will send an interim letter to owners in May 2014.  A second owner letter will be mailed when parts are available.  Owners may contact Chevrolet at 1-866-694-6546.  GM's number for this recall is 14079.  This is an expansion of recall 13V-452.  NOTE:  Some vehicles subject to this recall were subject to the recall campaign initiated in 2013.  Some of those vehicles were repaired using defective parts.  Those owners will be advised that they must have their vehicles remedied again under this campaign and that having the earlier recall completed did not remedy their vehicles.",
+        "date": "31/03/2014"
+      },
+      {
+        "campaign": "14V372000",
+        "component": "AIR BAGS",
+        "summary": "General Motors LLC (GM) is recalling certain model year 2013-2014 Chevrolet Cruze vehicles.  In the affected vehicles, the driver's front air bag inflator may have been manufactured with an incorrect part.",
+        "remedy": "GM will notify owners, and dealers will replace the driver side air bag, free of charge.  The recall began on June 28, 2014.   Owners may contact Chevrolet customer service at 1-800-222-1020.  GM's number for this recall is 14305.",
+        "date": "26/06/2014"
+      },
+      {
+        "campaign": "14V092000",
+        "component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+        "summary": "General Motors LLC (GM) is recalling certain model year 2014 Buick Regal, LaCrosse, Verano, and Enclave, and Chevrolet  Impala, Malibu, Cruze, and Traverse, and GMC Acadia vehicles equipped with automatic transmissions.  In the affected vehicles, the transmission shift cable adjuster may disengage from the transmission shift lever.  As such, these vehicles do not conform to Federal Motor Vehicle Safety Standard (FMVSS) number 102, \"Transmission Shift Lever Sequence, Starter Interlock, and Transmission Braking Effect.\" They also fail to conform to FMVSS number 114, \"Theft Protection and Rollaway Prevention.\"",
+        "remedy": "General Motors will notify owners, and dealers will inspect and replace any affected transmission shift cable adjusters, free of charge.  The recall began on April 10, 2014.  Chevrolet owners may contact General Motors at 1-800-222-1020, Buick owners at 1-800-521-7300, and GMC owners at 1-800-462-8782.  General Motors' number associated with this recall is 14048.",
+        "date": "21/02/2014"
+      },
+      {
+        "campaign": "13V452000",
+        "component": "POWER TRAIN:AXLE ASSEMBLY:AXLE SHAFT",
+        "summary": "General Motors (GM) is recalling certain model year 2013 and 2014 Chevrolet Cruze vehicles equipped with manual transmissions (MF3/MR5) and manufactured January 24, 2013, through August 1, 2013.  On the affected vehicles, the right front half shaft may fracture and separate.",
+        "remedy": "General Motors has notified owners.  Dealers will replace the half shaft assembly, free of charge.  The safety recall began on October 15, 2013.  Owners may contact General Motors at 1-800-521-7300.  This is General Motors campaign number 13276.",
+        "date": "23/09/2013"
+      },
+      {
+        "campaign": "23V674000",
+        "component": "AIR BAGS:SIDE/WINDOW",
+        "summary": "General Motors, LLC (GM) is recalling certain 2014 Buick Verano and Chevrolet Cruze vehicles.  The left and/or right-side roof-rail air bag (RRAB) inflators located on the roof rails above the headliner, may rupture at the inflator weld joint.",
+        "remedy": "Dealers will replace the left and/or right-side RRAB modules, free of charge.  Owner notification letters were mailed July 12, 2024.  Owners may contact Buick customer service at 1-800-521-7300 or Chevrolet customer service at 1-800-222-1020.  GM's number for this recall is N232408490.",
+        "date": "20/09/2023"
+      },
+      {
+        "campaign": "23V870000",
+        "component": "AIR BAGS:SIDE/WINDOW",
+        "summary": "General Motors, LLC (GM) is recalling certain 2014 Buick Verano and Chevrolet Cruze vehicles.  The left and/or right-side roof-rail air bag (RRAB) inflators may rupture at the inflator weld joint.  This recall is an expansion of Recall 23V-674.",
+        "remedy": "Dealers will replace the left and/or right-side RRAB modules as necessary, free of charge.  Owner notification letters were mailed July 22, 2024.  Owners may contact Buick customer service at 1-800-521-7300 and Chevrolet customer service at 1-800-222-1020.  GM's number for this recall is N232425640.",
+        "date": "21/12/2023"
+      },
+      {
+        "campaign": "25V764000",
+        "component": "AIR BAGS:SIDE/WINDOW",
+        "summary": "General Motors, LLC (GM) is recalling certain 2014 Buick Verano and Chevrolet Cruze vehicles. The left and/or right-side roof-rail air bag (RRAB) inflators located on the roof rails above the headliner, may rupture at the inflator weld joint.",
+        "remedy": "Dealers will replace the left and/or right-side RRAB modules, free of charge. Owner notification letters were mailed December 5, 2025. Owners may contact Buick customer service at 1-800-521-7300 or Chevrolet customer service at 1-800-222-1020. GM's number for this recall is N252530830. This recall is an expansion of previous NHTSA recall numbers 23V674 and 23V870.",
+        "date": "06/11/2025"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 5000,
+        "admin_fee": 580,
+        "selling_price": 5580
+      }
+    ],
+    "est_otd": 6107,
+    "otd_breakdown": {
+      "base_price": 5000,
+      "doc_fee": 580,
+      "mo_tax_86": 430,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 6107
+    },
+    "value_score": 69,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 199,500 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "2C4RC1GG1HR512651",
+    "year": 2017,
+    "make": "Chrysler",
+    "model": "Pacifica",
+    "trim": "Limited",
+    "body": "Minivan",
+    "drivetrain": "FWD",
+    "mileage": 200288,
+    "base_price": 7000,
+    "dealer_admin_fee": 580,
+    "selling_price": 7580,
+    "price_drop_amount": 0,
+    "mpg_city": 19,
+    "mpg_hwy": 28,
+    "exterior_color": "Jazz Blue Pearlcoat",
+    "interior_color": "Black/Deep Mocha",
+    "engine": "3.6L Pentastar V6",
+    "transmission": "9-Speed Automatic",
+    "dealer": "Max CDJR of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Budget Pick",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/2C4RC1GG1HR512651.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxcdjrnevada.com/bargain-inventory/index.htm",
+    "notes": "Local Nevada, MO Limited-trim minivan ($7,000 base / $7,580 upfront) with CARFAX Great Value badge, 3.6L V6, Stow 'n Go versatility, and 19/28 MPG.",
+    "nhtsa_decode": {
+      "year": "2017",
+      "make": "CHRYSLER",
+      "model": "Pacifica",
+      "trim": "Limited",
+      "body": "Minivan",
+      "drive": "FWD/Front-Wheel Drive",
+      "engine_l": "3.6",
+      "cylinders": "6",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "WINDSOR, CANADA",
+      "bsm_vpic": "Standard",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "18V395000",
+        "component": "ELECTRICAL SYSTEM:IGNITION:ANTI-THEFT:CONTROL MODULE",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2017-2018 Chrysler Pacifica vehicles.  The Manual Park Release (MPR) plug may be removed without a tool.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 114, \"Theft Protection.\"",
+        "remedy": "Chrysler will notify owners, and dealers will replace the MPR plug, free of charge.  The recall began July 9, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U50.",
+        "date": "14/06/2018"
+      },
+      {
+        "campaign": "18V332000",
+        "component": "ELECTRICAL SYSTEM:WIRING",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2014-2018 Dodge Journey, Charger and Durango, RAM 2500, 3500, 3500 Cab Chassis (more than 10,000lb), 4500 Cab Chassis and 5500 Cab Chassis, Jeep Cherokee and Grand Cherokee and Chrysler 300, 2014-2019 RAM 1500, 2015-2018 Dodge Challenger, 2015-2017 Chrysler 200, 2016-2018 RAM 3500 Cab Chassis (less than 10,000 lb), 2017-2018 Chrysler Pacifica and 2018 Jeep Wrangler vehicles.  These vehicles are being recalled to address a defect that could prevent the cruise control system from disengaging.  If, when using cruise control, there is a short circuit within the vehicle's wiring, the driver may not be able to shut off the cruise control either by depressing the brake pedal or manually turning the system off once it has been engaged, resulting in either the vehicle maintaining its current speed or possibly accelerating.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect the software, and perform a software flash on the engine or powertrain control module, free of charge.  The recall began June 4, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Note: Owners are advised to stop using cruise control until the software update has been performed.  In the event that cruise control cannot be disengaged while driving, owners should firmly and steadily apply the brakes and shift the transmission to neutral, placing the vehicle in park once it has stopped.",
+        "date": "17/05/2018"
+      },
+      {
+        "campaign": "19V348000",
+        "component": "ELECTRICAL SYSTEM:12V/24V/48V BATTERY",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2017-2019 Pacifica vehicles equipped with engine stop/start systems.  A loose battery ground connection may result in an intermittent loss of power steering assist and/or a stall.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect the battery ground surfaces, clean the contact surfaces as needed, and properly reassemble the ground connection, free of charge.  The recall began May 24, 2019.  Owners may contact Chrysler customer service at 1-800-853-1403.  FCA US' number for this recall is V53.",
+        "date": "09/05/2019"
+      },
+      {
+        "campaign": "16V490000",
+        "component": "SEAT BELTS:REAR/OTHER",
+        "summary": "Chrysler (FCA US LLC) is recalling certain model year 2017 Pacifica vehicles manufactured February 22, 2016, through April 28, 2016.  The center overhead seat belt stow clip may fracture and prevent use of the seat belt in the third-row and/or second-row center passenger seat (if so equipped).",
+        "remedy": "Chrysler will notify owners, and dealers will replace the third-row and, if necessary, second-row center overhead seat belt stow bezel, free of charge.  The recall began on July 14, 2016.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is S42.",
+        "date": "30/06/2016"
+      },
+      {
+        "campaign": "17V482000",
+        "component": "POWER TRAIN:DRIVELINE:DIFFERENTIAL UNIT",
+        "summary": "Vantage Mobility International, LLC (VMI) is recalling certain 2017 Chrysler Pacifica lowered floor vehicles modified by VMI.  The rear pinion bracket on both sides of the vehicle may crack, causing the axle not to be centered and the wheel to wobble.",
+        "remedy": "VMI will notify owners, and dealers will replace the pinion brackets, free of charge.  The recall began on August 14, 2017.  Owners may contact VMI customer service at 1-800-488-9082.  VMI's number for this recall is PAC20170728.",
+        "date": "28/07/2017"
+      },
+      {
+        "campaign": "17V342000",
+        "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:HOSES, LINES/PIPING, AND FITTINGS",
+        "summary": "Vantage Mobility International, LLC (Vantage Mobility) is recalling certain 2017 Chrysler Pacifica lowered floor vans modified by Vantage Mobility for wheelchair accessibility.  The affected vans have rear brake lines that might have been crossed during the modification.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 135, \"Light Vehicle Brake Systems.\"",
+        "remedy": "Vantage Mobility will notify owners, and dealers will correct the rear brake line attachments, free of charge.  The recall began on July 3, 2017.  Owners may contact Vantage Mobility customer service at 1-800-488-9082.  Vantage Mobility's number for this recall is Pac-20170525.",
+        "date": "25/05/2017"
+      },
+      {
+        "campaign": "18V049000",
+        "component": "ELECTRICAL SYSTEM:SOFTWARE",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2017 Chrysler Pacifica vehicles equipped with a 3.6l engine.  The engine control software may become out of sync with the crankshaft position sensor, possibly resulting in an engine stall.",
+        "remedy": "Chrysler will notify owners, and dealers will update the engine control software, free of charge.  The recall began March 7, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U01.",
+        "date": "11/01/2018"
+      },
+      {
+        "campaign": "17V542000",
+        "component": "SEAT BELTS:REAR/OTHER",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2017-2018 Chrysler Pacifica vehicles equipped with the 8-passenger seating option.  In certain passenger seating and vehicle situations, the second-row center seating position seat belt buckle could cause the left outboard seat belt to become unlatched.",
+        "remedy": "Chrysler will notify owners, and dealers will install a shorter second-row seat belt buckle, free of charge.  The recall began October 26, 2017.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is T54.",
+        "date": "31/08/2017"
+      },
+      {
+        "campaign": "23V010000",
+        "component": "ELECTRICAL SYSTEM:WIRING:CONNECTORS/PLUGS/RECEPTACLES",
+        "summary": "Chrysler (FCA US, LLC) is recalling certain 2017-2023 Pacifica Plug-In Hybrid Electric vehicles (PHEVs).  An internal transmission wiring connector may short circuit, resulting in an unexpected engine shutdown.",
+        "remedy": "Dealers will update the Power Inverter Module (PIM) software and, if necessary, update the instrument panel cluster (IPC) and the electronic control module (ECM) software, free of charge.  FCA US will notify dealers and begin notifying owners on or about:  03/21/2023 for 2021 model year vehicles, 05/02/2023 for 2019-2020 model year vehicles, and 06/15/2023 for 2017-2018 model year vehicles.  FCA began notifying owners on February 23, 2023.  Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's number for this recall is 03A.",
+        "date": "17/01/2023"
+      },
+      {
+        "campaign": "25V876000",
+        "component": "EQUIPMENT ADAPTIVE/MOBILITY:WHEELCHAIR RESTRAINTS/SECUREMENT:LATCH/ANCHOR:",
+        "summary": "Rollx Vans (Rollx) is recalling certain GMC Yukon, Sierra, Chevrolet Express 2500, Ford Transit, E-250, Toyota Sienna, Sienna Hybrid, Honda Odyssey, Chrysler Town and Country, Voyager, Pacifica, Dodge Grand Caravan, and Ram Promaster vehicles equipped with QRT-Deluxe and QRT-Max wheelchair restraints. Please refer to Rollx's recall report for specific model year information. The retractors may not lock, preventing the wheelchair from being properly secured.",
+        "remedy": "Rollx will work with Q'Straint to inspect and replace the retractors as necessary, free of charge. Owner notification letters were mailed February 5, 2026. Owners may contact Rollx's customer service at 1-800-956-6668.",
+        "date": "18/12/2025"
+      },
+      {
+        "campaign": "18V524000",
+        "component": "ELECTRICAL SYSTEM:WIRING:FRONT UNDERHOOD",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018 Jeep Renegade, Compass and Grand Cherokee, RAM 1500 and Promaster, Fiat 500x, Dodge Journey, Challenger, Charger and Durango and Chrysler 300x vehicles, 2017-2018 Jeep Wrangler, Dodge Grand Caravan and Chrysler Town and Country vehicles and 2018-2019 Jeep Cherokee and 2018 Chrysler Pacifica and Pacifica Hybrid vehicles.  The powertrain control module may be equipped with a voltage regulator chip in the circuit board that may fail, causing a stall or a no start condition.",
+        "remedy": "Chrysler will notify owners, and dealers will replace the powertrain control module, free of charge.  The recall began October 2, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U87.",
+        "date": "09/08/2018"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 7000,
+        "admin_fee": 580,
+        "selling_price": 7580
+      }
+    ],
+    "est_otd": 8267,
+    "otd_breakdown": {
+      "base_price": 7000,
+      "doc_fee": 580,
+      "mo_tax_86": 602,
+      "title_reg": 85,
+      "needs_inspection": false,
+      "est_otd": 8267
+    },
+    "value_score": 69,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 200,288 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "KL8CB6SA2GC594737",
+    "year": 2016,
+    "make": "Chevrolet",
+    "model": "Spark",
+    "trim": "LS",
+    "body": "Hatchback",
+    "drivetrain": "FWD",
+    "mileage": 33423,
+    "base_price": 8489,
+    "dealer_admin_fee": 499,
+    "selling_price": 8988,
+    "price_drop_amount": 0,
+    "mpg_city": 30,
+    "mpg_hwy": 39,
+    "exterior_color": "Electric Blue",
+    "interior_color": "Jet Black",
+    "engine": "1.4L I4",
+    "transmission": "Automatic",
+    "dealer": "Landers Cadillac of Joplin",
+    "city": "Joplin",
+    "state": "MO",
+    "distance_mi": 149,
+    "corridor": "Springfield / Joplin",
+    "iihs_tier": "Budget Pick",
+    "bsm_verified": false,
+    "android_auto_verified": true,
+    "bluetooth_verified": true,
+    "search_profile": "budget",
+    "one_owner": true,
+    "cpo": false,
+    "photo": "photos/KL8CB6SA2GC594737.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.landerscadillacjoplin.com/priced-under-10k/",
+    "notes": "Standout low-mileage under-$10k find (~60 mi S of Nevada in Joplin)! Only 33,423 miles, 1-Owner Clean CARFAX (MO-owned since new), 30/39 MPG, MyLink w/ Android Auto & Apple CarPlay, backup camera.",
+    "nhtsa_decode": {
+      "year": "2016",
+      "make": "CHEVROLET",
+      "model": "Spark",
+      "trim": "LS",
+      "body": "Hatchback/Liftback/Notchback",
+      "drive": "",
+      "engine_l": "1.4",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "CHANGWON, SOUTH KOREA",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "17V307000",
+        "component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+        "summary": "General Motors LLC (GM) is recalling certain 2016-2017 Chevrolet Spark vehicles.  In the event of a crash, if a young child is seated improperly and not wearing a seat belt while in the front passenger seat, deployment of the front passenger air bag may injure the occupant's neck.  As such, these vehicles fail to comply with the requirements of Federal Motor Safety Standard (FMVSS) number 208, \"Occupant Crash Protection.\"",
+        "remedy": "GM will notify owners, and dealers will replace the passenger air bag module, free of charge.  The recall began July 5, 2017. Owners may contact GM customer service at 1-800-222-1020.  GM's number for this recall is 17199.",
+        "date": "09/05/2017"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 8489,
+        "admin_fee": 499,
+        "selling_price": 8988
+      }
+    ],
+    "est_otd": 9815,
+    "otd_breakdown": {
+      "base_price": 8489,
+      "doc_fee": 499,
+      "mo_tax_86": 730,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 9815
+    },
+    "value_score": 91,
+    "lat": 37.0842,
+    "lng": -94.5133,
+    "distance_nevada_mi": 62,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Dual-side BSM not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "WBAVM1C52FV498721",
+    "year": 2015,
+    "make": "BMW",
+    "model": "X1",
+    "trim": "sDrive28i",
+    "body": "SUV",
+    "drivetrain": "RWD",
+    "mileage": 90913,
+    "base_price": 8995,
+    "dealer_admin_fee": 225,
+    "selling_price": 9220,
+    "price_drop_amount": 0,
+    "mpg_city": 23,
+    "mpg_hwy": 34,
+    "exterior_color": "Silver",
+    "interior_color": "Black",
+    "engine": "2.0L Turbo I4",
+    "transmission": "8-Speed Automatic",
+    "dealer": "Roper Used Cars",
+    "city": "Joplin",
+    "state": "MO",
+    "distance_mi": 149,
+    "corridor": "Springfield / Joplin",
+    "iihs_tier": "Budget Pick",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/WBAVM1C52FV498721.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.roperauto.com/inventory/used/bmw/x1/2015",
+    "notes": "Under 100k miles (90,913 mi) at Roper Used Cars in Joplin ($8,995 base + low $225 doc fee = $9,220). 2.0L turbo I4, 8-speed auto, 23/34 MPG, leather seats, Bluetooth.",
+    "nhtsa_decode": {
+      "year": "2015",
+      "make": "BMW",
+      "model": "X1",
+      "trim": "sDrive28i",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "",
+      "engine_l": "",
+      "cylinders": "",
+      "turbo": "No",
+      "fuel": "",
+      "plant": "LEIPZIG, GERMANY",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "20V017000",
+        "component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE",
+        "summary": "BMW of North America, LLC (BMW) is recalling certain 2008-2013 128i and 135i Convertibles, 128i, 135i, and M Coupes, 2007-2010 X3 30si and X3 xDrive30i, 2013-2015 X1 sDrive28i, X1 xDrive28i and X1 xDrive35i, 2007-2013 328i, 328i xDrive, 335i, 335is, 335i xDrive and M3 Coupes, 2006-2011 328i, 328xi, 328i xDrive, 325i, 325xi, 330i, 330xi, 335i, 335xi, 335i\r\nxDrive and M3, 2009-2011 335D, 2006-2012 325xi, 328i, 328xi and 328i xDrive, 2010-2011 X6 ActiveHybrid, 2007-2013 328i, 335i, 335is, M3 Coupes, X5 30si, X5 xDrive30i, X5 xDrive35i, X5 48i, X5 xDrive48i, X5 xDrive50i and X5 M, 2009-2013 X5 xDrive35d and 2008-2014 X6 xDrive35i, X6 xDrive50i and X6M vehicles equipped with non-desiccated driver frontal air bag inflators containing phase stabilized ammonium nitrate (PSAN) that were used as interim remedy parts for previous Takata recalls.  These inflators may explode due to propellant degradation occurring after long-term exposure to high absolute humidity, high temperatures, and high temperature cycling.",
+        "remedy": "BMW will notify owners, and dealers will replace the driver air bag.  On X5 and X6 vehicles, only the inflator will be replaced.  All repairs will be performed free of charge.  The recall began March 11, 2020.  Owners may contact BMW customer service at 1-800-525-7417.",
+        "date": "15/01/2020"
+      },
+      {
+        "campaign": "24V608000",
+        "component": "ENGINE AND ENGINE COOLING:COOLING SYSTEM:PUMP",
+        "summary": "BMW of North America, LLC. (BMW) is recalling certain 2012-2015 X1 sDrive28i, X1 xDrive28i, 2012-2016 Z4 sDrive28i, 528i, 528i xDrive, 328i, 328xi, 2016-2018 X5 xdrive 40e, 2014-2016 228i, 228xi, 428i, 428i xDrive, 328xi Gran Turismo, 2013-2017 X3 sDrive28i, X3 xDrive28i, 2015-2018 X4 xDrive28i, 2015-2016 428xi vehicles.  An improperly sealed electrical connector on the water pump may be exposed to water and short circuit.",
+        "remedy": "Dealers will inspect and replace the water pump and plug connector as necessary, and install a protective shield, free of charge.  Owner notification letters were mailed on March 28, 2025.  Owners may contact BMW customer service at 1-800-525-7417.",
+        "date": "14/08/2024"
+      },
+      {
+        "campaign": "26V733000",
+        "component": "ELECTRICAL SYSTEM:WIRING:CONNECTORS/PLUGS/RECEPTACLES",
+        "summary": "BMW of North America, LLC (BMW) is recalling certain 2012-2016 3 Series, 5 Series, Z4, 2012-2015 X1, 2013-2017 X3, 2015-2016 4 Series Gran Coupe, 2 Series Convertible, 2014-2016 328xi Gran Turismo, 2 Series Coupe, 4 Series Convertible, 3 Series Coupe, 3 Series Sportswagon, 2015-2018 X4, and 2016-2018 X5 xDrive40e vehicles. An improperly sealed electrical connector on the water pump may be exposed to water and short circuit.",
+        "remedy": "Owners are advised to park their vehicles outside and away from structures until the recall remedy is completed. The remedy is currently under development. Owner notification letters are expected to be mailed in December 2026. Owners may contact BMW customer service at 1-800-525-7417. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning December 25, 2026. This recall replaces NHTSA recall number 24V608. Vehicles already repaired under the previous recall will need to have the new remedy completed.",
+        "date": "04/11/2026"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 8995,
+        "admin_fee": 225,
+        "selling_price": 9220
+      }
+    ],
+    "est_otd": 10091,
+    "otd_breakdown": {
+      "base_price": 8995,
+      "doc_fee": 225,
+      "mo_tax_86": 774,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 10091
+    },
+    "value_score": 73,
+    "lat": 37.0842,
+    "lng": -94.5133,
+    "distance_nevada_mi": 62,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "JN8AF5MR2GT606406",
+    "year": 2016,
+    "make": "Nissan",
+    "model": "Juke",
+    "trim": "SV",
+    "body": "SUV",
+    "drivetrain": "FWD",
+    "mileage": 150319,
+    "base_price": 8700,
+    "dealer_admin_fee": 580,
+    "selling_price": 9280,
+    "price_drop_amount": 1550,
+    "mpg_city": 28,
+    "mpg_hwy": 32,
+    "exterior_color": "Cayenne Red",
+    "interior_color": "Black/Red",
+    "engine": "1.6L Turbo I4",
+    "transmission": "Xtronic CVT",
+    "dealer": "Max Motors of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Budget Pick",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "budget",
+    "one_owner": true,
+    "cpo": false,
+    "photo": "photos/JN8AF5MR2GT606406.jpg",
+    "photo_type": "exact_vin",
+    "listing_url": "https://www.maxmotors71.com/used/Nissan/2016-Nissan-Juke-498baaf9ac18119335225975fa1357ec.htm",
+    "notes": "Right in Nevada, MO ($8,700 base / $9,280 upfront after -$1,550 Max Discount)! CARFAX 1-Owner, Clean CARFAX, power moonroof, Rockford Fosgate audio, backup camera, push-button start, 28/32 MPG.",
+    "nhtsa_decode": {
+      "year": "2016",
+      "make": "NISSAN",
+      "model": "Juke",
+      "trim": "Base/Nismo",
+      "body": "Crossover Utility Vehicle [CUV]",
+      "drive": "4x2",
+      "engine_l": "1.6",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "OPPAMA PLANT, YOKOSUKA-SHI, JAPAN",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "18V086000",
+        "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:MASTER CYLINDER",
+        "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2015-2017 Nissan Juke Nismo RS vehicles.  Due to a problem within the brake master cylinder, brake fluid may leak into the brake booster, reducing brake performance.",
+        "remedy": "Nissan will notify owners, and dealers will replace the brake master cylinder, free of charge.  The recall began March 19, 2018.  Owners may contact Nissan customer service at 1-800-647-7261.",
+        "date": "31/01/2018"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "price_drop",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 8700,
+        "admin_fee": 580,
+        "selling_price": 9280
+      }
+    ],
+    "est_otd": 10125,
+    "otd_breakdown": {
+      "base_price": 8700,
+      "doc_fee": 580,
+      "mo_tax_86": 748,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 10125
+    },
+    "value_score": 76,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 150,319 >= 100,000",
+      "Hard skip: Pre-2020 Nissan (2016)",
+      "Hard skip: Nissan Juke excluded",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "5LMCJ1C99HUL31490",
+    "year": 2017,
+    "make": "Lincoln",
+    "model": "MKC",
+    "trim": "Premiere",
+    "body": "SUV",
+    "drivetrain": "FWD",
+    "mileage": 128611,
+    "base_price": 9184,
+    "dealer_admin_fee": 299,
+    "selling_price": 9483,
+    "price_drop_amount": 0,
+    "mpg_city": 21,
+    "mpg_hwy": 28,
+    "exterior_color": "Silver",
+    "interior_color": "Black",
+    "engine": "2.0L EcoBoost Turbo I4",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Skyway Buick GMC",
+    "city": "Joplin",
+    "state": "MO",
+    "distance_mi": 149,
+    "corridor": "Springfield / Joplin",
+    "iihs_tier": "Budget Pick",
+    "bsm_verified": false,
+    "android_auto_verified": true,
+    "bluetooth_verified": true,
+    "search_profile": "budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/5LMCJ1C99HUL31490.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.capitalone.com/cars/vehicle-details/2017/Lincoln/MKC/Premiere/5LMCJ1C99HUL31490",
+    "notes": "Joplin compact luxury crossover ($9,184 base + low $299 Skyway doc fee). Heated leather seats, power liftgate, remote start, rear parking sensors, SYNC 3 w/ Android Auto & Apple CarPlay.",
+    "nhtsa_decode": {
+      "year": "2017",
+      "make": "LINCOLN",
+      "model": "MKC",
+      "trim": "Premier",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "4x2",
+      "engine_l": "2.0",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "LOUISVILLE, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "23V378000",
+        "component": "ENGINE",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Lincoln MKC vehicles.  The battery monitor sensor may short-circuit and overheat, causing a fire in the engine compartment while parked or driving.",
+        "remedy": "Owners are advised to park outside and away from structures until the recall repair is complete.  Dealers will add an in-line fuse to the battery monitor sensor power circuit, free of charge.  Owner notification letters were mailed August 8, 2023.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23S28.",
+        "date": "26/05/2023"
+      },
+      {
+        "campaign": "25V572000",
+        "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Lincoln MKC, Mustang, F-350 SD, F-250 SD, F-450 SD, 2015-2017 Lincoln Navigator, Expedition, 2015-2018 Edge, Transit Connect, 2016-2019 F-550 SD, Transit, 2017-2019 Econoline, and 2019 Ranger vehicles. The rearview camera may display a distorted, inverted, or blank image when the vehicle is in reverse.",
+        "remedy": "Dealers will inspect and replace the rearview camera as necessary, free of charge. Owner notification letters were mailed January 13, 2026.  Ford owners will receive letters in phases, beginning January 2026 and December 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S89. This recall expands previous NHTSA recall number 25V270. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning September 8, 2025.",
+        "date": "04/09/2025"
+      },
+      {
+        "campaign": "25V685000",
+        "component": "EQUIPMENT:ELECTRICAL:ENGINE BLOCK HEATER",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2016-2019 Lincoln MKC, 2016-2023 Explorer, 2019-2020 Fusion, 2019-2024 Ranger, 2020-2022 Lincoln Corsair, Escape, 2021-2024 Bronco, Bronco Sport, and 2022-2024 Maverick vehicles. The engine block heater may crack and develop a coolant leak, causing it to short circuit when the block heater is plugged in.",
+        "remedy": "Owners are advised not to plug in their block heater until the vehicle is remedied. Dealers will replace the block heater, free of charge. Owners will also have a alternative option to replace engine block heater element with a threaded blanking plug, and remove the block heater electrical cord. Interim letters, notifying owners of the safety risk, were mailed December 3, 2025. Additional letters will be sent once the final remedy is available, anticipated December 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SA4. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 15, 2025.",
+        "date": "10/10/2025"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 9184,
+        "admin_fee": 299,
+        "selling_price": 9483
+      }
+    ],
+    "est_otd": 10358,
+    "otd_breakdown": {
+      "base_price": 9184,
+      "doc_fee": 299,
+      "mo_tax_86": 790,
+      "title_reg": 85,
+      "needs_inspection": false,
+      "est_otd": 10358
+    },
+    "value_score": 71,
+    "lat": 37.0842,
+    "lng": -94.5133,
+    "distance_nevada_mi": 62,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 128,611 >= 100,000",
+      "Dual-side BSM not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1G1BC5SM3K7117717",
+    "year": 2019,
+    "make": "Chevrolet",
+    "model": "Cruze",
+    "trim": "LS Sedan",
+    "body": "Sedan",
+    "drivetrain": "FWD",
+    "mileage": 127657,
+    "base_price": 9000,
+    "dealer_admin_fee": 580,
+    "selling_price": 9580,
+    "price_drop_amount": 0,
+    "mpg_city": 28,
+    "mpg_hwy": 38,
+    "exterior_color": "Red Hot",
+    "interior_color": "Black",
+    "engine": "1.4L Turbo I4",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Max Ford of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Budget Pick",
+    "bsm_verified": false,
+    "android_auto_verified": true,
+    "bluetooth_verified": true,
+    "search_profile": "budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1G1BC5SM3K7117717.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxfordnevada.com/used/Chevrolet/2019-Chevrolet-Cruze-4919f5f8ac181d9801f3d3769f0af167.htm",
+    "notes": "Right in Nevada, MO ($9,000 base / $9,580 upfront)! Fresh tires, LS Convenience Package with Remote Start, Chevrolet Infotainment 3 with Android Auto & Apple CarPlay, backup camera, 28/38 MPG.",
+    "nhtsa_decode": {
+      "year": "2019",
+      "make": "CHEVROLET",
+      "model": "Cruze",
+      "trim": "LS",
+      "body": "Sedan/Saloon",
+      "drive": "",
+      "engine_l": "1.4",
+      "cylinders": "4",
+      "turbo": "Yes",
+      "fuel": "Gasoline",
+      "plant": "LORDSTOWN, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "20V668000",
+        "component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+        "summary": "General Motors LLC (GM) is recalling certain 2018-2019 Chevrolet Cruze and Buick LaCrosse, 2018-2020 Chevrolet Equinox, Chevrolet Traverse and GMC Terrain, 2018 Chevrolet Malibu, 2019-2020 Buick Encore, Buick Enclave, Cadillac XT4, Chevrolet Blazer and GMC Acadia, and 2020 Cadillac XT6 vehicles.  The start/stop accumulator endcap may have missing bolts.",
+        "remedy": "GM will notify owners, and dealers will inspect the start-stop transmission accumulator and replace it if any bolts are missing, free of charge.  The recall began December 15, 2020.  Owners may contact GMC customer service at 1-888-988-7267, Buick Customer service at 1-866-608-8080, Chevrolet customer service at 1-800-222-1020 or Cadillac customer service at 1-800-458-8006.  GM's number for this recall is N202313440.",
+        "date": "29/10/2020"
+      },
+      {
+        "campaign": "18V576000",
+        "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:CALIPER",
+        "summary": "General Motors LLC (GM) is recalling certain 2018-2019 Chevrolet Equinox, Impala, Cruze, Volt and Bolt EV vehicles, GMC Terrain vehicles, Buick Lacrosse and Regal vehicles, Cadillac XTS and XTS Professional vehicles and 2018 Chevrolet Malibu vehicles. The rear brake caliper pistons may have an insufficient coating causing gas pockets to form, potentially reducing rear brake performance.",
+        "remedy": "GM will notify owners, and dealers will bleed the vehicle's brake system, free of charge.  The recall began October 11, 2018.  Owners may contact Buick customer service at 1-800-521-7300, Cadillac customer service at 1-800-458-8006, Chevrolet customer service at 1-800-222-1020, or GMC customer service at 1-800-462-8782.  GM's number for this recall is 18279.",
+        "date": "30/08/2018"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 9000,
+        "admin_fee": 580,
+        "selling_price": 9580
+      }
+    ],
+    "est_otd": 10439,
+    "otd_breakdown": {
+      "base_price": 9000,
+      "doc_fee": 580,
+      "mo_tax_86": 774,
+      "title_reg": 85,
+      "needs_inspection": false,
+      "est_otd": 10439
+    },
+    "value_score": 79,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 127,657 >= 100,000",
+      "Dual-side BSM not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "5XYPG4A53LG621601",
+    "year": 2020,
+    "make": "Kia",
+    "model": "Sorento",
+    "trim": "3.3L LX V6",
+    "body": "SUV",
+    "drivetrain": "FWD",
+    "mileage": 141845,
+    "base_price": 9598,
+    "dealer_admin_fee": 580,
+    "selling_price": 10178,
+    "price_drop_amount": 0,
+    "mpg_city": 19,
+    "mpg_hwy": 26,
+    "exterior_color": "Imperial Blue",
+    "interior_color": "Black",
+    "engine": "3.3L V6",
+    "transmission": "8-Speed Automatic",
+    "dealer": "Max Ford of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Budget Pick",
+    "bsm_verified": false,
+    "android_auto_verified": true,
+    "bluetooth_verified": true,
+    "search_profile": "budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/5XYPG4A53LG621601.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxfordnevada.com/used/Kia/2020-Kia-Sorento-47cd71e7ac181d126e686eebf6410478.htm",
+    "notes": "Right in Nevada, MO ($9,598 base / $10,178 upfront)! 3-row 7-passenger SUV with 3.3L V6 + 8-speed auto, 7\" touchscreen with Android Auto & Apple CarPlay, heated mirrors, MO safety inspected.",
+    "nhtsa_decode": {
+      "year": "2020",
+      "make": "KIA",
+      "model": "Sorento",
+      "trim": "L, LX, S",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "4x2",
+      "engine_l": "3.3",
+      "cylinders": "6",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "WEST POINT, UNITED STATES (USA)",
+      "bsm_vpic": "Standard",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "22V703000",
+        "component": "TRAILER HITCHES",
+        "summary": "Kia America, Inc. (Kia) is recalling certain 2016-2022 Sorento, 2021-2022 Sorento Hybrid (HEV), 2022-2023 Sorento Plug-In Hybrid (PHEV), and 2017-2022 Sportage vehicles equipped with a tow hitch harness installed as original equipment, or purchased as an accessory through a Kia dealership.  Debris and moisture accumulation on the tow hitch harness module printed circuit board (PCB) may cause an electrical short, which can result in a fire.",
+        "remedy": "Owners are advised to park outside and away from structures until the recall repair is complete.  Dealers will inspect the vehicle, and, as necessary, replace the fuse and/or tow hitch harness module, free of charge.  Owner notification letters were mailed August 11, 2023.  Owners may contact Kia customer service at 1-800-333-4542.  Kia's number for this recall is SC249.",
+        "date": "19/09/2022"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 9598,
+        "admin_fee": 580,
+        "selling_price": 10178
+      }
+    ],
+    "est_otd": 11088,
+    "otd_breakdown": {
+      "base_price": 9598,
+      "doc_fee": 580,
+      "mo_tax_86": 825,
+      "title_reg": 85,
+      "needs_inspection": false,
+      "est_otd": 11088
+    },
+    "value_score": 75,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 141,845 >= 100,000",
+      "Hard skip: No Kia",
+      "Dual-side BSM not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1FMPU16525LA16732",
+    "year": 2005,
+    "make": "Ford",
+    "model": "Expedition",
+    "trim": "XLT 4WD",
+    "body": "SUV",
+    "drivetrain": "4WD",
+    "mileage": 176373,
+    "base_price": 10000,
+    "dealer_admin_fee": 580,
+    "selling_price": 10580,
+    "price_drop_amount": 0,
+    "mpg_city": 14,
+    "mpg_hwy": 18,
+    "exterior_color": "Medium Wedgewood Blue Metallic",
+    "interior_color": "Gray",
+    "engine": "5.4L Triton V8",
+    "transmission": "4-Speed Automatic",
+    "dealer": "Max CDJR of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Budget Pick",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": false,
+    "search_profile": "budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1FMPU16525LA16732.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxcdjrnevada.com/bargain-inventory/index.htm",
+    "notes": "Local Nevada, MO full-size 4WD SUV ($10,000 base / $10,580 upfront) with 5.4L V8 and 3-row seating.",
+    "nhtsa_decode": {
+      "year": "2005",
+      "make": "FORD",
+      "model": "Expedition",
+      "trim": "XLT",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "4WD/4-Wheel Drive/4x4",
+      "engine_l": "5.4",
+      "cylinders": "8",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "WAYNE, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "06E064000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN TRADESONIC COMBINATION LAMPS SOLD AS REPLACEMENT LAMPS FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  COMBINATION LAMPS NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "TRADESONIC WILL NOTIFY OWNERS AND REPLACE THE LAMPS FREE OF CHARGE.  THE RECALL IS EXPECTED TO BEGIN DURING JULY 2006.  OWNERS MAY CONTACT TRADESONIC AT 626-934-8884.",
+        "date": "17/07/2006"
+      },
+      {
+        "campaign": "09E012000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "SABERSPORT IS RECALLING 16,270 COMBINATION CORNER AND BUMPER LAMP ASSEMBLIES OF VARIOUS PART NUMBERS SOLD FOR USE AS AFTERMARKET EQUIPMENT FOR VARIOUS PASSENGER VEHICLES.  THESE HEADLAMPS FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"  THESE LAMPS DO NOT CONTAIN THE REQUIRED AMBER SIDE REFLECTORS.",
+        "remedy": "SABERSPORT WILL NOTIFY OWNERS AND OFFER A FULL REFUND FOR THE NONCOMPLIANT COMBINATION LAMPS.  THE SAFETY RECALL BEGAN ON MAY 11, 2009.  OWNERS MAY CONTACT SABERSPORT AT 1-909-598-7589.",
+        "date": "07/04/2009"
+      },
+      {
+        "campaign": "06E056000",
+        "component": "FUEL SYSTEM, GASOLINE",
+        "summary": "CERTAIN AFTERMARKET FUEL FILTERS SOLD UNDER THE PUROLATOR BRAND NAME, P/N F65277, SHIPPED FROM JANUARY 16 THROUGH JUNE 2, 2006, FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  DUE TO INCORRECT DESIGN, THE QUICK CONNECTORS MAY NOT FULLY SEAT WITH THE TUBE INTERFACE, EVEN THOUGH THE PERSON MAKING THE CONNECTION MAY BELIEVE THAT THE QUICK CONNECTOR IS FULLY ATTACHED.",
+        "remedy": "UFI WILL NOTIFY OWNERS AND REPLACE THE FILTERS FREE OF CHARGE.  THE RECALL BEGAN ON AUGUST 4, 2006.  OWNERS MAY CONTACT UFI FILTERS USA AT 800-230-5876.",
+        "date": "13/06/2006"
+      },
+      {
+        "campaign": "06E026000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN PRO-A MOTORS CORNER LAMPS, TURN SIGNALS, AND HEADLIGHTS SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES LISTED ABOVE.  SOME COMBINATION LAMPS THAT ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "PRO-A MOTORS WILL NOTIFY OWNERS AND OFFER TO REPURCHASE THE LAMPS.  THE RECALL BEGAN ON APRIL 3, 2006.  OWNERS MAY CONTACT PRO-A MOTORS AT 323-838-2988.",
+        "date": "23/03/2006"
+      },
+      {
+        "campaign": "06E023000",
+        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+        "summary": "CERTAIN ANZO COMBINATION HEADLAMP ASSEMBLIES SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES.  SOME COMBINATION LAMPS ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS WHICH FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"",
+        "remedy": "ANZO WILL NOTIFY OWNERS AND REPLACE THE HEADLAMPS FREE OF CHARGE.  THE RECALL BEGAN MAY 9, 2006.  OWNERS MAY CONTACT ANZO USA AT 909-468-3688.",
+        "date": "13/03/2006"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 10000,
+        "admin_fee": 580,
+        "selling_price": 10580
+      }
+    ],
+    "est_otd": 11537,
+    "otd_breakdown": {
+      "base_price": 10000,
+      "doc_fee": 580,
+      "mo_tax_86": 860,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 11537
+    },
+    "value_score": 49,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 176,373 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1C4PJLDBXJD565522",
+    "year": 2018,
+    "make": "Jeep",
+    "model": "Cherokee",
+    "trim": "Limited",
+    "body": "SUV",
+    "drivetrain": "FWD",
+    "mileage": 133698,
+    "base_price": 10995,
+    "dealer_admin_fee": 225,
+    "selling_price": 11220,
+    "price_drop_amount": 0,
+    "mpg_city": 21,
+    "mpg_hwy": 30,
+    "exterior_color": "White",
+    "interior_color": "Black",
+    "engine": "2.4L I4",
+    "transmission": "9-Speed Automatic",
+    "dealer": "Roper Used Cars",
+    "city": "Joplin",
+    "state": "MO",
+    "distance_mi": 149,
+    "corridor": "Springfield / Joplin",
+    "iihs_tier": "Budget Pick",
+    "bsm_verified": true,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1C4PJLDBXJD565522.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.roperauto.com/inventory",
+    "notes": "Just above $10k ($10,995 base + $225 Roper doc fee = $11,220) in Joplin! Limited trim includes Blind-Spot Monitoring, Cross-Traffic Alert, heated leather seats, heated steering wheel, power liftgate & remote start.",
+    "nhtsa_decode": {
+      "year": "2018",
+      "make": "JEEP",
+      "model": "Cherokee",
+      "trim": "Limited",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "4x2",
+      "engine_l": "2.4",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "BELVIDERE, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "18V282000",
+        "component": "FUEL SYSTEM, GASOLINE:DELIVERY:HOSES, LINES/PIPING, AND FITTINGS",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018 Jeep Cherokee vehicles equipped with a 2.4L engine.  These vehicles may have been manufactured with a fuel tube that may leak fuel into the engine compartment.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect the fuel tube, replacing it as necessary, free of charge.  The recall began May 24, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U39.",
+        "date": "01/05/2018"
+      },
+      {
+        "campaign": "18V494000",
+        "component": "POWER TRAIN:AXLE ASSEMBLY:AXLE SHAFT",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018 Jeep Cherokee all-wheel-drive vehicles.  The bearing cage for the right front halfshaft assembly may not have been properly heat treated, possibly resulting in the bearing cage breaking and a potential halfshaft assembly failure.",
+        "remedy": "Chrysler will notify owners, and dealers will replace the front right halfshaft assemblies, free of charge.  The recall began September 20, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U78.",
+        "date": "26/07/2018"
+      },
+      {
+        "campaign": "18V332000",
+        "component": "ELECTRICAL SYSTEM:WIRING",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2014-2018 Dodge Journey, Charger and Durango, RAM 2500, 3500, 3500 Cab Chassis (more than 10,000lb), 4500 Cab Chassis and 5500 Cab Chassis, Jeep Cherokee and Grand Cherokee and Chrysler 300, 2014-2019 RAM 1500, 2015-2018 Dodge Challenger, 2015-2017 Chrysler 200, 2016-2018 RAM 3500 Cab Chassis (less than 10,000 lb), 2017-2018 Chrysler Pacifica and 2018 Jeep Wrangler vehicles.  These vehicles are being recalled to address a defect that could prevent the cruise control system from disengaging.  If, when using cruise control, there is a short circuit within the vehicle's wiring, the driver may not be able to shut off the cruise control either by depressing the brake pedal or manually turning the system off once it has been engaged, resulting in either the vehicle maintaining its current speed or possibly accelerating.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect the software, and perform a software flash on the engine or powertrain control module, free of charge.  The recall began June 4, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Note: Owners are advised to stop using cruise control until the software update has been performed.  In the event that cruise control cannot be disengaged while driving, owners should firmly and steadily apply the brakes and shift the transmission to neutral, placing the vehicle in park once it has stopped.",
+        "date": "17/05/2018"
+      },
+      {
+        "campaign": "17V543000",
+        "component": "EQUIPMENT:OTHER:LABELS",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2017-2018 Jeep Cherokee vehicles.  The tire and rim size information required to be on the Certification label was omitted during manufacturing, which may result in an incorrect tire and rim combination being installed on the vehicle.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 110, \"Tire Selection and Rims.\"",
+        "remedy": "Chrysler will notify owners and will provide a corrected certification label, free of charge.  The recall began October 13, 2017.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is T53.",
+        "date": "31/08/2017"
+      },
+      {
+        "campaign": "18V524000",
+        "component": "ELECTRICAL SYSTEM:WIRING:FRONT UNDERHOOD",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018 Jeep Renegade, Compass and Grand Cherokee, RAM 1500 and Promaster, Fiat 500x, Dodge Journey, Challenger, Charger and Durango and Chrysler 300x vehicles, 2017-2018 Jeep Wrangler, Dodge Grand Caravan and Chrysler Town and Country vehicles and 2018-2019 Jeep Cherokee and 2018 Chrysler Pacifica and Pacifica Hybrid vehicles.  The powertrain control module may be equipped with a voltage regulator chip in the circuit board that may fail, causing a stall or a no start condition.",
+        "remedy": "Chrysler will notify owners, and dealers will replace the powertrain control module, free of charge.  The recall began October 2, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U87.",
+        "date": "09/08/2018"
+      },
+      {
+        "campaign": "17V670000",
+        "component": "ENGINE AND ENGINE COOLING:ENGINE",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018 Jeep Cherokee and Compass vehicles equipped with 2.4L engines.  The engines may have a cracked oil pump housing that can result in oil pump failure.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect the oil pump, replacing it as necessary, free of charge.  The recall began December 5, 2017.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is T65.",
+        "date": "24/10/2017"
+      },
+      {
+        "campaign": "25V011000",
+        "component": "POWER TRAIN",
+        "summary": "Chrysler (FCA US, LLC) is recalling certain 2017-2019 Jeep Cherokee vehicles.  The power transfer unit (PTU) may become damaged and disengage the transmission and differential, resulting in a loss of drive power and/or loss of park function.",
+        "remedy": "Dealers will update the drivetrain control module and PTU software and replace the PTU, as necessary free of charge.  Owner notification letters were mailed beginning February 19, 2026. Owners may contact FCA customer service at 1-800-853-1403.  FCA's number for this recall is 01C.",
+        "date": "16/01/2025"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 10995,
+        "admin_fee": 225,
+        "selling_price": 11220
+      }
+    ],
+    "est_otd": 12251,
+    "otd_breakdown": {
+      "base_price": 10995,
+      "doc_fee": 225,
+      "mo_tax_86": 946,
+      "title_reg": 85,
+      "needs_inspection": false,
+      "est_otd": 12251
+    },
+    "value_score": 71,
+    "lat": 37.0842,
+    "lng": -94.5133,
+    "distance_nevada_mi": 62,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 133,698 >= 100,000",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
     "vin": "1N4BL4DV7RN327188",
     "year": 2024,
     "make": "Nissan",
@@ -71,7 +1245,14 @@
       "needs_inspection": false,
       "est_otd": 17972
     },
-    "value_score": 89
+    "value_score": 89,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3N1AB8CV1RY304058",
@@ -167,7 +1348,14 @@
       "needs_inspection": false,
       "est_otd": 19033
     },
-    "value_score": 93
+    "value_score": 93,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3N1AB8CVXMY210592",
@@ -263,7 +1451,14 @@
       "needs_inspection": false,
       "est_otd": 19037
     },
-    "value_score": 82
+    "value_score": 82,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3N1AB8CV7RY330695",
@@ -337,7 +1532,14 @@
       "needs_inspection": false,
       "est_otd": 19124
     },
-    "value_score": 93
+    "value_score": 93,
+    "lat": 38.9517,
+    "lng": -92.3341,
+    "distance_nevada_mi": 158,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3N1AB8CV3RY319550",
@@ -433,7 +1635,14 @@
       "needs_inspection": false,
       "est_otd": 19460
     },
-    "value_score": 89
+    "value_score": 89,
+    "lat": 38.9517,
+    "lng": -92.3341,
+    "distance_nevada_mi": 158,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "1N4BL4CV1RN382236",
@@ -507,7 +1716,14 @@
       "needs_inspection": false,
       "est_otd": 19574
     },
-    "value_score": 91
+    "value_score": 91,
+    "lat": 38.9517,
+    "lng": -92.3341,
+    "distance_nevada_mi": 158,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "1N4BL4DV9RN334093",
@@ -589,7 +1805,14 @@
       "needs_inspection": false,
       "est_otd": 19574
     },
-    "value_score": 88
+    "value_score": 88,
+    "lat": 38.9517,
+    "lng": -92.3341,
+    "distance_nevada_mi": 158,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3N1AB8CV4RY227587",
@@ -663,7 +1886,14 @@
       "needs_inspection": false,
       "est_otd": 19676
     },
-    "value_score": 95
+    "value_score": 95,
+    "lat": 38.9517,
+    "lng": -92.3341,
+    "distance_nevada_mi": 158,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "1N4BL4DV7SN349973",
@@ -737,7 +1967,14 @@
       "needs_inspection": false,
       "est_otd": 19743
     },
-    "value_score": 92
+    "value_score": 92,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3N1AB8CV8SY299902",
@@ -811,7 +2048,14 @@
       "needs_inspection": false,
       "est_otd": 19785
     },
-    "value_score": 97
+    "value_score": 97,
+    "lat": 38.9517,
+    "lng": -92.3341,
+    "distance_nevada_mi": 158,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JF2SKAUC8KH404294",
@@ -913,7 +2157,14 @@
       "needs_inspection": false,
       "est_otd": 20252
     },
-    "value_score": 75
+    "value_score": 75,
+    "lat": 39.0997,
+    "lng": -94.5786,
+    "distance_nevada_mi": 104,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MZBPABM3RM426072",
@@ -995,7 +2246,14 @@
       "needs_inspection": false,
       "est_otd": 20333
     },
-    "value_score": 92
+    "value_score": 92,
+    "lat": 38.9517,
+    "lng": -92.3341,
+    "distance_nevada_mi": 158,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3N1AB8CVXRY316113",
@@ -1091,7 +2349,14 @@
       "needs_inspection": false,
       "est_otd": 20341
     },
-    "value_score": 88
+    "value_score": 88,
+    "lat": 38.7628,
+    "lng": -93.736,
+    "distance_nevada_mi": 85,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "1N4BL4DV7RN433074",
@@ -1173,7 +2438,14 @@
       "needs_inspection": true,
       "est_otd": 20489
     },
-    "value_score": 88
+    "value_score": 88,
+    "lat": 38.8814,
+    "lng": -94.8191,
+    "distance_nevada_mi": 90,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MZBPABM9RM414833",
@@ -1255,7 +2527,14 @@
       "needs_inspection": false,
       "est_otd": 20927
     },
-    "value_score": 91
+    "value_score": 91,
+    "lat": 38.9517,
+    "lng": -92.3341,
+    "distance_nevada_mi": 158,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "1N4BL4DV9RN409276",
@@ -1337,7 +2616,14 @@
       "needs_inspection": false,
       "est_otd": 21050
     },
-    "value_score": 87
+    "value_score": 87,
+    "lat": 38.7628,
+    "lng": -93.736,
+    "distance_nevada_mi": 85,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3N1AB8CV4RY348720",
@@ -1433,7 +2719,14 @@
       "needs_inspection": false,
       "est_otd": 21144
     },
-    "value_score": 87
+    "value_score": 87,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3N1AB8CV9SY324709",
@@ -1536,7 +2829,14 @@
       "needs_inspection": false,
       "est_otd": 21630
     },
-    "value_score": 93
+    "value_score": 93,
+    "lat": 38.9517,
+    "lng": -92.3341,
+    "distance_nevada_mi": 158,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MZBPABM0SM456457",
@@ -1610,7 +2910,14 @@
       "needs_inspection": false,
       "est_otd": 21755
     },
-    "value_score": 95
+    "value_score": 95,
+    "lat": 38.9517,
+    "lng": -92.3341,
+    "distance_nevada_mi": 158,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MVDMBBM8RM661642",
@@ -1699,7 +3006,14 @@
       "needs_inspection": false,
       "est_otd": 22348
     },
-    "value_score": 84
+    "value_score": 84,
+    "lat": 38.7628,
+    "lng": -93.736,
+    "distance_nevada_mi": 85,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MZBPABM8SM466699",
@@ -1773,7 +3087,14 @@
       "needs_inspection": false,
       "est_otd": 22577
     },
-    "value_score": 95
+    "value_score": 95,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "1HGCV1F51JA236872",
@@ -1890,7 +3211,14 @@
       "needs_inspection": true,
       "est_otd": 22854
     },
-    "value_score": 72
+    "value_score": 72,
+    "lat": 38.9822,
+    "lng": -94.6708,
+    "distance_nevada_mi": 95,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JF2SKASC7KH400563",
@@ -1986,7 +3314,14 @@
       "needs_inspection": true,
       "est_otd": 22867
     },
-    "value_score": 77
+    "value_score": 77,
+    "lat": 38.8814,
+    "lng": -94.8191,
+    "distance_nevada_mi": 90,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JF2SKARC9MH430091",
@@ -2060,7 +3395,14 @@
       "needs_inspection": false,
       "est_otd": 22891
     },
-    "value_score": 75
+    "value_score": 75,
+    "lat": 39.0997,
+    "lng": -94.5786,
+    "distance_nevada_mi": 104,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "1N4BL4CV4PN419566",
@@ -2134,7 +3476,14 @@
       "needs_inspection": false,
       "est_otd": 22922
     },
-    "value_score": 89
+    "value_score": 89,
+    "lat": 38.9517,
+    "lng": -92.3341,
+    "distance_nevada_mi": 158,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MVDMBBL6NM415786",
@@ -2216,7 +3565,14 @@
       "needs_inspection": false,
       "est_otd": 23122
     },
-    "value_score": 86
+    "value_score": 86,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3N1AB8DV1RY277362",
@@ -2312,7 +3668,14 @@
       "needs_inspection": false,
       "est_otd": 23122
     },
-    "value_score": 91
+    "value_score": 91,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MZBPACL9NM314117",
@@ -2392,7 +3755,14 @@
       "needs_inspection": false,
       "est_otd": 23285
     },
-    "value_score": 88
+    "value_score": 88,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "5YFT4MCE8RP186521",
@@ -2481,7 +3851,14 @@
       "needs_inspection": false,
       "est_otd": 23511
     },
-    "value_score": 77
+    "value_score": 77,
+    "lat": 39.0997,
+    "lng": -94.5786,
+    "distance_nevada_mi": 104,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JF2SKASC0LH428013",
@@ -2555,7 +3932,14 @@
       "needs_inspection": false,
       "est_otd": 23511
     },
-    "value_score": 78
+    "value_score": 78,
+    "lat": 39.0911,
+    "lng": -94.4155,
+    "distance_nevada_mi": 102,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MVDMBBM6PM560757",
@@ -2637,7 +4021,14 @@
       "needs_inspection": false,
       "est_otd": 23578
     },
-    "value_score": 86
+    "value_score": 86,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MVDMBBM4RM694668",
@@ -2711,7 +4102,14 @@
       "needs_inspection": false,
       "est_otd": 23736
     },
-    "value_score": 85
+    "value_score": 85,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JM3KFBDM2M0468177",
@@ -2785,7 +4183,14 @@
       "needs_inspection": false,
       "est_otd": 23828
     },
-    "value_score": 73
+    "value_score": 73,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MVDMBBMXRM610627",
@@ -2874,7 +4279,14 @@
       "needs_inspection": false,
       "est_otd": 24371
     },
-    "value_score": 88
+    "value_score": 88,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3N1AB8DVXRY343942",
@@ -2970,7 +4382,14 @@
       "needs_inspection": true,
       "est_otd": 24574
     },
-    "value_score": 87
+    "value_score": 87,
+    "lat": 39.0473,
+    "lng": -95.6752,
+    "distance_nevada_mi": 130,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "1HGCV2F92KA017932",
@@ -3087,7 +4506,14 @@
       "needs_inspection": true,
       "est_otd": 24771
     },
-    "value_score": 65
+    "value_score": 65,
+    "lat": 38.9822,
+    "lng": -94.6708,
+    "distance_nevada_mi": 95,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MZBPBCM0RM402803",
@@ -3183,7 +4609,14 @@
       "needs_inspection": false,
       "est_otd": 25003
     },
-    "value_score": 80
+    "value_score": 80,
+    "lat": 39.0997,
+    "lng": -94.5786,
+    "distance_nevada_mi": 104,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "1N4BL4CVXPN390607",
@@ -3257,7 +4690,14 @@
       "needs_inspection": false,
       "est_otd": 25019
     },
-    "value_score": 79
+    "value_score": 79,
+    "lat": 38.7045,
+    "lng": -93.2283,
+    "distance_nevada_mi": 101,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MVDMBCM7SM776009",
@@ -3339,7 +4779,14 @@
       "needs_inspection": false,
       "est_otd": 25361
     },
-    "value_score": 88
+    "value_score": 88,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JM3KFBBL3S0694123",
@@ -3413,7 +4860,14 @@
       "needs_inspection": false,
       "est_otd": 25889
     },
-    "value_score": 90
+    "value_score": 90,
+    "lat": 38.7045,
+    "lng": -93.2283,
+    "distance_nevada_mi": 101,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JF2SKAGC3RH427553",
@@ -3502,7 +4956,14 @@
       "needs_inspection": false,
       "est_otd": 26083
     },
-    "value_score": 74
+    "value_score": 74,
+    "lat": 38.9517,
+    "lng": -92.3341,
+    "distance_nevada_mi": 158,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "3MVDMBCM8RM640434",
@@ -3591,7 +5052,14 @@
       "needs_inspection": false,
       "est_otd": 26269
     },
-    "value_score": 84
+    "value_score": 84,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JM3KFBCM8P0196451",
@@ -3665,7 +5133,14 @@
       "needs_inspection": false,
       "est_otd": 26543
     },
-    "value_score": 79
+    "value_score": 79,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JTDP4MCE8R3521867",
@@ -3754,7 +5229,14 @@
       "needs_inspection": true,
       "est_otd": 26702
     },
-    "value_score": 89
+    "value_score": 89,
+    "lat": 39.1141,
+    "lng": -94.6275,
+    "distance_nevada_mi": 105,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "1HGCV1F59KA110227",
@@ -3871,7 +5353,14 @@
       "needs_inspection": true,
       "est_otd": 26726
     },
-    "value_score": 76
+    "value_score": 76,
+    "lat": 38.9822,
+    "lng": -94.6708,
+    "distance_nevada_mi": 95,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JF2SKARCXPH535873",
@@ -3959,7 +5448,14 @@
       "needs_inspection": false,
       "est_otd": 26758
     },
-    "value_score": 78
+    "value_score": 78,
+    "lat": 39.0997,
+    "lng": -94.5786,
+    "distance_nevada_mi": 104,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JTNC4MBE4R3231198",
@@ -4033,7 +5529,14 @@
       "needs_inspection": true,
       "est_otd": 27136
     },
-    "value_score": 87
+    "value_score": 87,
+    "lat": 39.1141,
+    "lng": -94.6275,
+    "distance_nevada_mi": 105,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JM3KFBDM3M1492045",
@@ -4107,7 +5610,14 @@
       "needs_inspection": false,
       "est_otd": 28172
     },
-    "value_score": 74
+    "value_score": 74,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "2HGFE1F79RH302936",
@@ -4203,7 +5713,14 @@
       "needs_inspection": true,
       "est_otd": 28284
     },
-    "value_score": 81
+    "value_score": 81,
+    "lat": 38.9822,
+    "lng": -94.6708,
+    "distance_nevada_mi": 95,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "19XFL1H87RE015763",
@@ -4299,7 +5816,14 @@
       "needs_inspection": false,
       "est_otd": 29347
     },
-    "value_score": 71
+    "value_score": 71,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "2HGFE1F94RH302974",
@@ -4395,7 +5919,14 @@
       "needs_inspection": true,
       "est_otd": 30131
     },
-    "value_score": 81
+    "value_score": 81,
+    "lat": 38.9822,
+    "lng": -94.6708,
+    "distance_nevada_mi": 95,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JF2SKALC0RH477073",
@@ -4469,7 +6000,14 @@
       "needs_inspection": false,
       "est_otd": 30629
     },
-    "value_score": 80
+    "value_score": 80,
+    "lat": 39.0997,
+    "lng": -94.5786,
+    "distance_nevada_mi": 104,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "4T1S31AK0RU072050",
@@ -4551,7 +6089,14 @@
       "needs_inspection": false,
       "est_otd": 32199
     },
-    "value_score": 86
+    "value_score": 86,
+    "lat": 38.7045,
+    "lng": -93.2283,
+    "distance_nevada_mi": 101,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "JF2SKALC5RH509600",
@@ -4640,7 +6185,14 @@
       "needs_inspection": false,
       "est_otd": 32990
     },
-    "value_score": 75
+    "value_score": 75,
+    "lat": 38.2584,
+    "lng": -94.3347,
+    "distance_nevada_mi": 34,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   },
   {
     "vin": "4T1F31AKXRU064362",
@@ -4722,6 +6274,13 @@
       "needs_inspection": false,
       "est_otd": 33050
     },
-    "value_score": 75
+    "value_score": 75,
+    "lat": 38.9108,
+    "lng": -94.3822,
+    "distance_nevada_mi": 87,
+    "meets_milo_rules": true,
+    "milo_rule_notes": [],
+    "is_iihs_target": true,
+    "search_profile": "milo"
   }
 ]

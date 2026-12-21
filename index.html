@@ -227,19 +227,94 @@
       box-shadow: var(--shadow-sm);
       margin-bottom: 20px;
     }
+    .preset-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .preset-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .preset-btn {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: left;
+    }
+    .preset-btn .p-title {
+      font-size: 0.81rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .preset-btn .p-sub {
+      font-size: 0.69rem;
+      color: var(--text-dim);
+      margin-top: 2px;
+    }
+    .preset-btn:hover {
+      border-color: var(--accent);
+      background: var(--bg-card-hover);
+    }
+    .preset-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+    .preset-btn.active .p-title { color: var(--accent); }
+    .preset-btn.active .p-sub { color: var(--text-muted); }
+    .preset-btn.nevada-preset.active {
+      background: var(--green-soft);
+      border-color: var(--green);
+    }
+    .preset-btn.nevada-preset.active .p-title { color: var(--green); }
+    .preset-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .home-select {
+      padding: 8px 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.81rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .home-select:focus { outline: none; border-color: var(--accent); }
+
     .controls-row {
       display: grid;
-      grid-template-columns: 2fr 1.6fr 1fr 1fr 1fr;
-      gap: 12px;
+      grid-template-columns: 1.7fr 1.5fr 1fr 1fr 1.2fr 1.1fr;
+      gap: 11px;
       align-items: end;
     }
-    @media (max-width: 1080px) { .controls-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 600px) { .controls-row { grid-template-columns: 1fr; } }
+    @media (max-width: 1180px) { .controls-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 760px) { .controls-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 540px) { .controls-row { grid-template-columns: 1fr; } }
 
     .field label {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       font-size: 0.76rem;
       font-weight: 600;
       color: var(--text-muted);
@@ -254,7 +329,7 @@
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--text);
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-family: inherit;
       outline: none;
       transition: border-color 0.15s;
@@ -333,6 +408,15 @@
       background: var(--green-soft);
       border-color: var(--green);
       color: var(--green);
+    }
+    .chip.rule-chip.active {
+      background: var(--purple-soft);
+      border-color: var(--purple);
+      color: var(--purple);
+    }
+    .badge-budget {
+      background: rgba(217, 119, 6, 0.9);
+      color: #fffbeb;
     }
 
     .results-meta {
@@ -961,7 +1045,7 @@
       </div>
       <nav class="nav-actions" aria-label="Quick navigation">
         <a class="nav-btn" href="#inventory">Inventory</a>
-        <a class="nav-btn" href="#calculator">64086 OTD Calc</a>
+        <a class="nav-btn" href="#calculator" id="navCalcBtn">64086 OTD Calc</a>
         <a class="nav-btn" href="#compare">Compare <span class="count-pill" id="navCmpCount">0</span></a>
         <button class="nav-btn" id="navShortlistBtn" type="button">★ Shortlist <span class="count-pill" id="navShortCount">0</span></button>
         <a class="nav-btn" href="#profile">Profile &amp; Runs</a>
@@ -981,10 +1065,10 @@
       <div class="kpi-card">
         <div class="kpi-label">Matching Now</div>
         <div class="kpi-val accent" id="kpiShown">—</div>
-        <div class="kpi-sub">Active filter view</div>
+        <div class="kpi-sub" id="kpiShownSub">Active filter view</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Lowest Est. OTD</div>
+        <div class="kpi-label" id="kpiMinOtdLabel">Lowest Est. OTD</div>
         <div class="kpi-val green" id="kpiMinOtd">—</div>
         <div class="kpi-sub" id="kpiMinCar">64086 tax + doc + title</div>
       </div>
@@ -996,7 +1080,7 @@
       <div class="kpi-card">
         <div class="kpi-label">Median Mileage</div>
         <div class="kpi-val" id="kpiMiles">—</div>
-        <div class="kpi-sub">All &lt;100k verified</div>
+        <div class="kpi-sub" id="kpiMilesSub">Matching vehicles</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">May 2027 Target</div>
@@ -1007,21 +1091,51 @@
 
     <!-- Filters -->
     <section class="panel" id="inventory" aria-label="Search and filters">
+      <!-- Profile Presets & Home Location Bar -->
+      <div class="preset-bar">
+        <div class="preset-group" role="group" aria-label="Search profile presets">
+          <button type="button" class="preset-btn active" data-preset="milo">
+            <span class="p-title">🛡️ Milo's Teen Rules</span>
+            <span class="p-sub">Lee's Summit 64086 · &lt;100k mi · IIHS + BSM + AA</span>
+          </button>
+          <button type="button" class="preset-btn nevada-preset" data-preset="nevada">
+            <span class="p-title">📍 Nevada, MO Under $10K</span>
+            <span class="p-sub">Nevada 64772 · ≤75 mi · Budget &amp; Open Rules</span>
+          </button>
+          <button type="button" class="preset-btn" data-preset="open">
+            <span class="p-title">🌐 All Cars (Open Rules)</span>
+            <span class="p-sub">Any mileage, budget, location &amp; model</span>
+          </button>
+        </div>
+        <div class="preset-right">
+          <label for="homeSelect" style="font-size:0.75rem;font-weight:700;color:var(--text-dim);text-transform:uppercase;letter-spacing:0.04em;">Home:</label>
+          <select id="homeSelect" class="home-select" aria-label="Home location and sales tax">
+            <option value="lees_summit">Lee's Summit, MO 64086 (8.6% tax)</option>
+            <option value="nevada_mo">Nevada, MO 64772 (8.725% tax)</option>
+          </select>
+          <button type="button" class="nav-btn" id="shareLinkBtn" title="Copy a direct link to this exact location &amp; filter view">🔗 Share View</button>
+        </div>
+      </div>
+
       <div class="controls-row">
         <div class="field">
-          <label for="searchInput"><span>Search Inventory</span><span id="searchHint">Make, trim, VIN, dealer, city</span></label>
-          <input id="searchInput" type="text" placeholder="e.g. Mazda3, AWD, Lee's Summit, Columbia, 19X..." autocomplete="off" />
+          <label for="searchInput"><span>Search Inventory</span><span id="searchHint">Make, city, VIN</span></label>
+          <input id="searchInput" type="text" placeholder="e.g. Mazda3, Nevada, Joplin, Civic, AWD..." autocomplete="off" />
         </div>
         <div class="field">
-          <label for="otdSlider"><span>Max Est. 64086 OTD</span><strong id="otdSliderVal" style="color:var(--green)">$35,000</strong></label>
+          <label for="otdSlider"><span id="otdSliderLabel">Max Est. 64086 OTD</span><strong id="otdSliderVal" style="color:var(--green)">$35,000</strong></label>
           <div class="slider-wrap">
-            <input id="otdSlider" type="range" min="15000" max="35000" step="500" value="35000" />
+            <input id="otdSlider" type="range" min="3000" max="35000" step="500" value="35000" />
           </div>
         </div>
         <div class="field">
           <label for="milesSelect">Max Mileage</label>
           <select id="milesSelect">
-            <option value="100000">All (&lt;100k mi)</option>
+            <option value="999999">Any Mileage</option>
+            <option value="200000">Under 200,000 mi</option>
+            <option value="150000">Under 150,000 mi</option>
+            <option value="125000">Under 125,000 mi</option>
+            <option value="100000" selected>Under 100,000 mi</option>
             <option value="75000">Under 75,000 mi</option>
             <option value="60000">Under 60,000 mi</option>
             <option value="45000">Under 45,000 mi</option>
@@ -1029,18 +1143,29 @@
           </select>
         </div>
         <div class="field">
+          <label for="distSelect" id="distSelectLabel">Max Distance (64086)</label>
+          <select id="distSelect">
+            <option value="0">Any Distance</option>
+            <option value="25">Within 25 mi</option>
+            <option value="50">Within 50 mi</option>
+            <option value="75">Within 75 mi</option>
+            <option value="100">Within 100 mi</option>
+            <option value="150">Within 150 mi</option>
+          </select>
+        </div>
+        <div class="field">
           <label for="corridorSelect">Corridor</label>
           <select id="corridorSelect">
-            <option value="all">All Markets (Core + Springfield + Stretch)</option>
-            <option value="core_only">Core Only (≤125 mi — Exclude Stretch)</option>
+            <option value="all">All Markets (Core + SW MO + Stretch)</option>
+            <option value="core_only">Core KC/Mid-MO Only (≤125 mi)</option>
+            <option value="South / I-49 Corridor">South / I-49 (Nevada, Butler, Fort Scott, Clinton)</option>
+            <option value="Springfield / Joplin">Joplin / Pittsburg KS / Springfield</option>
             <option value="Lee's Summit / South KC">Lee's Summit / South KC</option>
             <option value="KC Metro">KC Metro (MO &amp; KS)</option>
-            <option value="I-70 / Mid-MO">I-70 / US-50 Mid-MO (Warrensburg, Sedalia, Boonville)</option>
-            <option value="South / I-49 Corridor">South / I-49 (Nevada, Butler, Harrisonville, Clinton)</option>
-            <option value="KS / North MO">KS / North MO (Lawrence, Topeka, St. Joseph, Ottawa)</option>
-            <option value="Columbia Corridor">Columbia Corridor (Columbia, Jefferson City, Fulton)</option>
-            <option value="Springfield / Joplin">Springfield / Joplin MO (~150–165 mi)</option>
-            <option value="Stretch Markets">Stretch Markets (St. Louis, Omaha, Des Moines, Wichita)</option>
+            <option value="I-70 / Mid-MO">I-70 / US-50 Mid-MO (Warrensburg, Sedalia)</option>
+            <option value="KS / North MO">KS / North MO (Lawrence, Topeka, St. Joseph)</option>
+            <option value="Columbia Corridor">Columbia Corridor (Columbia, Jefferson City)</option>
+            <option value="Stretch Markets">Stretch Markets (St. Louis, Omaha, Wichita)</option>
           </select>
         </div>
         <div class="field">
@@ -1048,11 +1173,11 @@
           <select id="sortSelect">
             <option value="otd_asc">Lowest Est. OTD</option>
             <option value="score_desc">Best Value Score</option>
+            <option value="dist_asc" id="sortDistOpt">Closest to 64086</option>
             <option value="added_desc">Newest Added to Tracker</option>
             <option value="price_updated_desc">Price Last Updated</option>
             <option value="miles_asc">Lowest Mileage</option>
             <option value="year_desc">Newest Model Year</option>
-            <option value="dist_asc">Closest to 64086</option>
             <option value="mpg_desc">Highest Hwy MPG</option>
             <option value="drop_desc">Biggest Price Drop</option>
           </select>
@@ -1060,13 +1185,22 @@
       </div>
 
       <div class="pills-section">
+        <div class="pill-row">
+          <span class="pill-row-label">Search Rules:</span>
+          <button type="button" class="chip rule-chip active" data-rule="milo_only" title="Enforce all of Milo's teen safety, mileage, model, and hard-skip rules">🛡️ Milo's Strict Rules</button>
+          <button type="button" class="chip rule-chip active" data-rule="under_100k" title="Hide vehicles with 100,000+ miles">&lt;100k Miles</button>
+          <button type="button" class="chip rule-chip active" data-rule="require_bsm" title="Only show vehicles with verified dual-side Blind-Spot Monitoring">Dual BSM</button>
+          <button type="button" class="chip rule-chip active" data-rule="require_android_auto" title="Only show vehicles with verified Android Auto">Android Auto</button>
+          <button type="button" class="chip rule-chip active" data-rule="require_iihs" title="Only show models on the 2026 IIHS Teen Best/Good Choices list">IIHS Teen List</button>
+          <button type="button" class="chip" id="openRulesBtn" title="Turn off all strict rules to browse cheaper &amp; higher-mileage cars" style="margin-left:auto;">🔓 Relax All Rules</button>
+        </div>
         <div class="pill-row" id="modelPills"></div>
         <div class="pill-row">
           <span class="pill-row-label">Quick Filters:</span>
           <button type="button" class="chip star-chip" data-toggle="shortlist">★ Shortlisted</button>
           <button type="button" class="chip green-chip" data-toggle="zero_recalls">✓ 0 Recalls</button>
           <button type="button" class="chip" data-toggle="price_drop">↓ Price Drops</button>
-          <button type="button" class="chip" data-toggle="awd">AWD</button>
+          <button type="button" class="chip" data-toggle="awd">AWD / 4WD</button>
           <button type="button" class="chip" data-toggle="one_owner">1-Owner</button>
           <button type="button" class="chip" data-toggle="cpo">CPO</button>
           <button type="button" class="chip" data-toggle="iihs_best">IIHS Best Choice</button>
@@ -1090,11 +1224,11 @@
     <!-- Vehicle Grid -->
     <section class="grid" id="vehicleGrid" aria-label="Vehicle listings"></section>
 
-    <!-- Line-by-Line Lee's Summit 64086 OTD Calculator -->
+    <!-- Line-by-Line MO Out-The-Door Calculator -->
     <div class="section-head" id="calculator">
       <div>
-        <h2>Lee's Summit, MO (64086) Out-The-Door Calculator</h2>
-        <p>Line-by-line MO DMV estimate: 8.6% sales tax (paid at MO license office within 30 days) + dealer doc fee + $85/$97 title, plates &amp; inspection.</p>
+        <h2 id="calcSectionTitle">Lee's Summit, MO (64086) Out-The-Door Calculator</h2>
+        <p id="calcSectionSub">Line-by-line MO DMV estimate: sales tax (paid at MO license office within 30 days) + dealer doc fee + $85/$97 title, plates &amp; inspection.</p>
       </div>
     </div>
     <section class="panel">
@@ -1114,9 +1248,11 @@
           </div>
           <div class="field">
             <label for="calcTaxRate">MO DMV Sales Tax (%)</label>
-            <input id="calcTaxRate" type="number" min="0" max="15" step="0.05" value="8.6" />
+            <input id="calcTaxRate" type="number" min="0" max="15" step="0.025" value="8.6" />
             <div class="preset-row">
               <button type="button" class="mini-btn active" data-tax="8.6">64086 Lee's Summit (8.6%)</button>
+              <button type="button" class="mini-btn" data-tax="8.725">64772 Nevada MO (8.725%)</button>
+              <button type="button" class="mini-btn" data-tax="5.225">Vernon Co. Rural (5.225%)</button>
               <button type="button" class="mini-btn" data-tax="8.975">Jackson Co. Alt (8.975%)</button>
             </div>
           </div>
@@ -1160,7 +1296,7 @@
             <strong id="outDoc">$550</strong>
           </div>
           <div class="line-item">
-            <div>MO DMV Sales Tax (<span id="outTaxPct">8.6</span>%) <span class="sub" id="outTaxBasis">Paid at Lee's Summit DMV within 30 days</span></div>
+            <div>MO DMV Sales Tax (<span id="outTaxPct">8.6</span>%) <span class="sub" id="outTaxBasis">Paid at MO DMV within 30 days</span></div>
             <strong id="outTax">$0</strong>
           </div>
           <div class="line-item">
@@ -1168,7 +1304,7 @@
             <strong id="outTitle">$85</strong>
           </div>
           <div class="line-total">
-            <div>Total Est. 64086 OTD</div>
+            <div id="outTotalLabel">Total Est. 64086 OTD</div>
             <div class="amt" id="outTotal">$0</div>
           </div>
           <div class="savings-callout" id="outSavingsBox"></div>
@@ -1262,6 +1398,31 @@
       const VEHICLES = DATA.vehicles || [];
       const RUNS = DATA.runs || [];
 
+      const DEFAULT_HOMES = [
+        {
+          id: "lees_summit",
+          name: "Lee's Summit, MO",
+          short_name: "Lee's Summit 64086",
+          zip: "64086",
+          lat: 38.9108,
+          lng: -94.3822,
+          tax_rate: 0.086,
+          tax_pct: 8.6
+        },
+        {
+          id: "nevada_mo",
+          name: "Nevada, MO",
+          short_name: "Nevada 64772",
+          zip: "64772",
+          lat: 37.8392,
+          lng: -94.3547,
+          tax_rate: 0.08725,
+          tax_pct: 8.725
+        }
+      ];
+      const HOMES = (Array.isArray(CFG.home_locations) && CFG.home_locations.length) ? CFG.home_locations : DEFAULT_HOMES;
+      const HOME_BY_ID = Object.fromEntries(HOMES.map(h => [h.id, h]));
+
       const STORAGE_KEYS = {
         theme: "kc_car_hunter_theme_v1",
         shortlist: "kc_car_hunter_shortlist_v1",
@@ -1284,13 +1445,24 @@
       }
 
       const state = {
+        preset: "milo", // "milo" | "nevada" | "open" | "custom"
+        homeId: "lees_summit",
         search: "",
         model: "ALL",
         corridor: "all",
         maxMiles: 100000,
+        maxDist: 0,
         maxOtd: 35000,
+        sliderMax: 35000,
         sort: "otd_asc",
         docMode: "exact", // "exact" | "std550"
+        rules: {
+          milo_only: true,
+          under_100k: true,
+          require_bsm: true,
+          require_android_auto: true,
+          require_iihs: true
+        },
         toggles: {
           shortlist: false,
           zero_recalls: false,
@@ -1312,6 +1484,37 @@
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;");
+
+      function getActiveHome() {
+        return HOME_BY_ID[state.homeId] || HOMES[0];
+      }
+
+      function estimateRoadMiles(lat1, lng1, lat2, lng2) {
+        if (lat1 == null || lng1 == null || lat2 == null || lng2 == null) return null;
+        const R = 3958.8;
+        const toRad = d => (d * Math.PI) / 180;
+        const p1 = toRad(lat1), p2 = toRad(lat2);
+        const dp = toRad(lat2 - lat1), dl = toRad(lng2 - lng1);
+        const a = Math.sin(dp / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2;
+        const straight = 2 * R * Math.asin(Math.min(1, Math.sqrt(a)));
+        if (straight < 2) return Math.max(1, Math.round(straight));
+        return Math.round(straight * 1.18);
+      }
+
+      function getVehicleDistance(v) {
+        if (state.homeId === "nevada_mo") {
+          if (v.distance_nevada_mi != null) return Number(v.distance_nevada_mi);
+          const home = getActiveHome();
+          const est = estimateRoadMiles(home.lat, home.lng, v.lat, v.lng);
+          if (est != null) return est;
+        }
+        if (state.homeId === "lees_summit" && v.distance_mi != null) {
+          return Number(v.distance_mi);
+        }
+        const home = getActiveHome();
+        const est = estimateRoadMiles(home.lat, home.lng, v.lat, v.lng);
+        return est != null ? est : (v.distance_mi != null ? Number(v.distance_mi) : 999);
+      }
 
       const LATEST_SWEEP_DATE = (() => {
         const runDates = RUNS.map(r => r && r.date).filter(Boolean).sort();
@@ -1343,13 +1546,16 @@
       }
 
       function getVehicleOtd(v) {
-        const taxRate = (CFG.otd_defaults && CFG.otd_defaults.mo_sales_tax_rate) || 0.086;
+        const home = getActiveHome();
+        const taxRate = home.tax_rate || ((CFG.otd_defaults && CFG.otd_defaults.mo_sales_tax_rate) || 0.086);
         const stdDoc = (CFG.otd_defaults && CFG.otd_defaults.default_doc_fee) || 550;
         const base = Number(v.base_price) || 0;
         const doc = state.docMode === "std550" ? stdDoc : (v.dealer_admin_fee != null ? Number(v.dealer_admin_fee) : stdDoc);
         const tax = Math.round(base * taxRate);
-        const title = (v.otd_breakdown && v.otd_breakdown.title_reg) ? Number(v.otd_breakdown.title_reg) : (v.state !== "MO" ? 97 : 85);
-        return { base, doc, tax, title, total: base + doc + tax + title };
+        const age = new Date().getFullYear() - (Number(v.year) || 2022);
+        const needsInsp = (v.state !== "MO") || age >= 10 || (Number(v.mileage) || 0) >= 150000;
+        const title = needsInsp ? 97 : 85;
+        return { base, doc, tax, title, total: base + doc + tax + title, taxPct: home.tax_pct || 8.6, zip: home.zip || "64086" };
       }
 
       function monthsToMay2027() {
@@ -1375,29 +1581,90 @@
       }
 
       /* Slider Bounds */
-      function initSliderBounds() {
+      function initSliderBounds(preserveValue) {
         const otds = VEHICLES.map(v => getVehicleOtd(v).total);
-        const minOtd = otds.length ? Math.floor(Math.min(...otds) / 500) * 500 : 15000;
+        const minOtd = otds.length ? Math.floor(Math.min(...otds) / 500) * 500 : 3000;
         const maxOtd = otds.length ? Math.ceil(Math.max(...otds) / 500) * 500 : 35000;
         const slider = document.getElementById("otdSlider");
-        slider.min = String(Math.max(10000, minOtd));
-        slider.max = String(Math.max(maxOtd, 25000));
-        slider.value = slider.max;
-        state.maxOtd = Number(slider.max);
+        const sMin = Math.max(2500, Math.min(minOtd, 5000));
+        const sMax = Math.max(maxOtd, 25000);
+        slider.min = String(sMin);
+        slider.max = String(sMax);
+        state.sliderMax = sMax;
+        if (!preserveValue || state.maxOtd > sMax || state.maxOtd < sMin) {
+          state.maxOtd = sMax;
+        }
+        slider.value = String(state.maxOtd);
         document.getElementById("otdSliderVal").textContent = fmt$(state.maxOtd);
       }
 
-      /* Model Pills */
+      function syncRuleChipsUI() {
+        document.querySelectorAll("[data-rule]").forEach(btn => {
+          const key = btn.getAttribute("data-rule");
+          btn.classList.toggle("active", Boolean(state.rules[key]));
+        });
+        const anyRuleOn = Object.values(state.rules).some(Boolean);
+        const openBtn = document.getElementById("openRulesBtn");
+        if (openBtn) {
+          openBtn.textContent = anyRuleOn ? "🔓 Relax All Rules" : "🛡️ Re-Enable Milo Rules";
+        }
+      }
+
+      function syncPresetUI() {
+        document.querySelectorAll("[data-preset]").forEach(btn => {
+          btn.classList.toggle("active", btn.getAttribute("data-preset") === state.preset);
+        });
+      }
+
+      function updateHomeLabels(syncCalcTax) {
+        const home = getActiveHome();
+        document.getElementById("homeSelect").value = home.id;
+        document.getElementById("navCalcBtn").textContent = `${home.zip} OTD Calc`;
+        document.getElementById("otdSliderLabel").textContent = `Max Est. ${home.zip} OTD`;
+        document.getElementById("distSelectLabel").textContent = `Max Distance (${home.zip})`;
+        document.getElementById("sortDistOpt").textContent = `Closest to ${home.short_name}`;
+        document.getElementById("calcSectionTitle").textContent = `${home.name} (${home.zip}) Out-The-Door Calculator`;
+        document.getElementById("calcSectionSub").textContent = `Line-by-line MO DMV estimate: ${home.tax_pct}% sales tax (paid at MO license office within 30 days) + dealer doc fee + $85/$97 title, plates & inspection.`;
+        document.getElementById("outTotalLabel").textContent = `Total Est. ${home.zip} OTD`;
+        if (syncCalcTax) {
+          document.getElementById("calcTaxRate").value = String(home.tax_pct);
+          document.querySelectorAll("[data-tax]").forEach(x => {
+            x.classList.toggle("active", Number(x.getAttribute("data-tax")) === Number(home.tax_pct));
+          });
+          updateCalcOutput();
+        }
+      }
+
+      function passesRuleFilters(v) {
+        if (state.rules.milo_only && v.meets_milo_rules === false) return false;
+        if (state.rules.under_100k && (Number(v.mileage) || 0) >= 100000) return false;
+        if (state.rules.require_bsm && !v.bsm_verified) return false;
+        if (state.rules.require_android_auto && !v.android_auto_verified) return false;
+        if (state.rules.require_iihs && v.is_iihs_target === false) return false;
+        return true;
+      }
+
+      /* Model Pills (scoped to current rule/location pool so users see relevant models) */
       function renderModelPills() {
+        const basePool = VEHICLES.filter(v => {
+          if (!passesRuleFilters(v)) return false;
+          if (getVehicleOtd(v).total > state.maxOtd) return false;
+          if ((v.mileage || 0) > state.maxMiles) return false;
+          if (state.maxDist > 0 && getVehicleDistance(v) > state.maxDist) return false;
+          return true;
+        });
         const counts = {};
-        VEHICLES.forEach(v => {
+        basePool.forEach(v => {
           const key = `${v.make} ${v.model}`;
           counts[key] = (counts[key] || 0) + 1;
         });
+        if (state.model !== "ALL" && !counts[state.model]) {
+          state.model = "ALL";
+        }
         const entries = Object.entries(counts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
         const wrap = document.getElementById("modelPills");
         wrap.innerHTML = `<span class="pill-row-label">Models:</span>` +
-          `<button type="button" class="chip ${state.model === "ALL" ? "active" : ""}" data-model="ALL">All (${VEHICLES.length})</button>` +
+          `<button type="button" class="chip ${state.model === "ALL" ? "active" : ""}" data-model="ALL">All (${basePool.length})</button>` +
           entries.map(([m, cnt]) =>
             `<button type="button" class="chip ${state.model === m ? "active" : ""}" data-model="${esc(m)}">${esc(m)} (${cnt})</button>`
           ).join("");
@@ -1406,9 +1673,12 @@
       function getFilteredVehicles() {
         const q = state.search.trim().toLowerCase();
         return VEHICLES.filter(v => {
+          if (!passesRuleFilters(v)) return false;
           const otd = getVehicleOtd(v).total;
           if (otd > state.maxOtd) return false;
           if ((v.mileage || 0) > state.maxMiles) return false;
+          const dist = getVehicleDistance(v);
+          if (state.maxDist > 0 && dist > state.maxDist) return false;
           if (state.model !== "ALL" && `${v.make} ${v.model}` !== state.model) return false;
           if (state.corridor === "core_only") {
             if (v.corridor === "Stretch Markets" || v.corridor === "Springfield / Joplin" || (v.distance_mi || 0) > 130) return false;
@@ -1418,7 +1688,10 @@
           if (state.toggles.shortlist && !state.shortlist.has(v.vin)) return false;
           if (state.toggles.zero_recalls && (v.nhtsa_recalls || []).length !== 0) return false;
           if (state.toggles.price_drop && !(v.price_drop_amount > 0)) return false;
-          if (state.toggles.awd && String(v.drivetrain || "").toUpperCase() !== "AWD") return false;
+          if (state.toggles.awd) {
+            const dt = String(v.drivetrain || "").toUpperCase();
+            if (!dt.includes("AWD") && !dt.includes("4WD") && !dt.includes("4X4")) return false;
+          }
           if (state.toggles.one_owner && !v.one_owner) return false;
           if (state.toggles.cpo && !v.cpo) return false;
           if (state.toggles.iihs_best && !String(v.iihs_tier || "").toLowerCase().includes("best")) return false;
@@ -1442,7 +1715,7 @@
                 || otdA - otdB;
             case "miles_asc": return (a.mileage || 0) - (b.mileage || 0);
             case "year_desc": return (b.year || 0) - (a.year || 0) || otdA - otdB;
-            case "dist_asc": return (a.distance_mi || 999) - (b.distance_mi || 999) || otdA - otdB;
+            case "dist_asc": return getVehicleDistance(a) - getVehicleDistance(b) || otdA - otdB;
             case "mpg_desc": return (b.mpg_hwy || 0) - (a.mpg_hwy || 0) || otdA - otdB;
             case "drop_desc": return (b.price_drop_amount || 0) - (a.price_drop_amount || 0) || otdA - otdB;
             case "otd_asc":
@@ -1452,63 +1725,94 @@
       }
 
       function renderKPIs(filtered) {
+        const home = getActiveHome();
         const active = VEHICLES.filter(v => v.status !== "sold");
-        const drops = VEHICLES.filter(v => (v.price_drop_amount || 0) > 0);
-        const pool = filtered.length ? filtered : active;
+        const miloCount = active.filter(v => v.meets_milo_rules !== false).length;
+        const budgetCount = active.length - miloCount;
+        const drops = filtered.filter(v => (v.price_drop_amount || 0) > 0);
+        const pool = filtered;
         const otds = pool.map(v => ({ v, otd: getVehicleOtd(v).total })).sort((a, b) => a.otd - b.otd);
         const milesSorted = pool.map(v => v.mileage || 0).sort((a, b) => a - b);
         const medianMiles = milesSorted.length ? milesSorted[Math.floor(milesSorted.length / 2)] : 0;
         const mos = monthsToMay2027();
 
         document.getElementById("kpiTotal").textContent = String(VEHICLES.length);
-        document.getElementById("kpiActiveSub").textContent = `${active.length} active · never deleted`;
+        document.getElementById("kpiActiveSub").textContent = budgetCount > 0
+          ? `${miloCount} Milo rules · ${budgetCount} budget/open`
+          : `${active.length} active · never deleted`;
         document.getElementById("kpiShown").textContent = `${filtered.length} / ${VEHICLES.length}`;
+        document.getElementById("kpiShownSub").textContent = state.rules.milo_only
+          ? `Milo strict rules · ${home.short_name}`
+          : `Open rules · ${home.short_name}`;
+        document.getElementById("kpiMinOtdLabel").textContent = `Lowest Est. ${home.zip} OTD`;
         if (otds.length) {
           document.getElementById("kpiMinOtd").textContent = fmt$(otds[0].otd);
-          document.getElementById("kpiMinCar").textContent = `${otds[0].v.year} ${otds[0].v.make} ${otds[0].v.model}`;
+          document.getElementById("kpiMinCar").textContent = `${otds[0].v.year} ${otds[0].v.make} ${otds[0].v.model} (Base ${fmt$(otds[0].v.base_price)})`;
         } else {
           document.getElementById("kpiMinOtd").textContent = "—";
-          document.getElementById("kpiMinCar").textContent = "Adjust filters";
+          document.getElementById("kpiMinCar").textContent = "Adjust filters or relax rules";
         }
         document.getElementById("kpiDrops").textContent = String(drops.length);
-        document.getElementById("kpiMiles").textContent = `${fmtNum(medianMiles)} mi`;
+        document.getElementById("kpiMiles").textContent = milesSorted.length ? `${fmtNum(medianMiles)} mi` : "—";
+        document.getElementById("kpiMilesSub").textContent = state.rules.under_100k ? "All <100k verified" : "Open mileage view";
         document.getElementById("kpiMonths").textContent = `${mos} mos`;
         if (otds.length) {
           const perMo = Math.ceil(otds[0].otd / mos);
           document.getElementById("kpiSaveRate").textContent = `~${fmt$(perMo)}/mo for lowest OTD`;
+        } else {
+          document.getElementById("kpiSaveRate").textContent = "Savings horizon";
         }
         document.getElementById("navShortCount").textContent = String(state.shortlist.size);
         document.getElementById("navCmpCount").textContent = String(state.compare.length);
       }
 
       function renderCards(filtered) {
+        const home = getActiveHome();
         const grid = document.getElementById("vehicleGrid");
         const summary = document.getElementById("resultsSummary");
-        summary.innerHTML = `Showing <strong>${filtered.length}</strong> of <strong>${VEHICLES.length}</strong> permanently archived vehicles ` +
-          `(${state.docMode === "exact" ? "exact dealer admin fees" : "$550 standard doc fee"} + 8.6% 64086 tax + MO title/insp.)`;
+        summary.innerHTML = `Showing <strong>${filtered.length}</strong> of <strong>${VEHICLES.length}</strong> archived vehicles ` +
+          `(${state.docMode === "exact" ? "exact dealer admin fees" : "$550 standard doc fee"} + ${home.tax_pct}% ${home.zip} tax + MO title/insp.)`;
 
         if (!filtered.length) {
           grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">
             <h3 style="margin:0 0 6px;">No vehicles match your current filters</h3>
-            <p style="margin:0 0 14px;">Try raising the Max Est. OTD slider or clearing a quick filter.</p>
-            <button type="button" class="nav-btn primary" onclick="document.getElementById('resetFiltersBtn').click()">Reset All Filters</button>
+            <p style="margin:0 0 14px;">Try raising the Max Est. OTD slider, expanding Max Distance, or clicking <strong>Relax All Rules</strong> to see budget &amp; higher-mileage cars.</p>
+            <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+              <button type="button" class="nav-btn primary" onclick="document.getElementById('openRulesBtn').click()">🔓 Relax Rules</button>
+              <button type="button" class="nav-btn" onclick="document.getElementById('resetFiltersBtn').click()">↺ Reset All Filters</button>
+            </div>
           </div>`;
           return;
         }
 
         grid.innerHTML = filtered.map(v => {
           const otd = getVehicleOtd(v);
+          const dist = getVehicleDistance(v);
           const recalls = v.nhtsa_recalls || [];
           const isShort = state.shortlist.has(v.vin);
           const isCmp = state.compare.includes(v.vin);
           const isNew = isNewFromLatestSweep(v);
           const priceUpdated = getPriceUpdatedDate(v);
-          const iihsBest = String(v.iihs_tier || "").toLowerCase().includes("best");
+          const meetsMilo = v.meets_milo_rules !== false;
+          const iihsLower = String(v.iihs_tier || "").toLowerCase();
+          const iihsBest = iihsLower.includes("best");
+          const iihsGood = iihsLower.includes("good");
+          const tierBadge = meetsMilo
+            ? `<span class="overlay-badge ${iihsBest ? "badge-iihs-best" : "badge-iihs-good"}">IIHS ${iihsBest ? "Best" : "Good"}</span>`
+            : `<span class="overlay-badge badge-budget">${iihsBest || iihsGood ? esc(v.iihs_tier) : "Budget / Open"}</span>`;
+
           const vpic = v.nhtsa_decode || {};
           const engTxt = vpic.engine_l
-            ? `${Number(vpic.engine_l).toFixed(1)}L I${vpic.cylinders || 4}${String(vpic.turbo || "").toLowerCase().includes("yes") ? " Turbo" : " Non-Turbo"}`
+            ? `${Number(vpic.engine_l).toFixed(1)}L ${vpic.cylinders ? (Number(vpic.cylinders) >= 6 ? "V" : "I") + vpic.cylinders : "I4"}${String(vpic.turbo || "").toLowerCase().includes("yes") ? " Turbo" : ""}`
             : (v.engine || "Verified Engine");
           const photoBadge = v.photo_type === "exact_vin" ? "Exact Lot Photo" : "Model Match Photo";
+
+          const bsmTag = v.bsm_verified
+            ? `<span class="tag tag-ok">✓ Dual BSM</span>`
+            : `<span class="tag tag-muted">BSM N/A</span>`;
+          const aaTag = v.android_auto_verified
+            ? `<span class="tag tag-ok">✓ Android Auto</span>`
+            : (v.bluetooth_verified ? `<span class="tag tag-muted">Bluetooth</span>` : "");
 
           return `<article class="card ${isShort ? "is-shortlisted" : ""} ${isCmp ? "is-compared" : ""}">
             <div class="card-media">
@@ -1517,7 +1821,7 @@
               <div class="media-top-left">
                 ${isNew ? `<span class="overlay-badge badge-new">NEW</span>` : ""}
                 <span class="overlay-badge badge-score">${v.value_score || 80} Score</span>
-                <span class="overlay-badge ${iihsBest ? "badge-iihs-best" : "badge-iihs-good"}">IIHS ${iihsBest ? "Best" : "Good"}</span>
+                ${tierBadge}
               </div>
               <div class="media-top-right">
                 <button type="button" class="icon-btn ${isShort ? "active-star" : ""}" data-star="${esc(v.vin)}" title="${isShort ? "Remove from Shortlist" : "Add to Shortlist"}">★</button>
@@ -1543,7 +1847,7 @@
 
               <div class="price-box">
                 <div>
-                  <div class="otd-label">Est. 64086 OTD</div>
+                  <div class="otd-label">Est. ${esc(home.zip)} OTD</div>
                   <div class="otd-main">${fmt$(otd.total)}</div>
                 </div>
                 <div class="price-detail">
@@ -1555,12 +1859,12 @@
               <div class="specs-grid">
                 <div class="spec-item"><span>Mileage</span><strong>${fmtNum(v.mileage)} mi</strong></div>
                 <div class="spec-item"><span>City / Hwy</span><strong>${v.mpg_city || "—"}/${v.mpg_hwy || "—"} MPG</strong></div>
-                <div class="spec-item"><span>Distance</span><strong>${v.distance_mi} mi · ${esc(v.state)}</strong></div>
+                <div class="spec-item"><span>From ${esc(home.zip)}</span><strong>${dist} mi · ${esc(v.state)}</strong></div>
               </div>
 
               <div class="tag-row">
-                <span class="tag tag-ok">✓ Dual BSM</span>
-                <span class="tag tag-ok">✓ Android Auto</span>
+                ${bsmTag}
+                ${aaTag}
                 <span class="tag tag-info">${esc(engTxt)}</span>
                 <button type="button" class="tag ${recalls.length === 0 ? "tag-ok" : "tag-warn"}" data-audit="${esc(v.vin)}" style="border:none;font-family:inherit;">
                   ${recalls.length === 0 ? "✓ 0 Recalls" : `⚠ ${recalls.length} Model Recall${recalls.length > 1 ? "s" : ""}`}
@@ -1617,7 +1921,8 @@
         }
         document.getElementById("calcPrice").value = v.base_price || 0;
         document.getElementById("calcDoc").value = v.dealer_admin_fee != null ? v.dealer_admin_fee : 550;
-        const needsInsp = (v.otd_breakdown && v.otd_breakdown.needs_inspection) || v.state !== "MO";
+        const age = new Date().getFullYear() - (Number(v.year) || 2022);
+        const needsInsp = (v.state !== "MO") || age >= 10 || (Number(v.mileage) || 0) >= 150000;
         document.getElementById("calcTitle").value = needsInsp ? "97" : "85";
         document.getElementById("calcSelectedTitle").textContent = `${v.year} ${v.make} ${v.model} ${v.trim} (${v.dealer})`;
         document.getElementById("calcSelectedVin").textContent = v.vin;
@@ -1625,6 +1930,7 @@
       }
 
       function updateCalcOutput() {
+        const home = getActiveHome();
         const price = Math.max(0, Number(document.getElementById("calcPrice").value) || 0);
         const trade = Math.max(0, Number(document.getElementById("calcTrade").value) || 0);
         const taxPct = Math.max(0, Number(document.getElementById("calcTaxRate").value) || 0);
@@ -1646,7 +1952,7 @@
         document.getElementById("outDoc").textContent = fmt$(doc);
         document.getElementById("outTaxPct").textContent = String(taxPct);
         document.getElementById("outTax").textContent = fmt$(taxAmt);
-        document.getElementById("outTaxBasis").textContent = `${taxPct}% × ${fmt$(taxable)} net taxable price · paid at MO DMV within 30 days`;
+        document.getElementById("outTaxBasis").textContent = `${taxPct}% × ${fmt$(taxable)} net taxable price · paid at ${home.name} MO DMV within 30 days`;
         document.getElementById("outTitle").textContent = fmt$(title);
         document.getElementById("outTitleSub").textContent = title >= 97
           ? "$85 MO title/plates + $12 MO safety or KS→MO ID/OD inspection"
@@ -1658,13 +1964,14 @@
         const perMonth = Math.ceil(remaining / mos);
         const perBiweek = Math.ceil(remaining / (mos * 2.166));
         document.getElementById("outSavingsBox").innerHTML =
-          `<div><strong>Cash Split:</strong> ${fmt$(dealerCheck)} at dealer + ${fmt$(dmvCheck)} at Lee's Summit DMV</div>` +
+          `<div><strong>Cash Split:</strong> ${fmt$(dealerCheck)} at dealer + ${fmt$(dmvCheck)} at ${esc(home.name)} DMV</div>` +
           `<div style="margin-top:4px;"><strong>May 2027 Plan (${mos} mos left):</strong> ` +
           `${remaining === 0 ? "Fully funded! 🎉" : `Save <strong>${fmt$(perMonth)}/mo</strong> (~${fmt$(perBiweek)}/biweekly) to cover remaining ${fmt$(remaining)}.`}</div>`;
       }
 
       /* Comparison Table */
       function renderCompare() {
+        const home = getActiveHome();
         const wrap = document.getElementById("compareContainer");
         const tray = document.getElementById("compareTray");
         const cars = state.compare.map(vin => VEHICLES.find(v => v.vin === vin)).filter(Boolean);
@@ -1686,7 +1993,7 @@
         const maxMpg = Math.max(...cars.map(c => c.mpg_hwy || 0));
         const maxScore = Math.max(...cars.map(c => c.value_score || 0));
         const minRecalls = Math.min(...cars.map(c => (c.nhtsa_recalls || []).length));
-        const minDist = Math.min(...cars.map(c => c.distance_mi || 999));
+        const minDist = Math.min(...cars.map(c => getVehicleDistance(c)));
 
         const rows = [
           {
@@ -1697,7 +2004,7 @@
               <button type="button" class="mini-btn" style="margin-top:6px;" data-cmp="${esc(c.vin)}">Remove</button>`
           },
           {
-            label: "Est. 64086 OTD",
+            label: `Est. ${home.zip} OTD`,
             render: c => `<strong>${fmt$(getVehicleOtd(c).total)}</strong>`,
             best: c => getVehicleOtd(c).total === minOtd
           },
@@ -1732,8 +2039,8 @@
             }
           },
           {
-            label: "IIHS Teen Tier",
-            render: c => esc(c.iihs_tier || "Good Choice")
+            label: "Rules / IIHS Tier",
+            render: c => `${esc(c.iihs_tier || "Open / Budget")}${c.meets_milo_rules === false ? `<br/><span style="font-size:0.72rem;color:var(--text-dim);">Open/Budget profile</span>` : ""}`
           },
           {
             label: "NHTSA Recalls",
@@ -1756,9 +2063,9 @@
             render: c => esc(fmtDate(getPriceUpdatedDate(c)))
           },
           {
-            label: "Dealer & Distance",
-            render: c => `${esc(c.dealer)}<br/><span style="color:var(--text-muted)">${esc(c.city)}, ${esc(c.state)} (${c.distance_mi} mi)</span>`,
-            best: c => c.distance_mi === minDist
+            label: `Dealer & Dist (${home.zip})`,
+            render: c => `${esc(c.dealer)}<br/><span style="color:var(--text-muted)">${esc(c.city)}, ${esc(c.state)} (${getVehicleDistance(c)} mi)</span>`,
+            best: c => getVehicleDistance(c) === minDist
           },
           {
             label: "Actions",
@@ -1785,6 +2092,7 @@
         const hist = v.price_history || [];
         const isNew = isNewFromLatestSweep(v);
         const priceUpdated = getPriceUpdatedDate(v);
+        const ruleNotes = Array.isArray(v.milo_rule_notes) ? v.milo_rule_notes : [];
 
         document.getElementById("modalTitle").innerHTML = `${esc(v.year)} ${esc(v.make)} ${esc(v.model)} ${esc(v.trim)}${isNew ? ` <span class="tag tag-ok" style="margin-left:6px;vertical-align:middle;">NEW</span>` : ""}`;
         document.getElementById("modalSub").textContent = `VIN: ${v.vin} · Added ${fmtDate(v.first_seen)} · Price Last Updated ${fmtDate(priceUpdated)}`;
@@ -1798,10 +2106,10 @@
           ["Turbocharged", d.turbo || "No"],
           ["Fuel Type", d.fuel || "Gasoline"],
           ["Assembly Plant", d.plant || "—"],
-          ["vPIC Safety Flags", [d.bsm_vpic ? `BSM: ${d.bsm_vpic}` : "", d.aeb_vpic ? `AEB: ${d.aeb_vpic}` : ""].filter(Boolean).join(" · ") || "Trim-verified BSM"],
+          ["vPIC Safety Flags", [d.bsm_vpic ? `BSM: ${d.bsm_vpic}` : "", d.aeb_vpic ? `AEB: ${d.aeb_vpic}` : ""].filter(Boolean).join(" · ") || (v.bsm_verified ? "Trim-verified BSM" : "Not verified")],
           ["Added", fmtDate(v.first_seen)],
           ["Price Last Updated", fmtDate(priceUpdated)],
-          ["Last Checked", fmtDate(v.last_seen || d.checked_at)]
+          ["Profile Match", v.meets_milo_rules === false ? "Open / Budget Rules" : "✓ Milo's Teen Rules"]
         ];
 
         document.getElementById("modalBody").innerHTML = `
@@ -1812,6 +2120,11 @@
               <a class="nav-btn primary" href="https://www.nhtsa.gov/recalls?vin=${encodeURIComponent(v.vin)}" target="_blank" rel="noopener noreferrer">Official NHTSA VIN Check ↗</a>
             </div>
           </div>
+
+          ${ruleNotes.length ? `<div class="recall-item" style="border-color:var(--amber);margin-bottom:14px;">
+            <strong style="color:var(--amber);">Open/Budget Profile Notes (Why hidden under Milo's strict rules):</strong>
+            <div style="margin-top:4px;color:var(--text-muted);">${ruleNotes.map(n => esc(n)).join(" · ")}</div>
+          </div>` : ""}
 
           <div class="kv-grid">
             ${kv.map(([k, val]) => `<div class="kv-box"><span>${esc(k)}</span><strong>${esc(val || "—")}</strong></div>`).join("")}
@@ -1872,25 +2185,156 @@
         const gen = DATA.generated_at ? new Date(DATA.generated_at).toLocaleString("en-US", {
           month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"
         }) : "—";
-        document.getElementById("headerSub").textContent = `Lee's Summit 64086 (~100 mi + Columbia, Springfield & Stretch Markets) · Updated ${gen}`;
+        document.getElementById("headerSub").textContent = `Lee's Summit 64086 & Nevada, MO 64772 · Multi-Profile Vehicle Archive · Updated ${gen}`;
         document.getElementById("footerMeta").innerHTML = `Last rebuild: ${esc(gen)} · <a href="https://github.com/${esc(CFG.repo || "Hoveys/kc-car-hunter")}" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a> · <a href="REPORT.md" target="_blank">REPORT.md</a> · <a href="watchlist.csv" download>watchlist.csv</a>`;
+      }
+
+      /* Presets & URL Params */
+      function applyPreset(presetId, opts) {
+        const silentUrl = opts && opts.silentUrl;
+        state.preset = presetId;
+        state.search = "";
+        state.model = "ALL";
+        state.corridor = "all";
+        Object.keys(state.toggles).forEach(k => state.toggles[k] = false);
+        document.getElementById("searchInput").value = "";
+        document.getElementById("corridorSelect").value = "all";
+        document.querySelectorAll("[data-toggle]").forEach(b => b.classList.remove("active"));
+
+        if (presetId === "nevada") {
+          state.homeId = "nevada_mo";
+          state.rules = { milo_only: false, under_100k: false, require_bsm: false, require_android_auto: false, require_iihs: false };
+          state.maxMiles = 999999;
+          state.maxDist = 75;
+          state.sort = "otd_asc";
+          initSliderBounds(false);
+          state.maxOtd = Math.min(state.sliderMax, 12000);
+        } else if (presetId === "open") {
+          state.rules = { milo_only: false, under_100k: false, require_bsm: false, require_android_auto: false, require_iihs: false };
+          state.maxMiles = 999999;
+          state.maxDist = 0;
+          state.sort = "otd_asc";
+          initSliderBounds(false);
+        } else {
+          // default: "milo"
+          state.preset = "milo";
+          state.homeId = "lees_summit";
+          state.rules = { milo_only: true, under_100k: true, require_bsm: true, require_android_auto: true, require_iihs: true };
+          state.maxMiles = 100000;
+          state.maxDist = 0;
+          state.sort = "otd_asc";
+          initSliderBounds(false);
+        }
+
+        document.getElementById("otdSlider").value = String(state.maxOtd);
+        document.getElementById("otdSliderVal").textContent = fmt$(state.maxOtd);
+        document.getElementById("milesSelect").value = String(state.maxMiles);
+        document.getElementById("distSelect").value = String(state.maxDist);
+        document.getElementById("sortSelect").value = state.sort;
+        updateHomeLabels(true);
+        syncRuleChipsUI();
+        syncPresetUI();
+        renderModelPills();
+        renderAll();
+        const topMatch = getFilteredVehicles()[0];
+        if (topMatch) {
+          loadVehicleIntoCalc(topMatch.vin);
+        }
+
+        if (!silentUrl && window.history && window.history.replaceState) {
+          const url = new URL(window.location.href);
+          if (state.preset === "milo") {
+            url.search = "";
+          } else {
+            url.search = `?profile=${encodeURIComponent(state.preset)}`;
+          }
+          window.history.replaceState({}, "", url.toString());
+        }
+      }
+
+      function buildShareUrl() {
+        const url = new URL(window.location.href);
+        url.search = "";
+        if (state.preset === "nevada" || state.preset === "open") {
+          url.searchParams.set("profile", state.preset);
+        } else if (state.preset === "custom") {
+          url.searchParams.set("home", state.homeId);
+          url.searchParams.set("maxOtd", String(state.maxOtd));
+          url.searchParams.set("maxMiles", String(state.maxMiles));
+          if (state.maxDist > 0) url.searchParams.set("maxDist", String(state.maxDist));
+          if (!state.rules.milo_only) url.searchParams.set("rules", "open");
+        }
+        return url.toString();
+      }
+
+      function applyUrlParams() {
+        const params = new URLSearchParams(window.location.search);
+        const prof = (params.get("profile") || params.get("preset") || "").toLowerCase();
+        if (prof === "nevada" || prof === "open" || prof === "milo") {
+          applyPreset(prof, { silentUrl: true });
+        } else {
+          applyPreset("milo", { silentUrl: true });
+        }
+        let custom = false;
+        const home = params.get("home");
+        if (home && HOME_BY_ID[home]) {
+          state.homeId = home;
+          custom = true;
+        }
+        const rulesParam = (params.get("rules") || "").toLowerCase();
+        if (rulesParam === "open" || rulesParam === "all") {
+          state.rules = { milo_only: false, under_100k: false, require_bsm: false, require_android_auto: false, require_iihs: false };
+          custom = true;
+        }
+        const maxOtd = Number(params.get("maxOtd"));
+        if (maxOtd >= 2500) {
+          state.maxOtd = Math.min(state.sliderMax, maxOtd);
+          custom = true;
+        }
+        const maxMiles = Number(params.get("maxMiles"));
+        if (maxMiles > 0) {
+          state.maxMiles = maxMiles;
+          if (maxMiles > 100000) state.rules.under_100k = false;
+          custom = true;
+        }
+        const maxDist = Number(params.get("maxDist"));
+        if (maxDist > 0) {
+          state.maxDist = maxDist;
+          custom = true;
+        }
+        if (custom) {
+          if (!prof) state.preset = "custom";
+          document.getElementById("otdSlider").value = String(state.maxOtd);
+          document.getElementById("otdSliderVal").textContent = fmt$(state.maxOtd);
+          document.getElementById("milesSelect").value = String(state.maxMiles);
+          document.getElementById("distSelect").value = String(state.maxDist);
+          updateHomeLabels(true);
+          syncRuleChipsUI();
+          syncPresetUI();
+          renderModelPills();
+          renderAll();
+        }
       }
 
       /* CSV Export */
       function exportFilteredCsv() {
+        const home = getActiveHome();
         const rows = getFilteredVehicles();
-        const cols = ["vin", "year", "make", "model", "trim", "drivetrain", "mileage", "base_price", "dealer_admin_fee", "est_otd", "mpg_city", "mpg_hwy", "dealer", "city", "state", "distance_mi", "iihs_tier", "first_seen", "price_last_updated", "listing_url"];
+        const cols = ["vin", "year", "make", "model", "trim", "drivetrain", "mileage", "base_price", "dealer_admin_fee", "est_otd", "mpg_city", "mpg_hwy", "dealer", "city", "state", "distance_from_home", "iihs_tier", "meets_milo_rules", "first_seen", "price_last_updated", "listing_url"];
         const csv = [cols.join(",")].concat(rows.map(r => {
           const otd = getVehicleOtd(r).total;
           return cols.map(k => {
-            const val = k === "est_otd" ? otd : (k === "price_last_updated" ? getPriceUpdatedDate(r) : (r[k] == null ? "" : r[k]));
+            const val = k === "est_otd" ? otd
+              : k === "distance_from_home" ? getVehicleDistance(r)
+              : k === "price_last_updated" ? getPriceUpdatedDate(r)
+              : (r[k] == null ? "" : r[k]);
             return `"${String(val).replace(/"/g, '""')}"`;
           }).join(",");
         })).join("\n");
         const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
-        a.download = `milos-car-hunter-export-${new Date().toISOString().slice(0, 10)}.csv`;
+        a.download = `car-hunter-${home.zip}-${new Date().toISOString().slice(0, 10)}.csv`;
         a.click();
       }
 
@@ -1908,17 +2352,127 @@
           applyTheme(cur === "dark" ? "light" : "dark");
         });
 
+        document.querySelectorAll("[data-preset]").forEach(btn => {
+          btn.addEventListener("click", () => applyPreset(btn.getAttribute("data-preset")));
+        });
+
+        document.getElementById("homeSelect").addEventListener("change", e => {
+          state.homeId = e.target.value;
+          state.preset = "custom";
+          syncPresetUI();
+          updateHomeLabels(true);
+          initSliderBounds(true);
+          renderModelPills();
+          renderAll();
+        });
+
+        document.getElementById("shareLinkBtn").addEventListener("click", () => {
+          const shareUrl = buildShareUrl();
+          const btn = document.getElementById("shareLinkBtn");
+          const orig = btn.textContent;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(shareUrl).then(() => {
+              btn.textContent = "✓ Link Copied!";
+              setTimeout(() => { btn.textContent = orig; }, 1800);
+            }).catch(() => {
+              window.prompt("Copy this shareable link:", shareUrl);
+            });
+          } else {
+            window.prompt("Copy this shareable link:", shareUrl);
+          }
+        });
+
+        document.querySelectorAll("[data-rule]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const key = btn.getAttribute("data-rule");
+            const nextVal = !state.rules[key];
+            state.rules[key] = nextVal;
+            if (key === "milo_only") {
+              if (nextVal) {
+                state.rules.under_100k = true;
+                state.rules.require_bsm = true;
+                state.rules.require_android_auto = true;
+                state.rules.require_iihs = true;
+                if (state.maxMiles > 100000) {
+                  state.maxMiles = 100000;
+                  document.getElementById("milesSelect").value = "100000";
+                }
+              } else {
+                state.rules.under_100k = false;
+                state.rules.require_bsm = false;
+                state.rules.require_android_auto = false;
+                state.rules.require_iihs = false;
+                state.maxMiles = 999999;
+                document.getElementById("milesSelect").value = "999999";
+              }
+            } else {
+              if (!nextVal) {
+                state.rules.milo_only = false;
+                if (key === "under_100k" && state.maxMiles <= 100000) {
+                  state.maxMiles = 999999;
+                  document.getElementById("milesSelect").value = "999999";
+                }
+              } else if (key === "under_100k" && state.maxMiles > 100000) {
+                state.maxMiles = 100000;
+                document.getElementById("milesSelect").value = "100000";
+              }
+            }
+            state.preset = "custom";
+            syncRuleChipsUI();
+            syncPresetUI();
+            renderModelPills();
+            renderAll();
+          });
+        });
+
+        document.getElementById("openRulesBtn").addEventListener("click", () => {
+          const anyOn = Object.values(state.rules).some(Boolean);
+          if (anyOn) {
+            state.rules = { milo_only: false, under_100k: false, require_bsm: false, require_android_auto: false, require_iihs: false };
+            state.maxMiles = 999999;
+            document.getElementById("milesSelect").value = "999999";
+            state.preset = (state.maxDist === 0 && state.maxOtd >= state.sliderMax) ? "open" : "custom";
+          } else {
+            state.rules = { milo_only: true, under_100k: true, require_bsm: true, require_android_auto: true, require_iihs: true };
+            state.maxMiles = 100000;
+            document.getElementById("milesSelect").value = "100000";
+            state.preset = (state.homeId === "lees_summit" && state.maxDist === 0 && state.maxOtd >= state.sliderMax) ? "milo" : "custom";
+          }
+          syncRuleChipsUI();
+          syncPresetUI();
+          renderModelPills();
+          renderAll();
+        });
+
         document.getElementById("searchInput").addEventListener("input", e => {
           state.search = e.target.value;
           renderAll();
         });
         document.getElementById("otdSlider").addEventListener("input", e => {
           state.maxOtd = Number(e.target.value);
+          state.preset = "custom";
+          syncPresetUI();
           document.getElementById("otdSliderVal").textContent = fmt$(state.maxOtd);
+          renderModelPills();
           renderAll();
         });
         document.getElementById("milesSelect").addEventListener("change", e => {
           state.maxMiles = Number(e.target.value);
+          if (state.maxMiles > 100000 && state.rules.under_100k) {
+            state.rules.under_100k = false;
+            state.rules.milo_only = false;
+            syncRuleChipsUI();
+          }
+          state.preset = "custom";
+          syncPresetUI();
+          renderModelPills();
+          renderAll();
+        });
+        document.getElementById("distSelect").addEventListener("change", e => {
+          state.maxDist = Number(e.target.value);
+          state.preset = "custom";
+          syncPresetUI();
+          renderModelPills();
           renderAll();
         });
         document.getElementById("corridorSelect").addEventListener("change", e => {
@@ -1956,20 +2510,7 @@
         });
 
         document.getElementById("resetFiltersBtn").addEventListener("click", () => {
-          state.search = "";
-          state.model = "ALL";
-          state.corridor = "all";
-          state.maxMiles = 100000;
-          state.sort = "otd_asc";
-          Object.keys(state.toggles).forEach(k => state.toggles[k] = false);
-          document.getElementById("searchInput").value = "";
-          document.getElementById("milesSelect").value = "100000";
-          document.getElementById("corridorSelect").value = "all";
-          document.getElementById("sortSelect").value = "otd_asc";
-          document.querySelectorAll("[data-toggle]").forEach(b => b.classList.remove("active"));
-          initSliderBounds();
-          renderModelPills();
-          renderAll();
+          applyPreset(state.preset === "nevada" ? "nevada" : "milo");
         });
 
         document.getElementById("docModeExact").addEventListener("click", () => {
@@ -2082,12 +2623,10 @@
 
       /* Init */
       initTheme();
-      initSliderBounds();
-      renderModelPills();
       populateCalcSelect();
       renderProfileAndRuns();
       bindEvents();
-      renderAll();
+      applyUrlParams();
     })();
   </script>
 </body>

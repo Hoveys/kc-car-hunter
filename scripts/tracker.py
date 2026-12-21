@@ -10,6 +10,7 @@ Usage:
 import csv
 import datetime
 import json
+import math
 import os
 import subprocess
 import sys
@@ -46,8 +47,55 @@ def save_json(path, obj):
         f.write("\n")
 
 
-def validate_hard_skips(car, vpic=None):
-    """Return (ok: bool, reason: str) enforcing all user hard-skip rules."""
+def estimate_road_miles(lat1, lng1, lat2, lng2):
+    """Estimate driving distance in miles using Haversine * 1.18 road factor."""
+    if None in (lat1, lng1, lat2, lng2):
+        return None
+    r = 3958.8
+    p1, p2 = math.radians(float(lat1)), math.radians(float(lat2))
+    dp = math.radians(float(lat2) - float(lat1))
+    dl = math.radians(float(lng2) - float(lng1))
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    straight = 2 * r * math.asin(min(1.0, math.sqrt(a)))
+    if straight < 2.0:
+        return max(1, int(round(straight)))
+    return int(round(straight * 1.18))
+
+
+def resolve_city_coords(car, cfg):
+    """Return (lat, lng) for a vehicle from explicit coords or config.json city_coords."""
+    if car.get("lat") is not None and car.get("lng") is not None:
+        return float(car["lat"]), float(car["lng"])
+    city = (car.get("city") or "").strip()
+    state = (car.get("state") or "MO").strip().upper()
+    coords_map = (cfg or {}).get("city_coords") or {}
+    key = f"{city}, {state}"
+    if key in coords_map:
+        return float(coords_map[key][0]), float(coords_map[key][1])
+    key_lower = key.lower()
+    for k, v in coords_map.items():
+        if k.lower() == key_lower:
+            return float(v[0]), float(v[1])
+    return None, None
+
+
+def is_iihs_target_model(car, cfg=None):
+    """Check whether (make, model, year) matches Milo's qualifying IIHS Teen target models (min year or newer)."""
+    make = (car.get("make") or "").strip().lower()
+    model = (car.get("model") or "").strip().lower()
+    year = int(car.get("year") or 0)
+    targets = (cfg or {}).get("target_models") or []
+    for t in targets:
+        t_make = (t.get("make") or "").strip().lower()
+        t_model = (t.get("model") or "").strip().lower()
+        t_years = t.get("years") or []
+        if make == t_make and (model == t_model or t_model in model) and t_years and year >= min(t_years):
+            return True
+    return False
+
+
+def evaluate_milo_rules(car, vpic=None, cfg=None):
+    """Evaluate Milo's strict rules and return (meets_all: bool, reasons: list[str], iihs_match: bool)."""
     make = (car.get("make") or "").strip().lower()
     model = (car.get("model") or "").strip().lower()
     trim = (car.get("trim") or "").strip().lower()
@@ -56,31 +104,53 @@ def validate_hard_skips(car, vpic=None):
     year = int(car.get("year") or 0)
     mileage = int(car.get("mileage") or 0)
 
+    reasons = []
     if mileage >= 100000:
-        return False, f"Mileage {mileage:,} >= 100,000"
+        reasons.append(f"Mileage {mileage:,} >= 100,000")
     if make == "kia":
-        return False, "Hard skip: No Kia"
+        reasons.append("Hard skip: No Kia")
     if make == "nissan":
         if year < 2020:
-            return False, f"Hard skip: Pre-2020 Nissan ({year})"
-        if any(bad in model for bad in ["versa", "kicks", "rogue"]):
-            return False, f"Hard skip: Nissan {car.get('model')} excluded"
+            reasons.append(f"Hard skip: Pre-2020 Nissan ({year})")
+        if any(bad in model for bad in ["versa", "kicks", "rogue", "juke"]):
+            reasons.append(f"Hard skip: Nissan {car.get('model')} excluded")
         vpic_turbo = ((vpic or {}).get("turbo") or "").lower()
         vpic_disp = str((vpic or {}).get("engine_l") or "")
         if "vc-turbo" in trim or "vc-turbo" in engine or "2.0t" in trim or "2.0t" in engine or "1.5t" in engine:
-            return False, "Hard skip: Nissan VC-Turbo engine (recalls 25V-437 & 26V-081)"
+            reasons.append("Hard skip: Nissan VC-Turbo engine (recalls 25V-437 & 26V-081)")
         if model == "altima" and ("yes" in vpic_turbo or vpic_disp.startswith("2.0") or vpic_disp == "2"):
-            return False, "Hard skip: Nissan Altima 2.0T VC-Turbo detected via NHTSA VIN decode"
+            reasons.append("Hard skip: Nissan Altima 2.0T VC-Turbo detected via NHTSA VIN decode")
     if make == "honda" and "civic" in model and 2019 <= year <= 2021:
-        return False, f"Hard skip: {year} Honda Civic (LaneWatch only, no dual-side BSM)"
+        reasons.append(f"Hard skip: {year} Honda Civic (LaneWatch only, no dual-side BSM)")
     if make == "toyota" and "corolla" in model and "hatch" not in model and "hatch" not in body and year == 2020:
-        return False, "Hard skip: 2020 Toyota Corolla Sedan (no Android Auto)"
+        reasons.append("Hard skip: 2020 Toyota Corolla Sedan (no Android Auto)")
     if make == "toyota" and "camry" in model and year == 2019:
-        return False, "Hard skip: 2019 Toyota Camry (no Android Auto)"
-    if not car.get("bsm_verified", True):
-        return False, "Missing dual-side BSM verification"
-    if not car.get("android_auto_verified", True):
-        return False, "Missing Android Auto verification"
+        reasons.append("Hard skip: 2019 Toyota Camry (no Android Auto)")
+    if not car.get("bsm_verified", False):
+        reasons.append("Dual-side BSM not verified")
+    if not car.get("android_auto_verified", False):
+        reasons.append("Android Auto not verified")
+
+    iihs_match = is_iihs_target_model(car, cfg) if cfg else bool(
+        str(car.get("iihs_tier") or "").lower() in ("best choice", "good choice")
+    )
+    if not iihs_match:
+        reasons.append("Not on 2026 IIHS Teen list")
+
+    return len(reasons) == 0, reasons, iihs_match
+
+
+def validate_hard_skips(car, vpic=None):
+    """Return (ok: bool, reason: str) enforcing all user hard-skip rules for strict Milo sweeps."""
+    # Default bsm/android_auto to True for legacy Milo batch items where omitted
+    tmp = dict(car)
+    tmp.setdefault("bsm_verified", True)
+    tmp.setdefault("android_auto_verified", True)
+    ok, reasons, _ = evaluate_milo_rules(tmp, vpic=vpic, cfg=None)
+    # Ignore the iihs_match check when cfg is None if iihs_tier wasn't explicitly set to non-IIHS
+    filtered = [r for r in reasons if r != "Not on 2026 IIHS Teen list"]
+    if filtered:
+        return False, filtered[0]
     return True, "OK"
 
 
@@ -246,12 +316,35 @@ def compute_value_score(car):
 
 def rebuild_outputs(inventory, runs, cfg):
     """Regenerate watchlist.csv, REPORT.md, and data/dashboard_data.js."""
-    # Recompute OTD and value score for every archived car
+    homes = {h["id"]: h for h in (cfg.get("home_locations") or [])}
+    ls_home = homes.get("lees_summit", {"lat": 38.9108, "lng": -94.3822})
+    nv_home = homes.get("nevada_mo", {"lat": 37.8392, "lng": -94.3547})
+
+    # Recompute OTD, coordinates, multi-home distances, Milo rule flags, and value score for every archived car
     for car in inventory:
         otd_info = calc_otd(car, cfg)
         car["est_otd"] = otd_info["est_otd"]
         car["otd_breakdown"] = otd_info
         car["value_score"] = compute_value_score(car)
+
+        lat, lng = resolve_city_coords(car, cfg)
+        if lat is not None and lng is not None:
+            car["lat"] = round(lat, 4)
+            car["lng"] = round(lng, 4)
+            if not car.get("distance_mi"):
+                car["distance_mi"] = estimate_road_miles(ls_home["lat"], ls_home["lng"], lat, lng) or 0
+            car["distance_nevada_mi"] = estimate_road_miles(nv_home["lat"], nv_home["lng"], lat, lng)
+        else:
+            car.setdefault("distance_nevada_mi", None)
+
+        meets_milo, rule_notes, iihs_match = evaluate_milo_rules(car, vpic=car.get("nhtsa_decode"), cfg=cfg)
+        car["meets_milo_rules"] = meets_milo
+        car["milo_rule_notes"] = rule_notes
+        car["is_iihs_target"] = iihs_match
+        if meets_milo:
+            car["search_profile"] = "milo"
+        elif not car.get("search_profile"):
+            car["search_profile"] = "budget"
 
     # Sort archive by est_otd ascending
     inventory.sort(key=lambda c: (c.get("status") == "sold", c.get("est_otd", 999999)))
@@ -276,7 +369,8 @@ def rebuild_outputs(inventory, runs, cfg):
         "vin", "year", "make", "model", "trim", "body", "drivetrain", "mileage",
         "base_price", "dealer_admin_fee", "selling_price", "est_otd", "price_drop_amount",
         "mpg_city", "mpg_hwy", "exterior_color", "dealer", "city", "state", "distance_mi",
-        "iihs_tier", "nhtsa_recall_count", "one_owner", "cpo", "value_score",
+        "distance_nevada_mi", "iihs_tier", "meets_milo_rules", "search_profile",
+        "nhtsa_recall_count", "one_owner", "cpo", "value_score",
         "first_seen", "last_seen", "status", "listing_url"
     ]
     with open(WATCHLIST_CSV, "w", newline="", encoding="utf-8") as f:
@@ -289,9 +383,11 @@ def rebuild_outputs(inventory, runs, cfg):
 
     # 3. Generate REPORT.md
     active = [c for c in inventory if c.get("status") != "sold"]
+    milo_active = [c for c in active if c.get("meets_milo_rules", True)]
+    budget_active = [c for c in active if not c.get("meets_milo_rules", True)]
     drops = [c for c in inventory if (c.get("price_drop_amount") or 0) > 0]
-    top_value = sorted(active, key=lambda c: (-c.get("value_score", 0), c.get("est_otd", 999999)))[:5]
-    lowest_otd = sorted(active, key=lambda c: c.get("est_otd", 999999))[:5]
+    top_value = sorted(milo_active, key=lambda c: (-c.get("value_score", 0), c.get("est_otd", 999999)))[:5]
+    lowest_otd = sorted(milo_active, key=lambda c: c.get("est_otd", 999999))[:5]
     latest_run = runs[-1] if runs else {}
 
     lines = [
@@ -299,11 +395,12 @@ def rebuild_outputs(inventory, runs, cfg):
         "",
         f"- **Last Updated:** {payload['generated_at']}",
         f"- **Live Dashboard:** {cfg['pages_url']}",
-        f"- **Total Unique Cars Archived (Never Deleted):** {len(inventory)} ({len(active)} active)",
+        f"- **Nevada, MO Under-$10K Preset:** {cfg['pages_url']}?profile=nevada",
+        f"- **Total Unique Cars Archived (Never Deleted):** {len(inventory)} ({len(milo_active)} Milo Teen Rules · {len(budget_active)} Open/Budget)",
         f"- **Price Drops Tracked:** {len(drops)}",
         f"- **Latest Sweep:** {latest_run.get('date', 'N/A')} — {latest_run.get('summary', '')}",
         "",
-        "## Top 5 Value Picks (Est. Lee's Summit 64086 OTD)",
+        "## Top 5 Milo Teen Value Picks (Est. Lee's Summit 64086 OTD)",
         "",
         "| Score | Vehicle | Miles | Base Price | Dealer Fee | Est. 64086 OTD | Recalls | Dealer & City |",
         "|---:|---|---:|---:|---:|---:|---:|---|",
@@ -318,7 +415,7 @@ def rebuild_outputs(inventory, runs, cfg):
 
     lines += [
         "",
-        "## Lowest Out-The-Door Prices (Lee's Summit 64086)",
+        "## Lowest Out-The-Door Prices — Milo Teen Rules (Lee's Summit 64086)",
         "",
         "| Vehicle | Miles | Est. 64086 OTD | MPG (City/Hwy) | IIHS Tier | VIN |",
         "|---|---:|---:|---|---|---|",
@@ -328,6 +425,21 @@ def rebuild_outputs(inventory, runs, cfg):
             f"| {c['year']} {c['make']} {c['model']} {c['trim']} | {c['mileage']:,} "
             f"| **${c['est_otd']:,}** | {c.get('mpg_city','-')}/{c.get('mpg_hwy','-')} | {c.get('iihs_tier','')} | `{c['vin']}` |"
         )
+
+    if budget_active:
+        lines += [
+            "",
+            f"## Open / Budget Archive — Nevada, MO & Surrounding ({len(budget_active)} Vehicles)",
+            "",
+            "| Vehicle | Miles | Base Price | Dealer & City | Dist. from Nevada | VIN |",
+            "|---|---:|---:|---|---:|---|",
+        ]
+        for c in sorted(budget_active, key=lambda x: (x.get("base_price", 999999), x.get("distance_nevada_mi") or 999)):
+            d_nv = f"{c['distance_nevada_mi']} mi" if c.get("distance_nevada_mi") is not None else "—"
+            lines.append(
+                f"| [{c['year']} {c['make']} {c['model']} {c['trim']}]({c['listing_url']}) | {c['mileage']:,} "
+                f"| **${c['base_price']:,}** | {c['dealer']} ({c['city']}, {c['state']}) | {d_nv} | `{c['vin']}` |"
+            )
 
     if drops:
         lines += [
@@ -345,20 +457,21 @@ def rebuild_outputs(inventory, runs, cfg):
         "",
         "## Full Archive (" + str(len(inventory)) + " Vehicles)",
         "",
-        "| Year | Make / Model / Trim | Miles | Est. OTD | Recalls | City | VIN |",
-        "|---:|---|---:|---:|---:|---|---|",
+        "| Year | Make / Model / Trim | Miles | Base Price | Est. OTD | Profile | City | VIN |",
+        "|---:|---|---:|---:|---:|---|---|---|",
     ]
     for c in inventory:
+        prof = "Milo Teen" if c.get("meets_milo_rules", True) else "Open/Budget"
         lines.append(
             f"| {c['year']} | {c['make']} {c['model']} {c['trim']} | {c['mileage']:,} "
-            f"| ${c['est_otd']:,} | {len(c.get('nhtsa_recalls') or [])} | {c['city']}, {c['state']} | `{c['vin']}` |"
+            f"| ${c['base_price']:,} | ${c['est_otd']:,} | {prof} | {c['city']}, {c['state']} | `{c['vin']}` |"
         )
 
     with open(REPORT_MD, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 
 
-def cmd_batch(batch_path, summary):
+def cmd_batch(batch_path, summary, allow_open=False):
     cfg = load_json(CONFIG_PATH, {})
     inventory = load_json(INVENTORY_PATH, [])
     runs = load_json(RUNS_PATH, [])
@@ -378,6 +491,9 @@ def cmd_batch(batch_path, summary):
             skipped.append((vin, "Invalid VIN length"))
             continue
 
+        item_profile = (item.get("search_profile") or "").strip().lower()
+        is_open_item = allow_open or item_profile in ("budget", "open", "nevada", "nevada_budget")
+
         existing = by_vin.get(vin)
         vpic = (existing or {}).get("nhtsa_decode") or item.get("nhtsa_decode")
         if not vpic or "error" in vpic:
@@ -385,10 +501,11 @@ def cmd_batch(batch_path, summary):
             vpic = nhtsa_decode_vin(vin)
             time.sleep(0.1)
 
-        ok, reason = validate_hard_skips(item, vpic)
-        if not ok:
-            skipped.append((vin, reason))
-            continue
+        if not is_open_item:
+            ok, reason = validate_hard_skips(item, vpic)
+            if not ok:
+                skipped.append((vin, reason))
+                continue
 
         yr = int(item["year"])
         mk = item["make"]
@@ -411,8 +528,13 @@ def cmd_batch(batch_path, summary):
             photo_rel = f"photos/{vin}.jpg"
 
         base_price = int(round(float(item.get("base_price") or item.get("list_price") or 0)))
+        if base_price <= 0:
+            skipped.append((vin, "Missing base_price"))
+            continue
         admin_fee = int(round(float(item.get("dealer_admin_fee") if item.get("dealer_admin_fee") is not None else cfg["otd_defaults"]["default_doc_fee"])))
         selling_price = int(round(float(item.get("selling_price") or (base_price + admin_fee))))
+
+        default_verified = not is_open_item
 
         if existing:
             prev_price = existing.get("selling_price") or (existing.get("base_price", 0) + existing.get("dealer_admin_fee", 0))
@@ -465,11 +587,12 @@ def cmd_batch(batch_path, summary):
                 "city": item.get("city", ""),
                 "state": item.get("state", "MO"),
                 "distance_mi": int(item.get("distance_mi") or 0),
-                "corridor": item.get("corridor", "KC Metro"),
-                "iihs_tier": item.get("iihs_tier", "Good Choice"),
-                "bsm_verified": bool(item.get("bsm_verified", True)),
-                "android_auto_verified": bool(item.get("android_auto_verified", True)),
+                "corridor": item.get("corridor", "South / I-49 Corridor" if is_open_item else "KC Metro"),
+                "iihs_tier": item.get("iihs_tier", "Budget Pick" if is_open_item else "Good Choice"),
+                "bsm_verified": bool(item.get("bsm_verified", default_verified)),
+                "android_auto_verified": bool(item.get("android_auto_verified", default_verified)),
                 "bluetooth_verified": bool(item.get("bluetooth_verified", True)),
+                "search_profile": item_profile or ("budget" if is_open_item else "milo"),
                 "one_owner": bool(item.get("one_owner", False)),
                 "cpo": bool(item.get("cpo", False)),
                 "photo": photo_rel or "",
@@ -588,14 +711,16 @@ def cmd_push(remote="origin", branch="main"):
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("Usage: tracker.py batch <run.json> <summary> | rebuild | push [remote] [branch]")
+        print("Usage: tracker.py batch <run.json> <summary> [--open] | rebuild | push [remote] [branch]")
         sys.exit(1)
     cmd = sys.argv[1]
     if cmd == "batch":
-        if len(sys.argv) < 4:
-            print("Usage: tracker.py batch <run.json> <summary>")
+        args = [a for a in sys.argv[2:] if a != "--open"]
+        allow_open = "--open" in sys.argv[2:]
+        if len(args) < 2:
+            print("Usage: tracker.py batch <run.json> <summary> [--open]")
             sys.exit(1)
-        cmd_batch(sys.argv[2], sys.argv[3])
+        cmd_batch(args[0], args[1], allow_open=allow_open)
     elif cmd == "rebuild":
         cmd_rebuild()
     elif cmd == "push":

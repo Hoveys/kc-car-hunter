@@ -135,5 +135,125 @@
     "No 2019-21 Honda Civic (LaneWatch only, no dual-side BSM)",
     "No 2020 Toyota Corolla Sedan or 2019 Toyota Camry (no Android Auto)",
     "No vehicles with >=100,000 miles"
-  ]
+  ],
+  "home_locations": [
+    {
+      "id": "lees_summit",
+      "name": "Lee's Summit, MO",
+      "short_name": "Lee's Summit 64086",
+      "zip": "64086",
+      "lat": 38.9108,
+      "lng": -94.3822,
+      "tax_rate": 0.086,
+      "tax_pct": 8.6,
+      "tax_label": "8.6% MO DMV Sales Tax (Lee's Summit 64086 / Jackson Co.)",
+      "alt_tax_pct": 8.975,
+      "alt_tax_label": "Jackson Co. Alt (8.975%)"
+    },
+    {
+      "id": "nevada_mo",
+      "name": "Nevada, MO",
+      "short_name": "Nevada 64772",
+      "zip": "64772",
+      "lat": 37.8392,
+      "lng": -94.3547,
+      "tax_rate": 0.08725,
+      "tax_pct": 8.725,
+      "tax_label": "8.725% MO DMV Sales Tax (Nevada 64772 / Vernon Co. — 4.225% state + 1% county + 3.5% city)",
+      "alt_tax_pct": 5.225,
+      "alt_tax_label": "Unincorp. Vernon Co. (5.225%)"
+    }
+  ],
+  "search_presets": [
+    {
+      "id": "milo",
+      "label": "Milo's Teen Rules",
+      "sublabel": "Lee's Summit 64086 · <100k mi · IIHS + BSM + Android Auto",
+      "home_id": "lees_summit",
+      "max_otd": null,
+      "max_miles": 100000,
+      "max_dist": 0,
+      "rules": {
+        "milo_only": true,
+        "under_100k": true,
+        "require_bsm": true,
+        "require_android_auto": true,
+        "require_iihs": true
+      }
+    },
+    {
+      "id": "nevada",
+      "label": "Nevada, MO Under $10K",
+      "sublabel": "Nevada 64772 · ≤75 mi · Open Rules & Higher Mileage",
+      "home_id": "nevada_mo",
+      "max_otd": 12000,
+      "max_miles": 999999,
+      "max_dist": 75,
+      "rules": {
+        "milo_only": false,
+        "under_100k": false,
+        "require_bsm": false,
+        "require_android_auto": false,
+        "require_iihs": false
+      }
+    },
+    {
+      "id": "open",
+      "label": "All Cars (Open Rules)",
+      "sublabel": "Every archived vehicle · Any mileage, price & features",
+      "home_id": null,
+      "max_otd": null,
+      "max_miles": 999999,
+      "max_dist": 0,
+      "rules": {
+        "milo_only": false,
+        "under_100k": false,
+        "require_bsm": false,
+        "require_android_auto": false,
+        "require_iihs": false
+      }
+    }
+  ],
+  "city_coords": {
+    "Lee's Summit, MO": [38.9108, -94.3822],
+    "Nevada, MO": [37.8392, -94.3547],
+    "Butler, MO": [38.2584, -94.3347],
+    "Clinton, MO": [38.3686, -93.7783],
+    "Fort Scott, KS": [37.8398, -94.7083],
+    "Pittsburg, KS": [37.4109, -94.7049],
+    "Joplin, MO": [37.0842, -94.5133],
+    "Carthage, MO": [37.1764, -94.3102],
+    "Webb City, MO": [37.1464, -94.4630],
+    "Lamar, MO": [37.4951, -94.2766],
+    "Neosho, MO": [36.8689, -94.3680],
+    "Granby, MO": [36.9195, -94.2555],
+    "El Dorado Springs, MO": [37.8764, -94.0219],
+    "Bolivar, MO": [37.6145, -93.4105],
+    "Springfield, MO": [37.2090, -93.2923],
+    "Nixa, MO": [37.0434, -93.2944],
+    "Ozark, MO": [37.0209, -93.2060],
+    "Republic, MO": [37.1201, -93.4802],
+    "Harrisonville, MO": [38.6533, -94.3488],
+    "Belton, MO": [38.8120, -94.5319],
+    "Raymore, MO": [38.8020, -94.4527],
+    "Independence, MO": [39.0911, -94.4155],
+    "Blue Springs, MO": [39.0169, -94.2816],
+    "Kansas City, MO": [39.0997, -94.5786],
+    "Kansas City, KS": [39.1141, -94.6275],
+    "Overland Park, KS": [38.9822, -94.6708],
+    "Olathe, KS": [38.8814, -94.8191],
+    "Shawnee, KS": [39.0228, -94.7152],
+    "Lenexa, KS": [38.9536, -94.7336],
+    "Liberty, MO": [39.2461, -94.4191],
+    "Gladstone, MO": [39.2039, -94.5547],
+    "Warrensburg, MO": [38.7628, -93.7360],
+    "Sedalia, MO": [38.7045, -93.2283],
+    "Columbia, MO": [38.9517, -92.3341],
+    "Jefferson City, MO": [38.5767, -92.1735],
+    "Lawrence, KS": [38.9717, -95.2353],
+    "Topeka, KS": [39.0473, -95.6752],
+    "Ottawa, KS": [38.6156, -95.2678],
+    "St. Joseph, MO": [39.7675, -94.8467],
+    "Paola, KS": [38.5725, -94.8791]
+  }
 }
