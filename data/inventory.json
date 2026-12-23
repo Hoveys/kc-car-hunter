@@ -1,5 +1,91 @@
 [
   {
+    "vin": "1GNDT13S382120667",
+    "year": 2008,
+    "make": "Chevrolet",
+    "model": "TrailBlazer",
+    "trim": "LT 4WD",
+    "body": "SUV",
+    "drivetrain": "4WD",
+    "mileage": 238469,
+    "base_price": 3000,
+    "dealer_admin_fee": 580,
+    "selling_price": 3580,
+    "price_drop_amount": 0,
+    "mpg_city": 14,
+    "mpg_hwy": 20,
+    "exterior_color": "Graystone Metallic",
+    "interior_color": "Light Gray/Dark Gray",
+    "engine": "4.2L Vortec I6",
+    "transmission": "4-Speed Automatic",
+    "dealer": "Max Ford of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": false,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1GNDT13S382120667.jpg",
+    "photo_type": "exact_vin",
+    "listing_url": "https://www.maxfordnevada.com/used/Chevrolet/2008-Chevrolet-TrailBlazer-9befb5d3ac181f936143670fbeb16cd1.htm",
+    "notes": "Located right in Nevada, MO at Max Ford. Incredible budget find: ,000 base / ,580 upfront w/ 80 doc fee. 4.2L Vortec inline-6 with 4WD, 238,469 miles, Graystone Metallic over Light Gray cloth. Cheapest vehicle in the entire archive!",
+    "nhtsa_decode": {
+      "year": "2008",
+      "make": "CHEVROLET",
+      "model": "Trailblazer",
+      "trim": "Work Truck/Fleet/Value Leader",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "4WD/4-Wheel Drive/4x4",
+      "engine_l": "4.2",
+      "cylinders": "6",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "MORAINE, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-23"
+    },
+    "nhtsa_recalls": [],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-23",
+        "base_price": 3000,
+        "admin_fee": 580,
+        "selling_price": 3580
+      }
+    ],
+    "est_otd": 3935,
+    "otd_breakdown": {
+      "base_price": 3000,
+      "doc_fee": 580,
+      "mo_tax_86": 258,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 3935
+    },
+    "value_score": 59,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 238,469 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
     "vin": "3N1AB61E87L643224",
     "year": 2007,
     "make": "Nissan",
@@ -61,7 +147,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
@@ -219,7 +305,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "price_drop",
     "price_history": [
       {
@@ -375,7 +461,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
@@ -630,7 +716,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
@@ -738,7 +824,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
@@ -839,7 +925,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "price_drop",
     "price_history": [
       {
@@ -885,10 +971,10 @@
     "body": "Minivan",
     "drivetrain": "FWD",
     "mileage": 200288,
-    "base_price": 7500,
+    "base_price": 7000,
     "dealer_admin_fee": 580,
-    "selling_price": 8080,
-    "price_drop_amount": 0,
+    "selling_price": 7580,
+    "price_drop_amount": 500,
     "mpg_city": 19,
     "mpg_hwy": 28,
     "exterior_color": "Jazz Blue Pearlcoat",
@@ -910,7 +996,7 @@
     "photo": "photos/2C4RC1GG1HR512651.jpg",
     "photo_type": "representative_match",
     "listing_url": "https://www.maxcdjrnevada.com/used/Chrysler/2017-Chrysler-Pacifica-d7c4851cac1852839bb3a6f8190e18f4.htm",
-    "notes": "Local Nevada, MO Limited-trim minivan (,500 base / ,080 upfront) with CARFAX Great Value badge, 3.6L V6, Stow 'n Go versatility, and 19/28 MPG.",
+    "notes": "Right in Nevada, MO at Max CDJR (2191 E Austin Blvd). Price dropped 00 to ,000 base / ,580 upfront (80 doc fee)! Premium Limited trim with 154,640 miles, 3.6L V6, 9-speed auto, panoramic sunroof, Stow n Go seating, dual rear entertainment.",
     "nhtsa_decode": {
       "year": "2017",
       "make": "CHRYSLER",
@@ -1008,8 +1094,8 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
-    "status": "active",
+    "last_seen": "2026-12-23",
+    "status": "price_drop",
     "price_history": [
       {
         "date": "2026-12-21",
@@ -1022,24 +1108,164 @@
         "base_price": 7500,
         "admin_fee": 580,
         "selling_price": 8080
+      },
+      {
+        "date": "2026-12-23",
+        "base_price": 7000,
+        "admin_fee": 580,
+        "selling_price": 7580
       }
     ],
-    "est_otd": 8810,
+    "est_otd": 8267,
     "otd_breakdown": {
-      "base_price": 7500,
+      "base_price": 7000,
       "doc_fee": 580,
-      "mo_tax_86": 645,
+      "mo_tax_86": 602,
       "title_reg": 85,
       "needs_inspection": false,
-      "est_otd": 8810
+      "est_otd": 8267
     },
-    "value_score": 69,
+    "value_score": 71,
     "lat": 37.8392,
     "lng": -94.3547,
     "distance_nevada_mi": 1,
     "meets_milo_rules": false,
     "milo_rule_notes": [
       "Mileage 200,288 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1FMPU16525LA16732",
+    "year": 2005,
+    "make": "Ford",
+    "model": "Expedition",
+    "trim": "XLT 4WD",
+    "body": "SUV",
+    "drivetrain": "4WD",
+    "mileage": 176373,
+    "base_price": 7000,
+    "dealer_admin_fee": 580,
+    "selling_price": 7580,
+    "price_drop_amount": 3000,
+    "mpg_city": 14,
+    "mpg_hwy": 18,
+    "exterior_color": "Medium Wedgewood Blue Metallic",
+    "interior_color": "Gray",
+    "engine": "5.4L Triton V8",
+    "transmission": "4-Speed Automatic",
+    "dealer": "Max CDJR of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Budget Pick",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": false,
+    "search_profile": "budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1FMPU16525LA16732.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.maxcdjrnevada.com/used/Ford/2005-Ford-Expedition-2f5cf128ac1851f08c488474bd79fee4.htm",
+    "notes": "Right in Nevada/Clinton, MO at Max CDJR. Massive ,000 price drop today to ,000 base / ,580 upfront (80 doc fee)! 5.4L Triton V8, 4WD, 176,373 miles, 3-row seating, tow package.",
+    "nhtsa_decode": {
+      "year": "2005",
+      "make": "FORD",
+      "model": "Expedition",
+      "trim": "XLT",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "4WD/4-Wheel Drive/4x4",
+      "engine_l": "5.4",
+      "cylinders": "8",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "WAYNE, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-21"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "06E064000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN TRADESONIC COMBINATION LAMPS SOLD AS REPLACEMENT LAMPS FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  COMBINATION LAMPS NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "TRADESONIC WILL NOTIFY OWNERS AND REPLACE THE LAMPS FREE OF CHARGE.  THE RECALL IS EXPECTED TO BEGIN DURING JULY 2006.  OWNERS MAY CONTACT TRADESONIC AT 626-934-8884.",
+        "date": "17/07/2006"
+      },
+      {
+        "campaign": "09E012000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "SABERSPORT IS RECALLING 16,270 COMBINATION CORNER AND BUMPER LAMP ASSEMBLIES OF VARIOUS PART NUMBERS SOLD FOR USE AS AFTERMARKET EQUIPMENT FOR VARIOUS PASSENGER VEHICLES.  THESE HEADLAMPS FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"  THESE LAMPS DO NOT CONTAIN THE REQUIRED AMBER SIDE REFLECTORS.",
+        "remedy": "SABERSPORT WILL NOTIFY OWNERS AND OFFER A FULL REFUND FOR THE NONCOMPLIANT COMBINATION LAMPS.  THE SAFETY RECALL BEGAN ON MAY 11, 2009.  OWNERS MAY CONTACT SABERSPORT AT 1-909-598-7589.",
+        "date": "07/04/2009"
+      },
+      {
+        "campaign": "06E056000",
+        "component": "FUEL SYSTEM, GASOLINE",
+        "summary": "CERTAIN AFTERMARKET FUEL FILTERS SOLD UNDER THE PUROLATOR BRAND NAME, P/N F65277, SHIPPED FROM JANUARY 16 THROUGH JUNE 2, 2006, FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  DUE TO INCORRECT DESIGN, THE QUICK CONNECTORS MAY NOT FULLY SEAT WITH THE TUBE INTERFACE, EVEN THOUGH THE PERSON MAKING THE CONNECTION MAY BELIEVE THAT THE QUICK CONNECTOR IS FULLY ATTACHED.",
+        "remedy": "UFI WILL NOTIFY OWNERS AND REPLACE THE FILTERS FREE OF CHARGE.  THE RECALL BEGAN ON AUGUST 4, 2006.  OWNERS MAY CONTACT UFI FILTERS USA AT 800-230-5876.",
+        "date": "13/06/2006"
+      },
+      {
+        "campaign": "06E026000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "CERTAIN PRO-A MOTORS CORNER LAMPS, TURN SIGNALS, AND HEADLIGHTS SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES LISTED ABOVE.  SOME COMBINATION LAMPS THAT ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
+        "remedy": "PRO-A MOTORS WILL NOTIFY OWNERS AND OFFER TO REPURCHASE THE LAMPS.  THE RECALL BEGAN ON APRIL 3, 2006.  OWNERS MAY CONTACT PRO-A MOTORS AT 323-838-2988.",
+        "date": "23/03/2006"
+      },
+      {
+        "campaign": "06E023000",
+        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
+        "summary": "CERTAIN ANZO COMBINATION HEADLAMP ASSEMBLIES SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES.  SOME COMBINATION LAMPS ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS WHICH FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"",
+        "remedy": "ANZO WILL NOTIFY OWNERS AND REPLACE THE HEADLAMPS FREE OF CHARGE.  THE RECALL BEGAN MAY 9, 2006.  OWNERS MAY CONTACT ANZO USA AT 909-468-3688.",
+        "date": "13/03/2006"
+      }
+    ],
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
+    "status": "price_drop",
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "base_price": 10000,
+        "admin_fee": 580,
+        "selling_price": 10580
+      },
+      {
+        "date": "2026-12-21",
+        "base_price": 9000,
+        "admin_fee": 580,
+        "selling_price": 9580
+      },
+      {
+        "date": "2026-12-23",
+        "base_price": 7000,
+        "admin_fee": 580,
+        "selling_price": 7580
+      }
+    ],
+    "est_otd": 8279,
+    "otd_breakdown": {
+      "base_price": 7000,
+      "doc_fee": 580,
+      "mo_tax_86": 602,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 8279
+    },
+    "value_score": 51,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 176,373 >= 100,000",
       "Dual-side BSM not verified",
       "Android Auto not verified",
       "Not on 2026 IIHS Teen list"
@@ -1178,7 +1404,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
@@ -1342,7 +1568,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
@@ -1443,7 +1669,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
@@ -1537,7 +1763,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
@@ -1636,7 +1862,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
@@ -1744,7 +1970,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
@@ -1837,7 +2063,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "price_drop",
     "price_history": [
       {
@@ -1974,134 +2200,6 @@
     "milo_rule_notes": [
       "Mileage 128,611 >= 100,000",
       "Dual-side BSM not verified",
-      "Not on 2026 IIHS Teen list"
-    ],
-    "is_iihs_target": false
-  },
-  {
-    "vin": "1FMPU16525LA16732",
-    "year": 2005,
-    "make": "Ford",
-    "model": "Expedition",
-    "trim": "XLT 4WD",
-    "body": "SUV",
-    "drivetrain": "4WD",
-    "mileage": 176373,
-    "base_price": 9000,
-    "dealer_admin_fee": 580,
-    "selling_price": 9580,
-    "price_drop_amount": 1000,
-    "mpg_city": 14,
-    "mpg_hwy": 18,
-    "exterior_color": "Medium Wedgewood Blue Metallic",
-    "interior_color": "Gray",
-    "engine": "5.4L Triton V8",
-    "transmission": "4-Speed Automatic",
-    "dealer": "Max CDJR of Nevada",
-    "city": "Nevada",
-    "state": "MO",
-    "distance_mi": 87,
-    "corridor": "South / I-49 Corridor",
-    "iihs_tier": "Budget Pick",
-    "bsm_verified": false,
-    "android_auto_verified": false,
-    "bluetooth_verified": false,
-    "search_profile": "budget",
-    "one_owner": false,
-    "cpo": false,
-    "photo": "photos/1FMPU16525LA16732.jpg",
-    "photo_type": "representative_match",
-    "listing_url": "https://www.maxcdjrnevada.com/used/Ford/2005-Ford-Expedition-2f5cf128ac1851f08c488474bd79fee4.htm",
-    "notes": "Local Nevada, MO full-size 4WD SUV (,000 base / ,580 upfront). ,000 price drop today (was 0,000 base). 5.4L V8 and 3-row seating.",
-    "nhtsa_decode": {
-      "year": "2005",
-      "make": "FORD",
-      "model": "Expedition",
-      "trim": "XLT",
-      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
-      "drive": "4WD/4-Wheel Drive/4x4",
-      "engine_l": "5.4",
-      "cylinders": "8",
-      "turbo": "No",
-      "fuel": "Gasoline",
-      "plant": "WAYNE, UNITED STATES (USA)",
-      "bsm_vpic": "",
-      "fcw_vpic": "",
-      "aeb_vpic": "",
-      "checked_at": "2026-12-21"
-    },
-    "nhtsa_recalls": [
-      {
-        "campaign": "06E064000",
-        "component": "EXTERIOR LIGHTING",
-        "summary": "CERTAIN TRADESONIC COMBINATION LAMPS SOLD AS REPLACEMENT LAMPS FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  COMBINATION LAMPS NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
-        "remedy": "TRADESONIC WILL NOTIFY OWNERS AND REPLACE THE LAMPS FREE OF CHARGE.  THE RECALL IS EXPECTED TO BEGIN DURING JULY 2006.  OWNERS MAY CONTACT TRADESONIC AT 626-934-8884.",
-        "date": "17/07/2006"
-      },
-      {
-        "campaign": "09E012000",
-        "component": "EXTERIOR LIGHTING",
-        "summary": "SABERSPORT IS RECALLING 16,270 COMBINATION CORNER AND BUMPER LAMP ASSEMBLIES OF VARIOUS PART NUMBERS SOLD FOR USE AS AFTERMARKET EQUIPMENT FOR VARIOUS PASSENGER VEHICLES.  THESE HEADLAMPS FAIL TO CONFORM TO THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"  THESE LAMPS DO NOT CONTAIN THE REQUIRED AMBER SIDE REFLECTORS.",
-        "remedy": "SABERSPORT WILL NOTIFY OWNERS AND OFFER A FULL REFUND FOR THE NONCOMPLIANT COMBINATION LAMPS.  THE SAFETY RECALL BEGAN ON MAY 11, 2009.  OWNERS MAY CONTACT SABERSPORT AT 1-909-598-7589.",
-        "date": "07/04/2009"
-      },
-      {
-        "campaign": "06E056000",
-        "component": "FUEL SYSTEM, GASOLINE",
-        "summary": "CERTAIN AFTERMARKET FUEL FILTERS SOLD UNDER THE PUROLATOR BRAND NAME, P/N F65277, SHIPPED FROM JANUARY 16 THROUGH JUNE 2, 2006, FOR USE ON THE ABOVE LISTED PASSENGER VEHICLES.  DUE TO INCORRECT DESIGN, THE QUICK CONNECTORS MAY NOT FULLY SEAT WITH THE TUBE INTERFACE, EVEN THOUGH THE PERSON MAKING THE CONNECTION MAY BELIEVE THAT THE QUICK CONNECTOR IS FULLY ATTACHED.",
-        "remedy": "UFI WILL NOTIFY OWNERS AND REPLACE THE FILTERS FREE OF CHARGE.  THE RECALL BEGAN ON AUGUST 4, 2006.  OWNERS MAY CONTACT UFI FILTERS USA AT 800-230-5876.",
-        "date": "13/06/2006"
-      },
-      {
-        "campaign": "06E026000",
-        "component": "EXTERIOR LIGHTING",
-        "summary": "CERTAIN PRO-A MOTORS CORNER LAMPS, TURN SIGNALS, AND HEADLIGHTS SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES LISTED ABOVE.  SOME COMBINATION LAMPS THAT ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.",
-        "remedy": "PRO-A MOTORS WILL NOTIFY OWNERS AND OFFER TO REPURCHASE THE LAMPS.  THE RECALL BEGAN ON APRIL 3, 2006.  OWNERS MAY CONTACT PRO-A MOTORS AT 323-838-2988.",
-        "date": "23/03/2006"
-      },
-      {
-        "campaign": "06E023000",
-        "component": "EXTERIOR LIGHTING:HEADLIGHTS",
-        "summary": "CERTAIN ANZO COMBINATION HEADLAMP ASSEMBLIES SOLD AS REPLACEMENT LAMPS FOR USE ON CERTAIN PASSENGER VEHICLES.  SOME COMBINATION LAMPS ARE NOT EQUIPPED WITH AMBER SIDE REFLECTORS WHICH FAIL TO CONFORM TO FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 108, \"LAMPS, REFLECTIVE DEVICES, AND ASSOCIATED EQUIPMENT.\"",
-        "remedy": "ANZO WILL NOTIFY OWNERS AND REPLACE THE HEADLAMPS FREE OF CHARGE.  THE RECALL BEGAN MAY 9, 2006.  OWNERS MAY CONTACT ANZO USA AT 909-468-3688.",
-        "date": "13/03/2006"
-      }
-    ],
-    "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
-    "status": "price_drop",
-    "price_history": [
-      {
-        "date": "2026-12-21",
-        "base_price": 10000,
-        "admin_fee": 580,
-        "selling_price": 10580
-      },
-      {
-        "date": "2026-12-21",
-        "base_price": 9000,
-        "admin_fee": 580,
-        "selling_price": 9580
-      }
-    ],
-    "est_otd": 10451,
-    "otd_breakdown": {
-      "base_price": 9000,
-      "doc_fee": 580,
-      "mo_tax_86": 774,
-      "title_reg": 97,
-      "needs_inspection": true,
-      "est_otd": 10451
-    },
-    "value_score": 51,
-    "lat": 37.8392,
-    "lng": -94.3547,
-    "distance_nevada_mi": 1,
-    "meets_milo_rules": false,
-    "milo_rule_notes": [
-      "Mileage 176,373 >= 100,000",
-      "Dual-side BSM not verified",
-      "Android Auto not verified",
       "Not on 2026 IIHS Teen list"
     ],
     "is_iihs_target": false
@@ -2259,7 +2357,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
@@ -2287,6 +2385,261 @@
       "Mileage 169,321 >= 100,000",
       "Dual-side BSM not verified",
       "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "3C4PDCEGXJT310784",
+    "year": 2018,
+    "make": "Dodge",
+    "model": "Journey",
+    "trim": "GT SUV",
+    "body": "SUV",
+    "drivetrain": "FWD",
+    "mileage": 80225,
+    "base_price": 9377,
+    "dealer_admin_fee": 580,
+    "selling_price": 9957,
+    "price_drop_amount": 0,
+    "mpg_city": 17,
+    "mpg_hwy": 25,
+    "exterior_color": "Bruiser Gray Clearcoat",
+    "interior_color": "Black / Red",
+    "engine": "3.6L Pentastar V6",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Max Ford of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/3C4PDCEGXJT310784.jpg",
+    "photo_type": "exact_vin",
+    "listing_url": "https://www.maxfordnevada.com/bargain-inventory/index.htm",
+    "notes": "In Nevada, MO at Max Ford (2501 E Austin Blvd). Standout value GT trim with only 80,225 miles (under 100k mi!). 3.6L V6, 6-speed auto, 19-inch wheels, leather-trimmed seats with red accent stitching, 8.4-inch Uconnect touchscreen, remote start, dual-zone climate. ,377 base / ,957 upfront.",
+    "nhtsa_decode": {
+      "year": "2018",
+      "make": "DODGE",
+      "model": "Journey",
+      "trim": "GT (US), GT Rallye (Can)",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "FWD/Front-Wheel Drive",
+      "engine_l": "3.6",
+      "cylinders": "6",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "TOLUCA, MEXICO",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-23"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "18V396000",
+        "component": "VISIBILITY:REARVIEW MIRRORS/DEVICES",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018 Dodge Journey vehicles.  When reverse gear has been selected, the rear camera view may not be fully visible within two seconds.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rearview Mirrors.\"",
+        "remedy": "Chrysler will notify owners, and dealers will replace the rearview mirror, free of charge.  The recall began August 2, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U58.",
+        "date": "14/06/2018"
+      },
+      {
+        "campaign": "18V398000",
+        "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018 Dodge Journey and RAM 1500, 2500, and 3500 vehicles.  The backup camera may experience a loss of image display while backing up.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rearview Mirrors.\"",
+        "remedy": "Chrysler will notify owners, and dealers will replace the rearview mirror, free of charge.  The recall began August 2, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U56.",
+        "date": "14/06/2018"
+      },
+      {
+        "campaign": "18V332000",
+        "component": "ELECTRICAL SYSTEM:WIRING",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2014-2018 Dodge Journey, Charger and Durango, RAM 2500, 3500, 3500 Cab Chassis (more than 10,000lb), 4500 Cab Chassis and 5500 Cab Chassis, Jeep Cherokee and Grand Cherokee and Chrysler 300, 2014-2019 RAM 1500, 2015-2018 Dodge Challenger, 2015-2017 Chrysler 200, 2016-2018 RAM 3500 Cab Chassis (less than 10,000 lb), 2017-2018 Chrysler Pacifica and 2018 Jeep Wrangler vehicles.  These vehicles are being recalled to address a defect that could prevent the cruise control system from disengaging.  If, when using cruise control, there is a short circuit within the vehicle's wiring, the driver may not be able to shut off the cruise control either by depressing the brake pedal or manually turning the system off once it has been engaged, resulting in either the vehicle maintaining its current speed or possibly accelerating.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect the software, and perform a software flash on the engine or powertrain control module, free of charge.  The recall began June 4, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Note: Owners are advised to stop using cruise control until the software update has been performed.  In the event that cruise control cannot be disengaged while driving, owners should firmly and steadily apply the brakes and shift the transmission to neutral, placing the vehicle in park once it has stopped.",
+        "date": "17/05/2018"
+      },
+      {
+        "campaign": "18V523000",
+        "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:CALIPER",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018-2019 Dodge Grand Caravan and Jeep Compass, 2018 Dodge Journey, and 2019 Jeep Cherokee vehicles.  The rear brake caliper pistons on these vehicles may have an insufficient coating causing gas pockets to form, potentially reducing rear brake performance.",
+        "remedy": "Chrysler will notify owners, and dealers will bleed the vehicle's brake system, free of charge.  The recall began September 29, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U86.",
+        "date": "09/08/2018"
+      },
+      {
+        "campaign": "18V524000",
+        "component": "ELECTRICAL SYSTEM:WIRING:FRONT UNDERHOOD",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018 Jeep Renegade, Compass and Grand Cherokee, RAM 1500 and Promaster, Fiat 500x, Dodge Journey, Challenger, Charger and Durango and Chrysler 300x vehicles, 2017-2018 Jeep Wrangler, Dodge Grand Caravan and Chrysler Town and Country vehicles and 2018-2019 Jeep Cherokee and 2018 Chrysler Pacifica and Pacifica Hybrid vehicles.  The powertrain control module may be equipped with a voltage regulator chip in the circuit board that may fail, causing a stall or a no start condition.",
+        "remedy": "Chrysler will notify owners, and dealers will replace the powertrain control module, free of charge.  The recall began October 2, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U87.",
+        "date": "09/08/2018"
+      },
+      {
+        "campaign": "22V723000",
+        "component": "EXTERIOR LIGHTING",
+        "summary": "Chrysler (FCA US, LLC) is recalling certain 2017-2018 Dodge Journey vehicles.  The amber side reflex reflector assembled into the headlamp may not reflect brightly enough.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+        "remedy": "Dealers will replace the headlamp assemblies, free of charge.  Owner notification letters were mailed February 16, 2023.  Owners may contact FCA US, LLC customer service at 1-800-853-1403.  FCA US, LLC's number for this recall is Z99.",
+        "date": "29/09/2022"
+      }
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-23",
+        "base_price": 9377,
+        "admin_fee": 580,
+        "selling_price": 9957
+      }
+    ],
+    "est_otd": 10848,
+    "otd_breakdown": {
+      "base_price": 9377,
+      "doc_fee": 580,
+      "mo_tax_86": 806,
+      "title_reg": 85,
+      "needs_inspection": false,
+      "est_otd": 10848
+    },
+    "value_score": 74,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "3C4NJDBB2JT331868",
+    "year": 2018,
+    "make": "Jeep",
+    "model": "Compass",
+    "trim": "Latitude 4x4",
+    "body": "SUV",
+    "drivetrain": "4WD",
+    "mileage": 125721,
+    "base_price": 9377,
+    "dealer_admin_fee": 580,
+    "selling_price": 9957,
+    "price_drop_amount": 0,
+    "mpg_city": 22,
+    "mpg_hwy": 30,
+    "exterior_color": "White Clearcoat",
+    "interior_color": "Black",
+    "engine": "2.4L Tigershark MultiAir2 I4",
+    "transmission": "9-Speed 948TE Automatic",
+    "dealer": "Max Ford of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": true,
+    "android_auto_verified": true,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/3C4NJDBB2JT331868.jpg",
+    "photo_type": "exact_vin",
+    "listing_url": "https://www.maxfordnevada.com/used/Jeep/2018-Jeep-Compass-905b9615ac18081d725f84a9fdecd7f4.htm",
+    "notes": "In Nevada, MO at Max Ford. Modern 4x4 compact SUV with verified dual-side Blind Spot Monitoring and Apple CarPlay / Android Auto support on Uconnect 4. 2.4L I4, 9-speed auto, Selec-Terrain 4WD system, 125,721 miles. ,377 base / ,957 upfront.",
+    "nhtsa_decode": {
+      "year": "2018",
+      "make": "JEEP",
+      "model": "Compass",
+      "trim": "Longitude, North, Latitude",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "4WD/4-Wheel Drive/4x4",
+      "engine_l": "2.4",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "TOLUCA, MEXICO",
+      "bsm_vpic": "Optional",
+      "fcw_vpic": "Optional",
+      "aeb_vpic": "Optional",
+      "checked_at": "2026-12-23"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "18V279000",
+        "component": "SUSPENSION:FRONT:CONTROL ARM:LOWER ARM",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018 Jeep Compass vehicles.  The front lower control arms may be incorrectly welded, potentially resulting in a control arm separation.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect and, if necessary, replace the front lower control arms, free of charge.  The recall began May 31, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U42.",
+        "date": "01/05/2018"
+      },
+      {
+        "campaign": "17V740000",
+        "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL",
+        "summary": "Chrysler (FCA US LLC) is recalling certain model year 2017-2018 Jeep Compass vehicles.  The brightness of the backlighting for the Instrument Panel Cluster (IPC) cannot be adjusted.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 101, \"Controls and Displays.\"",
+        "remedy": "Chrysler will notify owners, and dealers will update IPC software, as necessary, free of charge.  The recall began December 8, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is T70.",
+        "date": "21/11/2017"
+      },
+      {
+        "campaign": "18V524000",
+        "component": "ELECTRICAL SYSTEM:WIRING:FRONT UNDERHOOD",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018 Jeep Renegade, Compass and Grand Cherokee, RAM 1500 and Promaster, Fiat 500x, Dodge Journey, Challenger, Charger and Durango and Chrysler 300x vehicles, 2017-2018 Jeep Wrangler, Dodge Grand Caravan and Chrysler Town and Country vehicles and 2018-2019 Jeep Cherokee and 2018 Chrysler Pacifica and Pacifica Hybrid vehicles.  The powertrain control module may be equipped with a voltage regulator chip in the circuit board that may fail, causing a stall or a no start condition.",
+        "remedy": "Chrysler will notify owners, and dealers will replace the powertrain control module, free of charge.  The recall began October 2, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U87.",
+        "date": "09/08/2018"
+      },
+      {
+        "campaign": "18V523000",
+        "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:CALIPER",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018-2019 Dodge Grand Caravan and Jeep Compass, 2018 Dodge Journey, and 2019 Jeep Cherokee vehicles.  The rear brake caliper pistons on these vehicles may have an insufficient coating causing gas pockets to form, potentially reducing rear brake performance.",
+        "remedy": "Chrysler will notify owners, and dealers will bleed the vehicle's brake system, free of charge.  The recall began September 29, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is U86.",
+        "date": "09/08/2018"
+      },
+      {
+        "campaign": "17V670000",
+        "component": "ENGINE AND ENGINE COOLING:ENGINE",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018 Jeep Cherokee and Compass vehicles equipped with 2.4L engines.  The engines may have a cracked oil pump housing that can result in oil pump failure.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect the oil pump, replacing it as necessary, free of charge.  The recall began December 5, 2017.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is T65.",
+        "date": "24/10/2017"
+      },
+      {
+        "campaign": "17V732000",
+        "component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE",
+        "summary": "Chrysler (FCA US LLC) is recalling certain 2018 Jeep Compass vehicles.  The passenger side air bag assembly may have inflator mounting nuts loose within the module assembly.",
+        "remedy": "Chrysler will notify owners, and dealers will replace the passenger air bag module assembly, free of charge.  The recall began December 28, 2017.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is T73.",
+        "date": "21/11/2017"
+      }
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-23",
+        "base_price": 9377,
+        "admin_fee": 580,
+        "selling_price": 9957
+      }
+    ],
+    "est_otd": 10848,
+    "otd_breakdown": {
+      "base_price": 9377,
+      "doc_fee": 580,
+      "mo_tax_86": 806,
+      "title_reg": 85,
+      "needs_inspection": false,
+      "est_otd": 10848
+    },
+    "value_score": 71,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 125,721 >= 100,000",
       "Not on 2026 IIHS Teen list"
     ],
     "is_iihs_target": false
@@ -2353,7 +2706,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
@@ -2381,6 +2734,220 @@
       "Mileage 141,845 >= 100,000",
       "Hard skip: No Kia",
       "Dual-side BSM not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "5LMCJ3D98HUL08969",
+    "year": 2017,
+    "make": "Lincoln",
+    "model": "MKC",
+    "trim": "Reserve AWD",
+    "body": "SUV",
+    "drivetrain": "AWD",
+    "mileage": 138845,
+    "base_price": 9995,
+    "dealer_admin_fee": 299,
+    "selling_price": 10294,
+    "price_drop_amount": 0,
+    "mpg_city": 19,
+    "mpg_hwy": 25,
+    "exterior_color": "Magnetic Gray Metallic",
+    "interior_color": "Ebony",
+    "engine": "2.0L GTDi Turbocharged I4",
+    "transmission": "6-Speed SelectShift Automatic",
+    "dealer": "Skyway Buick GMC",
+    "city": "Joplin",
+    "state": "MO",
+    "distance_mi": 149,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": true,
+    "android_auto_verified": true,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/5LMCJ3D98HUL08969.jpg",
+    "photo_type": "exact_vin",
+    "listing_url": "https://www.skywaybuickgmc.com/used-Joplin-2017-Lincoln-MKC-Reserve-5LMCJ3D98HUL08969",
+    "notes": "In Joplin, MO (62 mi from Nevada 64772) at Skyway Buick GMC (808 Illinois Ave). Fresh lot replacement for sold MKC unit. High-spec Reserve AWD trim with panoramic Vista Roof, heated/ventilated leather seats, hands-free liftgate, BLIS blind-spot monitoring, and SYNC 3 Apple CarPlay/Android Auto. ,995 base / 0,294 upfront (99 doc fee).",
+    "nhtsa_decode": {
+      "year": "2017",
+      "make": "LINCOLN",
+      "model": "MKC",
+      "trim": "Reserve",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "4WD/4-Wheel Drive/4x4",
+      "engine_l": "2.0",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "LOUISVILLE, UNITED STATES (USA)",
+      "bsm_vpic": "Standard",
+      "fcw_vpic": "Optional",
+      "aeb_vpic": "Optional",
+      "checked_at": "2026-12-23"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "23V378000",
+        "component": "ENGINE",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Lincoln MKC vehicles.  The battery monitor sensor may short-circuit and overheat, causing a fire in the engine compartment while parked or driving.",
+        "remedy": "Owners are advised to park outside and away from structures until the recall repair is complete.  Dealers will add an in-line fuse to the battery monitor sensor power circuit, free of charge.  Owner notification letters were mailed August 8, 2023.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 23S28.",
+        "date": "26/05/2023"
+      },
+      {
+        "campaign": "25V572000",
+        "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Lincoln MKC, Mustang, F-350 SD, F-250 SD, F-450 SD, 2015-2017 Lincoln Navigator, Expedition, 2015-2018 Edge, Transit Connect, 2016-2019 F-550 SD, Transit, 2017-2019 Econoline, and 2019 Ranger vehicles. The rearview camera may display a distorted, inverted, or blank image when the vehicle is in reverse.",
+        "remedy": "Dealers will inspect and replace the rearview camera as necessary, free of charge. Owner notification letters were mailed January 13, 2026.  Ford owners will receive letters in phases, beginning January 2026 and December 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S89. This recall expands previous NHTSA recall number 25V270. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning September 8, 2025.",
+        "date": "04/09/2025"
+      },
+      {
+        "campaign": "25V685000",
+        "component": "EQUIPMENT:ELECTRICAL:ENGINE BLOCK HEATER",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2016-2019 Lincoln MKC, 2016-2023 Explorer, 2019-2020 Fusion, 2019-2024 Ranger, 2020-2022 Lincoln Corsair, Escape, 2021-2024 Bronco, Bronco Sport, and 2022-2024 Maverick vehicles. The engine block heater may crack and develop a coolant leak, causing it to short circuit when the block heater is plugged in.",
+        "remedy": "Owners are advised not to plug in their block heater until the vehicle is remedied. Dealers will replace the block heater, free of charge. Owners will also have a alternative option to replace engine block heater element with a threaded blanking plug, and remove the block heater electrical cord. Interim letters, notifying owners of the safety risk, were mailed December 3, 2025. Additional letters will be sent once the final remedy is available, anticipated December 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SA4. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 15, 2025.",
+        "date": "10/10/2025"
+      }
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-23",
+        "base_price": 9995,
+        "admin_fee": 299,
+        "selling_price": 10294
+      }
+    ],
+    "est_otd": 11239,
+    "otd_breakdown": {
+      "base_price": 9995,
+      "doc_fee": 299,
+      "mo_tax_86": 860,
+      "title_reg": 85,
+      "needs_inspection": false,
+      "est_otd": 11239
+    },
+    "value_score": 71,
+    "lat": 37.0842,
+    "lng": -94.5133,
+    "distance_nevada_mi": 62,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 138,845 >= 100,000",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1FTFW1EF2DKE45104",
+    "year": 2013,
+    "make": "Ford",
+    "model": "F-150",
+    "trim": "XLT SuperCrew 4x4",
+    "body": "Truck",
+    "drivetrain": "4WD",
+    "mileage": 259773,
+    "base_price": 10219,
+    "dealer_admin_fee": 580,
+    "selling_price": 10799,
+    "price_drop_amount": 0,
+    "mpg_city": 14,
+    "mpg_hwy": 19,
+    "exterior_color": "Blue Jeans Metallic",
+    "interior_color": "Steel Gray",
+    "engine": "5.0L Ti-VCT V8",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Max Ford of Nevada",
+    "city": "Nevada",
+    "state": "MO",
+    "distance_mi": 87,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1FTFW1EF2DKE45104.jpg",
+    "photo_type": "exact_vin",
+    "listing_url": "https://www.maxfordnevada.com/bargain-inventory/index.htm",
+    "notes": "In Nevada, MO at Max Ford. Hard-to-find sub-1k full-size 4x4 SuperCrew truck with 5.0L Coyote V8 engine and 6-speed auto. Blue Jeans Metallic over Steel Gray. 259,773 highway miles. Upfront 0,799 / Base 0,219.",
+    "nhtsa_decode": {
+      "year": "2013",
+      "make": "FORD",
+      "model": "F-150",
+      "trim": "",
+      "body": "Pickup",
+      "drive": "4WD/4-Wheel Drive/4x4",
+      "engine_l": "5.0",
+      "cylinders": "8",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "KANSAS CITY, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-23"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "19V075000",
+        "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM)",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2011-2013 F-150 vehicles equipped with a 6-speed automatic transmission.  The transmission may unexpectedly downshift into first gear, regardless of vehicle speed.",
+        "remedy": "Ford will notify owners, and dealers will reprogram the powertrain control module, free of charge.  The recall began March 4, 2019.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 19S07.",
+        "date": "11/02/2019"
+      },
+      {
+        "campaign": "19V433000",
+        "component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2013 F-150 vehicles equipped with 5.0L or 6.2L gasoline engines, that previously had the powertrain control module (PCM) software reprogrammed under recall 19V-075.  The software used to reprogram the PCM did not have the necessary updates to prevent the transmission from unexpectedly downshifting into first gear, regardless of vehicle speed.",
+        "remedy": "Ford will notify owners, and dealers will reprogram the powertrain control module, free of charge.  The recall began June 24, 2019.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 19S19.",
+        "date": "10/06/2019"
+      },
+      {
+        "campaign": "16V345000",
+        "component": "SERVICE BRAKES, HYDRAULIC:FLUID",
+        "summary": "Ford Motor Company (Ford) is recalling certain model year 2013-2014 F-150 vehicles manufactured August 1, 2013, to August 31, 2014 equipped with 3.5L engines.  The master cylinder rear cup seal may roll, resulting in brake fluid leakage from the primary reservoir into the brake booster.",
+        "remedy": "Ford will notify owners, and dealers will replace the brake master cylinder and, if necessary, the brake booster, free of charge.  The recall began on October 28, 2016.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 16S24.",
+        "date": "24/05/2016"
+      }
+    ],
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-23",
+        "base_price": 10219,
+        "admin_fee": 580,
+        "selling_price": 10799
+      }
+    ],
+    "est_otd": 11775,
+    "otd_breakdown": {
+      "base_price": 10219,
+      "doc_fee": 580,
+      "mo_tax_86": 879,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 11775
+    },
+    "value_score": 64,
+    "lat": 37.8392,
+    "lng": -94.3547,
+    "distance_nevada_mi": 1,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 259,773 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
       "Not on 2026 IIHS Teen list"
     ],
     "is_iihs_target": false
@@ -2489,7 +3056,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "status": "active",
     "price_history": [
       {
