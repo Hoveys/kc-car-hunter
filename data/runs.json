@@ -138,5 +138,15 @@
     "price_drops": 2,
     "skipped": 0,
     "total_archived": 91
+  },
+  {
+    "date": "2026-12-24",
+    "timestamp_utc": "2026-12-24T14:40:47Z",
+    "summary": "Daily 8:30 AM CT Nevada, MO & Joplin Under-$10K sweep",
+    "added": 5,
+    "updated": 23,
+    "price_drops": 0,
+    "skipped": 0,
+    "total_archived": 96
   }
 ]
