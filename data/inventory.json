@@ -53,7 +53,7 @@
     },
     "nhtsa_recalls": [],
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -147,7 +147,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -242,7 +242,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -302,7 +302,7 @@
     "bsm_verified": false,
     "android_auto_verified": false,
     "bluetooth_verified": true,
-    "search_profile": "budget",
+    "search_profile": "nevada_budget",
     "one_owner": false,
     "cpo": false,
     "photo": "photos/1G1PE5SB1E7359912.jpg",
@@ -399,7 +399,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "price_drop",
     "price_history": [
       {
@@ -431,6 +431,121 @@
     "meets_milo_rules": false,
     "milo_rule_notes": [
       "Mileage 199,500 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "3GKEC16Z74G258501",
+    "year": 2004,
+    "make": "GMC",
+    "model": "Yukon XL",
+    "trim": "1500 SLT",
+    "body": "SUV",
+    "drivetrain": "RWD",
+    "mileage": 206247,
+    "base_price": 5495,
+    "dealer_admin_fee": 550,
+    "selling_price": 6045,
+    "price_drop_amount": 0,
+    "mpg_city": 14,
+    "mpg_hwy": 19,
+    "exterior_color": "Black",
+    "interior_color": "Gray",
+    "engine": "5.3L Vortec V8",
+    "transmission": "4-Speed Automatic",
+    "dealer": "Bourbon County Cars",
+    "city": "Fort Scott",
+    "state": "KS",
+    "distance_mi": 90,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": false,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/3GKEC16Z74G258501.jpg",
+    "photo_type": "dealer_cdn",
+    "listing_url": "https://www.bourboncountycars.com/cars-for-sale",
+    "notes": "Fort Scott, KS (~20 mi west of Nevada). Full-size 3-row family SUV with 5.3L Vortec V8 for ,495 base (,045 upfront w/ 50 doc fee). Leather seating, 3-row seating, rear climate controls, 206,247 miles.",
+    "nhtsa_decode": {
+      "year": "2004",
+      "make": "GMC",
+      "model": "Yukon XL",
+      "trim": "",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "4x2",
+      "engine_l": "5.3",
+      "cylinders": "8",
+      "turbo": "No",
+      "fuel": "Flexible Fuel Vehicle (FFV)",
+      "plant": "SILAO, MEXICO",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-25"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "06V289000",
+        "component": "ENGINE AND ENGINE COOLING",
+        "summary": "ON CERTAIN TRUCKS EQUIPPED WITH AN 8.1L V8 (RPO L8-VIN G) ENGINE HAVE A CONDITION IN WHICH THE ENGINE FUEL RAIL PULSE DAMPER RETAINER CLIP MAY FRACTURE RESULTING IN INADEQUATE RETENTION OF THE DAMPER.",
+        "remedy": "DEALERS WILL REPLACE THE ENGINE FUEL RAIL PULSE DAMPER RETAINER CLIP FREE OF CHARGE.  THE RECALL BEGAN ON AUGUST 31, 2006.  OWNERS MAY CONTACT CHEVROLET AT 1-800-630-2438 AND GMC TRUCKS AT 1-866-996-9463.",
+        "date": "03/08/2006"
+      },
+      {
+        "campaign": "07E106000",
+        "component": "WHEELS:HUB",
+        "summary": "CERTAIN FEDERAL-MOGUL REPLACEMENT WHEEL HUB ASSEMBLIES WITH THE BRAND NAMES: NATIONAL, CARQUEST P/NOS. 515020, 515021, 515025, 515053, 515054, 515059, AND 515060, SHIPPED BETWEEN JANUARY 23, 2006, AND DECEMBER 20, 2007, SOLD FOR LIGHT DUTY AND MEDIUM DUTY TRUCKS.  THE INBOARD RETENTION NUT USED TO MAINTAIN HUB BEARING ASSEMBLY CAN LOOSEN RESULTING IN AN ABS LIGHT INDICATION, NOISE, AND/OR WHEEL SEPARATION.",
+        "remedy": "FEDERAL-MOGUL WILL NOTIFY CUSTOMERS AND WILL REPLACE THE HUB ASSEMBLY FREE OF CHARGE.  THE RECALL BEGAN ON FEBRUARY 7, 2008.  OWNERS CAN CONTACT FEDERAL-MOGUL TOLL-FREE AT 877-489-6659.",
+        "date": "17/12/2007"
+      },
+      {
+        "campaign": "05V043000",
+        "component": "SERVICE BRAKES, HYDRAULIC",
+        "summary": "CERTAIN TRUCKS, SPORT UTILITY VEHICLES, AND VANS EQUIPPED WITH BOSCH HYDRO-BOOST BRAKE ASSEMBLIES, THE HYDRAULIC BRAKE BOOSTER PRESSURE ACCUMULATOR MAY CRACK AND SEPARATE FROM THE HYDRO-BOOST ASSEMBLY DURING NORMAL OPERATING CONDITIONS.",
+        "remedy": "DEALERS WILL TEST THE HYDRO-BOOST ASSEMBLY FOR FUNCTIONAL OPERATION OF THE TWO-FUNCTION VALVE.  IF THE HYDRO-BOOST ASSEMBLY FAILS THE TEST, DEALERS WILL REPLACE THE ASSEMBLY FREE OF CHARGE. THE RECALL BEGAN ON  MARCH 23, 2005.  OWNERS MAY CONTACT CHEVROLET AT 1-800-630-2438,  GMC TRUCKS AT 1-866-996-9463 AND HUMMER AT 1-800-732-5493.",
+        "date": "08/02/2005"
+      },
+      {
+        "campaign": "04V045000",
+        "component": "SERVICE BRAKES, HYDRAULIC",
+        "summary": "CERTAIN SPORT UTILITY VEHICLES, PICKUP TRUCKS, AND PASSENGER VANS FAIL TO COMPLY WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 135, ?PASSENGER CAR BRAKE SYSTEMS.?  SOME OF THESE VEHICLES WERE PRODUCED WITH AN OUT-OF-SPECIFICATION BRAKE HYDRO-BOOST HOUSING RELIEF VALVE BORE.",
+        "remedy": "DEALERS ARE TO REPLACE THE HYDRO-BOOST RELIEF VALVE.   THE RECALL BEGAN ON JUNE 18, 2004.   OWNERS SHOULD CONTACT CADILLAC AT 1-866-982-2339; CHEVROLET AT 1-800-630-2438; GMC AT 1-866-996-9463; OR HUMMER AT 1-866-486-6376.",
+        "date": "04/02/2004"
+      }
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-25",
+        "base_price": 5495,
+        "admin_fee": 550,
+        "selling_price": 6045
+      }
+    ],
+    "est_otd": 6615,
+    "otd_breakdown": {
+      "base_price": 5495,
+      "doc_fee": 550,
+      "mo_tax_86": 473,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 6615
+    },
+    "value_score": 47,
+    "lat": 37.8398,
+    "lng": -94.7083,
+    "distance_nevada_mi": 23,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 206,247 >= 100,000",
       "Dual-side BSM not verified",
       "Android Auto not verified",
       "Not on 2026 IIHS Teen list"
@@ -506,7 +621,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -657,7 +772,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -912,7 +1027,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -1020,7 +1135,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -1046,6 +1161,100 @@
     "meets_milo_rules": false,
     "milo_rule_notes": [
       "Mileage 193,619 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1C4NJCBA7FD398268",
+    "year": 2015,
+    "make": "Jeep",
+    "model": "Compass",
+    "trim": "Sport",
+    "body": "SUV",
+    "drivetrain": "FWD",
+    "mileage": 198035,
+    "base_price": 6495,
+    "dealer_admin_fee": 550,
+    "selling_price": 7045,
+    "price_drop_amount": 0,
+    "mpg_city": 23,
+    "mpg_hwy": 30,
+    "exterior_color": "Silver",
+    "interior_color": "Black",
+    "engine": "2.0L I4 DOHC",
+    "transmission": "Automatic",
+    "dealer": "Bourbon County Cars",
+    "city": "Fort Scott",
+    "state": "KS",
+    "distance_mi": 90,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1C4NJCBA7FD398268.jpg",
+    "photo_type": "dealer_cdn",
+    "listing_url": "https://www.bourboncountycars.com/suvs-for-sale-b100037",
+    "notes": "Fort Scott, KS (~20 mi west of Nevada). Affordable compact crossover for ,495 base (,045 upfront w/ 50 doc fee). 2.0L 4-cylinder engine, 198,035 miles, roof rails, fog lamps, 23/30 MPG.",
+    "nhtsa_decode": {
+      "year": "2015",
+      "make": "JEEP",
+      "model": "Compass",
+      "trim": "Sport",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "FWD/Front-Wheel Drive",
+      "engine_l": "2.0",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "BELVIDERE, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-25"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "15V878000",
+        "component": "STEERING:HYDRAULIC POWER ASSIST:HOSE, PIPING, AND CONNECTIONS",
+        "summary": "Chrysler (FCA US LLC) is recalling certain model year 2015 Jeep Compass and Patriot vehicles manufactured January 1, 2015, to May 11, 2015.  During assembly, the power steering hose retention clamp may have been installed at an incorrect location, resulting in the detachment of the low pressure return hose.",
+        "remedy": "Chrysler will notify owners, and dealers will inspect the return power steering hose clamp, repositioning the clamp as necessary, free of charge.  The recall began on February 5, 2016.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is R68.",
+        "date": "23/12/2015"
+      }
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-25",
+        "base_price": 6495,
+        "admin_fee": 550,
+        "selling_price": 7045
+      }
+    ],
+    "est_otd": 7701,
+    "otd_breakdown": {
+      "base_price": 6495,
+      "doc_fee": 550,
+      "mo_tax_86": 559,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 7701
+    },
+    "value_score": 69,
+    "lat": 37.8398,
+    "lng": -94.7083,
+    "distance_nevada_mi": 23,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 198,035 >= 100,000",
       "Dual-side BSM not verified",
       "Android Auto not verified",
       "Not on 2026 IIHS Teen list"
@@ -1080,7 +1289,7 @@
     "bsm_verified": false,
     "android_auto_verified": true,
     "bluetooth_verified": true,
-    "search_profile": "budget",
+    "search_profile": "nevada_budget",
     "one_owner": false,
     "cpo": false,
     "photo": "photos/1G1BC5SM3K7117717.jpg",
@@ -1121,7 +1330,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "price_drop",
     "price_history": [
       {
@@ -1220,7 +1429,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -1247,6 +1456,372 @@
     "milo_rule_notes": [
       "Mileage 126,854 >= 100,000",
       "Hard skip: No Kia",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1G4GD5EDXBF232645",
+    "year": 2011,
+    "make": "Buick",
+    "model": "LaCrosse",
+    "trim": "CXL AWD",
+    "body": "Sedan",
+    "drivetrain": "AWD",
+    "mileage": 183911,
+    "base_price": 6995,
+    "dealer_admin_fee": 550,
+    "selling_price": 7545,
+    "price_drop_amount": 0,
+    "mpg_city": 16,
+    "mpg_hwy": 26,
+    "exterior_color": "White",
+    "interior_color": "Tan",
+    "engine": "3.6L V6 VVT",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Bourbon County Cars",
+    "city": "Fort Scott",
+    "state": "KS",
+    "distance_mi": 90,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1G4GD5EDXBF232645.jpg",
+    "photo_type": "dealer_cdn",
+    "listing_url": "https://www.bourboncountycars.com/buick-lacrosse-for-sale-c650736",
+    "notes": "Fort Scott, KS (~20 mi west of Nevada on US-54). Premium full-size AWD sedan for ,995 base (,545 upfront w/ 50 doc fee). 3.6L V6, intelligent all-wheel drive, leather seating, dual-zone automatic climate control, 183,911 miles.",
+    "nhtsa_decode": {
+      "year": "2011",
+      "make": "BUICK",
+      "model": "LaCrosse",
+      "trim": "CXL",
+      "body": "Sedan/Saloon",
+      "drive": "AWD/All-Wheel Drive",
+      "engine_l": "3.6",
+      "cylinders": "6",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "KANSAS CITY, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-25"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "20V764000",
+        "component": "SUSPENSION:REAR",
+        "summary": "General Motors, LLC (GM) is recalling certain 2012-2013 Buick Regal, 2013 Chevrolet Malibu, and 2010-2013 Buick Lacrosse vehicles sold or ever registered in Connecticut, Delaware, the District of Columbia, Illinois, Indiana, Iowa, Kentucky, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, New Hampshire, New Jersey, New York, Ohio, Pennsylvania, Rhode Island, Vermont, Virginia, West Virginia, or Wisconsin.  These vehicles may have rear toe links that received excessive electrocoating (e-coat) corrosion protection, which could cause the e-coat to become brittle and break away when contacted by road debris.  Over time, the e-coat may chip away, exposing the metal toe link and making it more susceptible to corrosion.  Corrosion may eventually cause the toe link to thin and ultimately to fracture.",
+        "remedy": "GM will notify owners, and dealers will replace the rear suspension toe links and adjuster fasteners free of charge.  Parts are not currently available.  Owners were mailed an interim notification on January 27, 2021, and April 15, 2021.  A third notification was mailed on August 19, 201.  Owners may contact Buick customer service at 1-800-521-7300 or Chevrolet customer service at 1-800-222-1020.  GM's number for this recall is N202308930.",
+        "date": "22/12/2020"
+      },
+      {
+        "campaign": "21V00F000",
+        "component": "SUSPENSION:REAR",
+        "summary": "General Motors, LLC (GM) is recalling certain 2010-2013 Buick Lacrosse, 2012-2013 Buick Regal, and 2013 Chevrolet Malibu vehicles sold or ever registered in Connecticut, Delaware, the District of Columbia, Illinois, Indiana, Iowa, Kentucky, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, New Hampshire, New Jersey, New York, Ohio, Pennsylvania, Rhode Island, Vermont, Virginia, West Virginia, or Wisconsin.  These vehicles may have rear toe links that received an improper amount of electrocoating (e-coat) corrosion protection, which could cause the e-coat to become brittle and break away when contacted by road debris.  Over time, the e-coat may chip away, exposing the metal toe link and making it more susceptible to corrosion.  Corrosion may eventually cause the toe link to thin and ultimately fracture.",
+        "remedy": "Dealers will replace the rear suspension toe links and adjuster fasteners, free of charge.  Owner notification letters were mailed January 27, 2022.  Owners may contact Buick customer service at 1-800-521-7300 or Chevrolet customer service at 1-800-222-1020.  GM's number for this recall is N212346640.  This recall is an expansion of NHTSA recalls 20V-764 and 21V-633.",
+        "date": "22/12/2021"
+      },
+      {
+        "campaign": "14V447000",
+        "component": "SEATS:FRONT ASSEMBLY:POWER ADJUST",
+        "summary": "General Motors LLC (GM) is recalling certain model year 2011-2012 Buick LaCrosse, Regal and Chevrolet Camaro, as well as certain 2010-2012 Cadillac SRX, Chevrolet Equinox and GMC Terrain vehicles, equipped with power height adjustable driver and passenger seats.  In the affected vehicles, the bolt that secures the driver's and passenger's power front seat height adjuster may fall out causing the seat to drop suddenly to the lowest vertical position.",
+        "remedy": "GM will notify owners, and dealers will replace the height adjuster shoulder bolts, free of charge.  The manufacturer distributed interim letters to owners on September 11, 2014. The recall began on December 26, 2014.  Owners may contact GM customer service at 1-800-521-7300 (Buick), 1-800-458-8006 (Cadillac), 1-800-222-1020  (Chevrolet), or 1-800-462-8782 (GMC).  GM's number for this recall is 14271.",
+        "date": "23/07/2014"
+      },
+      {
+        "campaign": "11V149000",
+        "component": "VISIBILITY:DEFROSTER/DEFOGGER/HVAC SYSTEM:WINDSHIELD:ELECTRICAL HEATING ELEMENT",
+        "summary": "GENERAL MOTORS IS RECALLING CERTAIN MODEL YEAR 2011 BUICK LACROSSE AND CADILLAC SRX VEHICLES FOR FAILING TO COMPLY WITH THE REQUIREMENTS OF FEDERAL MOTOR VEHICLE SAFETY STANDARD NO. 103, \"WINDSHIELD DEFROSTING AND DEFOGGING SYSTEMS\".  ON THESE VEHICLES, THE SOFTWARE IN THE ELECTRONIC CLIMATE CONTROL (ECC) MODULE MAY DISABLE THE ABILITY TO ADJUST THE HEATING, VENTILATION, AND AIR CONDITIONING (HVAC) SYSTEM SETTINGS.  IF THIS HAPPENS, THE DRIVER WILL NOT BE ABLE TO CONTROL THE HEATING, COOLING, AND VENTILATION FOR THE VEHICLE.",
+        "remedy": "DEALERS WILL REPROGRAM THE ECC MODULE FREE OF CHARGE.  THE SAFETY RECALL BEGAN ON MARCH 11, 2011.  OWNERS MAY CONTACT BUICK AT 1-866-608-8080, CADILLAC AT 1-866-982-2339 OR AT THE OWNER CENTER AT WWW.GMOWNERCENTER.COM.",
+        "date": "04/03/2011"
+      }
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-25",
+        "base_price": 6995,
+        "admin_fee": 550,
+        "selling_price": 7545
+      }
+    ],
+    "est_otd": 8244,
+    "otd_breakdown": {
+      "base_price": 6995,
+      "doc_fee": 550,
+      "mo_tax_86": 602,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 8244
+    },
+    "value_score": 58,
+    "lat": 37.8398,
+    "lng": -94.7083,
+    "distance_nevada_mi": 23,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 183,911 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "2C4RDGCG1ER345998",
+    "year": 2014,
+    "make": "Dodge",
+    "model": "Grand Caravan",
+    "trim": "SXT",
+    "body": "Minivan",
+    "drivetrain": "FWD",
+    "mileage": 163588,
+    "base_price": 6995,
+    "dealer_admin_fee": 550,
+    "selling_price": 7545,
+    "price_drop_amount": 0,
+    "mpg_city": 17,
+    "mpg_hwy": 25,
+    "exterior_color": "Silver",
+    "interior_color": "Black",
+    "engine": "3.6L Pentastar V6",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Bourbon County Cars",
+    "city": "Fort Scott",
+    "state": "KS",
+    "distance_mi": 90,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/2C4RDGCG1ER345998.jpg",
+    "photo_type": "dealer_cdn",
+    "listing_url": "https://www.bourboncountycars.com/cars-for-sale",
+    "notes": "Fort Scott, KS (~20 mi west of Nevada). Practical 7-passenger minivan with Stow 'n Go seating for ,995 base (,545 upfront w/ 50 doc fee). 3.6L Pentastar V6, power sliding doors, 163,588 miles.",
+    "nhtsa_decode": {
+      "year": "2014",
+      "make": "DODGE",
+      "model": "Grand Caravan",
+      "trim": "SXT",
+      "body": "Minivan",
+      "drive": "FWD/Front-Wheel Drive",
+      "engine_l": "3.6",
+      "cylinders": "6",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "CANADA",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-25"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "17V824000",
+        "component": "EQUIPMENT",
+        "summary": "Chrysler (FCA US LLC) is recalling various Dodge, Chrysler, and RAM vehicles equipped with Kidde Plastic-Handle or Push Button 'Pindicator' Fire Extinguishers.  A list of the affected trailer models is available at: https://static.nhtsa.gov/odi/rcl/2017/RMISC-17V824-0103.pdf.  These extinguishers may become clogged, preventing the extinguisher from discharging as expected or requiring excessive force to activate the extinguisher.  Additionally, in certain models, the nozzle may detach from the valve assembly with enough force that it could cause injury and also render the product inoperable.  For a full list of the affected fire extinguisher models visit: https://static.nhtsa.gov/odi/rcl/2017/RMISC-17E062-5427.pdf",
+        "remedy": "Chrysler will notify owners instructing them to contact Kidde for a replacement fire extinguisher, free of charge.  The recall began February 14, 2018.  Owners may contact Chrysler customer service at 1-800-853-1403 or Kidde customer service service toll-free at 1-855-262-3540, or online at www.kidde.com and click on \"Product Safety Recall\" for more information. Chrysler's number for this recall is T82.",
+        "date": "21/12/2017"
+      },
+      {
+        "campaign": "14V234000",
+        "component": "ELECTRICAL SYSTEM",
+        "summary": "Chrysler Group, LLC (Chrysler) is recalling certain model year 2010-2014 Chrysler Town and Country and Dodge Grand Caravan vehicles manufactured August 25, 2010, through October 31, 2013.  The affected vehicles may experience overheating of the vent window switch in the driver's door armrest.",
+        "remedy": "Chrysler will notify owners, and dealers will replace the vent window switch with a newer version, free of charge.  The owner notification letter was issued and the remedy campaign launched on on December 31, 2014.  Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is P25.",
+        "date": "07/05/2014"
+      },
+      {
+        "campaign": "16V044000",
+        "component": "VISIBILITY:WINDSHIELD",
+        "summary": "FCA US LLC (Chrysler) is recalling certain model year 2015-2016 Chrysler Town and Country, and 2014-2015 Dodge Grand Caravan vehicles manufactured August 16, 2014, to December 5, 2015.  The windshield on the affected vehicles may have been installed using expired urethane primer, allowing the windshield to become displaced in the event of a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 212, \"Windshield Mounting.\"",
+        "remedy": "Chrysler will notify owners, and dealers will replace the windshield, free of charge.  The recall began March 4, 2016. Owners may contact Chrysler customer service at 1-800-853-1403.  Chrysler's number for this recall is S02.",
+        "date": "28/01/2016"
+      },
+      {
+        "campaign": "14V632000",
+        "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+        "summary": "Chrysler Group LLC (Chrysler) is recalling certain model year 2014 Chrysler Town and Country and Dodge Grand Caravan vehicles manufactured March 20, 2014, to April 22, 2014, and 2014 Jeep Wrangler vehicles manufactured March 21, 2014, to April 22, 2014.  Due to a software error, the Tire Pressure Monitoring System (TPMS) may fail to learn the locations of the individual sensors while the vehicle is being driven.  As a result, the low tire pressure warning light will illuminate, despite the the tire pressures being within specification.  Should one of the tires lose air pressure, the driver would not be notified of the change in air pressure.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard No. 138, \"Tire Pressure Monitoring Systems.\"",
+        "remedy": "Chrysler has notified owners, and dealers will reprogram the TPMS module, free of charge.  The recall began on October 23, 2014.  Owners may contact Chrysler customer service at 1-800-853-1403. Chrysler's number for this recall is P63.",
+        "date": "08/10/2014"
+      },
+      {
+        "campaign": "25V876000",
+        "component": "EQUIPMENT ADAPTIVE/MOBILITY:WHEELCHAIR RESTRAINTS/SECUREMENT:LATCH/ANCHOR:",
+        "summary": "Rollx Vans (Rollx) is recalling certain GMC Yukon, Sierra, Chevrolet Express 2500, Ford Transit, E-250, Toyota Sienna, Sienna Hybrid, Honda Odyssey, Chrysler Town and Country, Voyager, Pacifica, Dodge Grand Caravan, and Ram Promaster vehicles equipped with QRT-Deluxe and QRT-Max wheelchair restraints. Please refer to Rollx's recall report for specific model year information. The retractors may not lock, preventing the wheelchair from being properly secured.",
+        "remedy": "Rollx will work with Q'Straint to inspect and replace the retractors as necessary, free of charge. Owner notification letters were mailed February 5, 2026. Owners may contact Rollx's customer service at 1-800-956-6668.",
+        "date": "18/12/2025"
+      }
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-25",
+        "base_price": 6995,
+        "admin_fee": 550,
+        "selling_price": 7545
+      }
+    ],
+    "est_otd": 8244,
+    "otd_breakdown": {
+      "base_price": 6995,
+      "doc_fee": 550,
+      "mo_tax_86": 602,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 8244
+    },
+    "value_score": 63,
+    "lat": 37.8398,
+    "lng": -94.7083,
+    "distance_nevada_mi": 23,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 163,588 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1FAHP2E89FG207484",
+    "year": 2015,
+    "make": "Ford",
+    "model": "Taurus",
+    "trim": "SEL",
+    "body": "Sedan",
+    "drivetrain": "FWD",
+    "mileage": 209734,
+    "base_price": 6995,
+    "dealer_admin_fee": 550,
+    "selling_price": 7545,
+    "price_drop_amount": 0,
+    "mpg_city": 19,
+    "mpg_hwy": 29,
+    "exterior_color": "Gray",
+    "interior_color": "Charcoal",
+    "engine": "3.5L V6 Ti-VCT",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Bourbon County Cars",
+    "city": "Fort Scott",
+    "state": "KS",
+    "distance_mi": 90,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1FAHP2E89FG207484.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.bourboncountycars.com/sedan-for-sale-b100033",
+    "notes": "Fort Scott, KS (~20 mi west of Nevada). Spacious full-size sedan with 3.5L V6 for ,995 base (,545 upfront w/ 50 doc fee). SYNC with Bluetooth, power front seats, dual-zone automatic climate control, remote start, 209,734 miles.",
+    "nhtsa_decode": {
+      "year": "2015",
+      "make": "FORD",
+      "model": "Taurus",
+      "trim": "SEL",
+      "body": "Sedan/Saloon",
+      "drive": "FWD/Front-Wheel Drive",
+      "engine_l": "3.5",
+      "cylinders": "6",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "CHICAGO, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-25"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "16V621000",
+        "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+        "summary": "Ford Motor Company (Ford) is recalling certain model year 2013-2015 Ford Taurus, Ford Flex, Lincoln MKS and Lincoln MKT vehicles equipped with 3.5L GTDI Ecoboost engines and 2013-2015 Ford Taurus Police Interceptor vehicles.  A component within the fuel pump electric module (PEM) may overheat causing a loss of electrical power to the fuel pump.",
+        "remedy": "Ford will notify owners, and dealers will inspect the fuel PEM part number and replace the fuel PEM, as necessary, free of charge.  The recall began on December 1, 2016.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 16S31.",
+        "date": "25/08/2016"
+      },
+      {
+        "campaign": "15V605000",
+        "component": "FUEL SYSTEM, GASOLINE:STORAGE:TANK ASSEMBLY:MOUNTING",
+        "summary": "Ford Motor Company (Ford) is recalling certain model year 2015 Ford Taurus, Lincoln MKS, and 2016 Ford Explorer vehicles manufactured on July 24, 2015.  During vehicle production, the fuel tank attachment bolts may not have been properly tightened.  As a result, the fuel tank straps may fracture and the fuel tank could separate from the vehicle.",
+        "remedy": "Ford will notify owners, and dealers will tighten the fuel tank attachment bolts, as necessary, free of charge.  The recall began on October 19, 2015.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 15S26.",
+        "date": "28/09/2015"
+      },
+      {
+        "campaign": "15V464000",
+        "component": "PARKING BRAKE",
+        "summary": "Ford Motor Company (Ford) is recalling certain model year 2015 Ford Taurus, Ford Flex, and Lincoln MKS vehicles manufactured May 4, 2015, to May 23, 2015, Lincoln MKT vehicles manufactured May 4, 2015, to May 21, 2015, and 2015-2016 Ford Explorer vehicles manufactured May 4, 2015, to May 23, 2015. The affected vehicles have a parking brake that may not fully engage when applied.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 135, \"Light Vehicle Brake Systems.\"",
+        "remedy": "Ford will notify owners, and dealers will test the operation of the parking brake system, and if necessary, replace the parking brake control assembly, free of charge. The recall began on September 4, 2015.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 15C07.",
+        "date": "24/07/2015"
+      },
+      {
+        "campaign": "20V072000",
+        "component": "SUSPENSION:REAR",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2013-2018 Lincoln MKT and Ford Flex and Taurus vehicles with the Police Interceptor or SHO Performance Pack.  The rear suspension toe links may fracture due to stress on the rear suspension.",
+        "remedy": "Ford will notify owners, and dealers will replace the rear suspension toe links, free of charge.  Remedy parts are not currently available.  Owners were notified about the recall on March 3, 2020.  A second notice will be mailed when remedy parts become available, which is currently expected to be the end of September 2020. The recall began October 28, 2020.  Owners may contact Ford customer service at 1-866-436-7332 or Lincoln customer service at 1-800-521-4140.  Ford's number for this recall is 20S04.",
+        "date": "10/02/2020"
+      },
+      {
+        "campaign": "20V692000",
+        "component": "POWER TRAIN:AXLE ASSEMBLY:AXLE SHAFT",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2014-2016 Explorer, 2014-2015 Taurus and 2014 Edge vehicles equipped with 2.0L or 2.3L engines and front wheel drive.  The support bracket for the front drive axle halfshaft may fail.",
+        "remedy": "Ford will notify owners, and dealers will replace the link shaft bracket, free of charge. Parts are not currently available.  Owners received an interim notification detailing safety risk December 8, 2020.  A second letter will be mailed when parts become available in January 2021.  The recall began February 2, 2021.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 20S63.",
+        "date": "10/11/2020"
+      },
+      {
+        "campaign": "25V695000",
+        "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2015-2019 Flex, 2015 Explorer, Lincoln MKT,  Lincoln MKZ, 2015-2016 C-Max, Escape, Taurus, 2016 Fusion, 2018-2019 Taurus, 2019 Lincoln MKT, Fiesta, and 2020 Mustang vehicles.  The rearview camera may display a distorted,  intermittent, or blank image when the vehicle is in reverse.",
+        "remedy": "Dealers will inspect and replace the rearview camera as necessary, free of charge. This is a phased recall. Interim letters, notifying owners of the safety risk, were mailed October 25, 2025. Owner notification letters for 2020 Mustang vehicles were mailed January 2, 2026. Owner notification letters for all remaining vehicles are expected to be mailed in April 2027. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SA9. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 20, 2025.",
+        "date": "13/10/2025"
+      }
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-25",
+        "base_price": 6995,
+        "admin_fee": 550,
+        "selling_price": 7545
+      }
+    ],
+    "est_otd": 8244,
+    "otd_breakdown": {
+      "base_price": 6995,
+      "doc_fee": 550,
+      "mo_tax_86": 602,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 8244
+    },
+    "value_score": 66,
+    "lat": 37.8398,
+    "lng": -94.7083,
+    "distance_nevada_mi": 23,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 209,734 >= 100,000",
       "Dual-side BSM not verified",
       "Android Auto not verified",
       "Not on 2026 IIHS Teen list"
@@ -1281,7 +1856,7 @@
     "bsm_verified": false,
     "android_auto_verified": false,
     "bluetooth_verified": true,
-    "search_profile": "budget",
+    "search_profile": "nevada_budget",
     "one_owner": false,
     "cpo": false,
     "photo": "photos/2C4RC1GG1HR512651.jpg",
@@ -1385,7 +1960,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "price_drop",
     "price_history": [
       {
@@ -1457,7 +2032,7 @@
     "bsm_verified": false,
     "android_auto_verified": false,
     "bluetooth_verified": false,
-    "search_profile": "budget",
+    "search_profile": "nevada_budget",
     "one_owner": false,
     "cpo": false,
     "photo": "photos/1FMPU16525LA16732.jpg",
@@ -1519,7 +2094,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "price_drop",
     "price_history": [
       {
@@ -1695,7 +2270,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -1721,6 +2296,229 @@
     "meets_milo_rules": false,
     "milo_rule_notes": [
       "Mileage 181,082 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1G1PG5SB6F7165050",
+    "year": 2015,
+    "make": "Chevrolet",
+    "model": "Cruze",
+    "trim": "LTZ",
+    "body": "Sedan",
+    "drivetrain": "FWD",
+    "mileage": 129378,
+    "base_price": 7995,
+    "dealer_admin_fee": 550,
+    "selling_price": 8545,
+    "price_drop_amount": 0,
+    "mpg_city": 26,
+    "mpg_hwy": 38,
+    "exterior_color": "Black",
+    "interior_color": "Black",
+    "engine": "1.4L ECOTEC Turbo I4",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Bourbon County Cars",
+    "city": "Fort Scott",
+    "state": "KS",
+    "distance_mi": 90,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1G1PG5SB6F7165050.jpg",
+    "photo_type": "dealer_cdn",
+    "listing_url": "https://www.bourboncountycars.com/chevrolet-for-sale-c998972",
+    "notes": "Fort Scott, KS (~20 mi west of Nevada). High-trim LTZ sedan with 129,378 miles for ,995 base (,545 upfront w/ 50 doc fee). Heated leather seats, Pioneer premium audio, backup camera, 18-inch wheels, 26/38 MPG.",
+    "nhtsa_decode": {
+      "year": "2015",
+      "make": "CHEVROLET",
+      "model": "Cruze",
+      "trim": "LTZ",
+      "body": "Sedan/Saloon",
+      "drive": "",
+      "engine_l": "1.4",
+      "cylinders": "4",
+      "turbo": "Yes",
+      "fuel": "Gasoline",
+      "plant": "LORDSTOWN, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-25"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "16V502000",
+        "component": "ELECTRICAL SYSTEM:IGNITION",
+        "summary": "General Motors LLC (GM) is recalling certain model year 2016-2017 Buick Verano and 2016 Chevrolet Malibu as the electronic park lock lever may allow the ignition key to be removed without the transmission being in PARK.  Also, certain 2013 Buick Encore,  2011 Buick Regal, 2013-2014 Buick Verano, 2011-2016 Chevrolet Cruze, 2010-2013 Chevrolet Equinox  2013-2015 Chevrolet Malibu, and 2011-2013 GMC Terrain vehicles may have been serviced with similar defective replacement electronic park lock levers.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 114, \"Theft Protection and Rollaway Prevention.\"",
+        "remedy": "GM will notify owners, and dealers will inspect and if necessary replace the key cylinder lock housing, free of charge.  The recall began on October 14, 2016.  Owners may contact Chevrolet customer service at 1-800-222-1020, Buick 1-800-521-7300, and GMC 1-800-462-8782.  GM's number for this recall is 50490 and 50491.",
+        "date": "05/07/2016"
+      },
+      {
+        "campaign": "15V113000",
+        "component": "PARKING BRAKE",
+        "summary": "General Motors LLC (GM) is recalling certain model year 2015 Chevrolet Cruze vehicles manufactured February 4, 2015, to February 9, 2015. The left-rear or right-rear parking brake cable brackets may not have been properly fastened during the assembly process.  As a result, the fastening bolts may back out completely, causing the parking brake bracket to separate and the parking brake to not hold the vehicle in place.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) No. 135, \"Light Vehicle Brake Systems.\"",
+        "remedy": "GM will notify owners, and dealers will inspect the left-rear and right-rear parking brake brackets bolts, tightening them as necessary, free of charge. The recall began in March 24, 2015.  Owners may contact Chevrolet customer service at 1-800-222-1020.  GM's number for this recall is 15135.",
+        "date": "27/02/2015"
+      },
+      {
+        "campaign": "15V876000",
+        "component": "SEAT BELTS:FRONT:ANCHORAGE",
+        "summary": "General Motors LLC (GM) is recalling certain model year 2015 Chevrolet Cruze vehicles manufactured September 24, 2014, to May 29, 2015. In the affected vehicles, one of the driver-side seat belt assembly bolts may not be properly tightened.",
+        "remedy": "GM will notify owners, and dealers will inspect and tighten the bolts, free of charge. The recall began on January 27, 2016 Owners may contact Chevrolet customer service at 1-800-222-1020.  GM's number for this recall is 15777.",
+        "date": "23/12/2015"
+      },
+      {
+        "campaign": "15V442000",
+        "component": "STEERING",
+        "summary": "General Motors LLC (GM) is recalling certain model year 2014-2015 Chevrolet Cruze vehicles manufactured November 8, 2013, to March 12, 2015, and 2015 Chevrolet Volt vehicles manufactured April 11, 2014.  In the affected vehicles, the inner tie rod may not be tightened to specification allowing the tie rod to separate from the steering gear.",
+        "remedy": "GM will notify owners, and dealers will replace the steering gear assembly, free of charge. The recall began on July 28, 2015. Owners may contact Chevrolet customer service at 1-800-222-1020. GM's number for this recall is 15386.",
+        "date": "10/07/2015"
+      }
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-25",
+        "base_price": 7995,
+        "admin_fee": 550,
+        "selling_price": 8545
+      }
+    ],
+    "est_otd": 9330,
+    "otd_breakdown": {
+      "base_price": 7995,
+      "doc_fee": 550,
+      "mo_tax_86": 688,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 9330
+    },
+    "value_score": 70,
+    "lat": 37.8398,
+    "lng": -94.7083,
+    "distance_nevada_mi": 23,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 129,378 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "2FMDK4KC0EBB55501",
+    "year": 2014,
+    "make": "Ford",
+    "model": "Edge",
+    "trim": "Limited AWD",
+    "body": "SUV",
+    "drivetrain": "AWD",
+    "mileage": 200893,
+    "base_price": 7995,
+    "dealer_admin_fee": 550,
+    "selling_price": 8545,
+    "price_drop_amount": 0,
+    "mpg_city": 18,
+    "mpg_hwy": 25,
+    "exterior_color": "Beige",
+    "interior_color": "Tan",
+    "engine": "3.5L V6 Ti-VCT",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Bourbon County Cars",
+    "city": "Fort Scott",
+    "state": "KS",
+    "distance_mi": 90,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/2FMDK4KC0EBB55501.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.bourboncountycars.com/ford-for-sale-c137146",
+    "notes": "Fort Scott, KS (~20 mi west of Nevada). Midsize crossover with intelligent AWD and 3.5L V6 for ,995 base (,545 upfront w/ 50 doc fee). Limited trim with leather seats, Sony premium audio, MyFord Touch SYNC, 200,893 miles.",
+    "nhtsa_decode": {
+      "year": "2014",
+      "make": "FORD",
+      "model": "Edge",
+      "trim": "Limited",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "AWD/All-Wheel Drive",
+      "engine_l": "3.5",
+      "cylinders": "6",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "OAKVILLE, CANADA",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-25"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "15V005000",
+        "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+        "summary": "Ford Motor Company (Ford) notified the agency on January 8, 2015, that they are recalling certain model year 2014 Ford Escape vehicles manufactured April 15, 2014, to May 8, 2014, and 2015 Lincoln MKC vehicles manufactured April 21, 2014, to May 15, 2014.  On April 30, 2015, Ford expanded the recall to cover an additional 45,505 vehicles, including certain model year 2014-2015 Ford Transit Connect vehicles manufactured November 11, 2013, to August 29, 2014, 2014-2015 Ford Fiesta vehicles manufactured April 10, 2014, to June 17, 2014 and 2014 Ford Edge vehicles manufactured April 30, 2014, to May 21, 2014.  Improper nickel plating of components within the fuel pump may result in the fuel pump failing.",
+        "remedy": "Ford will notify owners, and dealers will replace the fuel pump, free of charge.  The recall began on February 27, 2015.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 14S30.",
+        "date": "09/01/2015"
+      },
+      {
+        "campaign": "14V393000",
+        "component": "POWER TRAIN:AXLE ASSEMBLY:AXLE SHAFT",
+        "summary": "Ford Motor Company (Ford) is recalling certain model year 2012-2014 Ford Edge and Lincoln MKX vehicles manufactured September 2, 2010, to November 30, 2013; 2013-2014 Ford Taurus and Lincoln MKS vehicles manufactured August 25, 2011, to November 30, 2013; and 2013-2014 Ford Flex and Lincoln MKT vehicles manufactured September 12, 2011, to November 30, 2013.  In the affected vehicles, the halfshaft retention circlip may not have been properly installed, and as a result, the halfshaft may move outward and disengage from the linkshaft while driving and without prior warning.",
+        "remedy": "Ford will notify owners, and dealers will inspect the vehicles to make sure that the halfshaft is properly retained.  If it is not, dealers will replace the linkshaft and also replace the halfshaft if it shows evidence of spline damage, free of charge.  The recall began on August 4, 2014.  Owners may contact Ford customer service at 1-800-392-3673.  Ford's number for this recall is 14S10.",
+        "date": "02/07/2014"
+      },
+      {
+        "campaign": "20V692000",
+        "component": "POWER TRAIN:AXLE ASSEMBLY:AXLE SHAFT",
+        "summary": "Ford Motor Company (Ford) is recalling certain 2014-2016 Explorer, 2014-2015 Taurus and 2014 Edge vehicles equipped with 2.0L or 2.3L engines and front wheel drive.  The support bracket for the front drive axle halfshaft may fail.",
+        "remedy": "Ford will notify owners, and dealers will replace the link shaft bracket, free of charge. Parts are not currently available.  Owners received an interim notification detailing safety risk December 8, 2020.  A second letter will be mailed when parts become available in January 2021.  The recall began February 2, 2021.  Owners may contact Ford customer service at 1-866-436-7332.  Ford's number for this recall is 20S63.",
+        "date": "10/11/2020"
+      }
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-25",
+        "base_price": 7995,
+        "admin_fee": 550,
+        "selling_price": 8545
+      }
+    ],
+    "est_otd": 9330,
+    "otd_breakdown": {
+      "base_price": 7995,
+      "doc_fee": 550,
+      "mo_tax_86": 688,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 9330
+    },
+    "value_score": 66,
+    "lat": 37.8398,
+    "lng": -94.7083,
+    "distance_nevada_mi": 23,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 200,893 >= 100,000",
       "Dual-side BSM not verified",
       "Android Auto not verified",
       "Not on 2026 IIHS Teen list"
@@ -1859,7 +2657,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -1960,7 +2758,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -2020,7 +2818,7 @@
     "bsm_verified": false,
     "android_auto_verified": true,
     "bluetooth_verified": true,
-    "search_profile": "budget",
+    "search_profile": "nevada_budget",
     "one_owner": true,
     "cpo": false,
     "photo": "photos/KL8CB6SA2GC594737.jpg",
@@ -2054,7 +2852,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -2153,7 +2951,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -2213,7 +3011,7 @@
     "bsm_verified": false,
     "android_auto_verified": false,
     "bluetooth_verified": true,
-    "search_profile": "budget",
+    "search_profile": "nevada_budget",
     "one_owner": false,
     "cpo": false,
     "photo": "photos/WBAVM1C52FV498721.jpg",
@@ -2261,7 +3059,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -2320,7 +3118,7 @@
     "bsm_verified": false,
     "android_auto_verified": false,
     "bluetooth_verified": true,
-    "search_profile": "budget",
+    "search_profile": "nevada_budget",
     "one_owner": true,
     "cpo": false,
     "photo": "photos/JN8AF5MR2GT606406.jpg",
@@ -2354,7 +3152,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "price_drop",
     "price_history": [
       {
@@ -2571,7 +3369,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -2598,6 +3396,327 @@
     "milo_rule_notes": [
       "Mileage 171,769 >= 100,000",
       "Dual-side BSM not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1GNERLKW2LJ209129",
+    "year": 2020,
+    "make": "Chevrolet",
+    "model": "Traverse",
+    "trim": "LS",
+    "body": "SUV",
+    "drivetrain": "FWD",
+    "mileage": 173993,
+    "base_price": 9500,
+    "dealer_admin_fee": 0,
+    "selling_price": 9500,
+    "price_drop_amount": 0,
+    "mpg_city": 18,
+    "mpg_hwy": 27,
+    "exterior_color": "Black",
+    "interior_color": "Black",
+    "engine": "3.6L V6 SIDI VVT",
+    "transmission": "9-Speed Automatic",
+    "dealer": "Carthage Family Auto",
+    "city": "Carthage",
+    "state": "MO",
+    "distance_mi": 141,
+    "corridor": "Springfield / Joplin",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": true,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1GNERLKW2LJ209129.jpg",
+    "photo_type": "dealer_cdn",
+    "listing_url": "https://www.carthagefamilyauto.com/cars-for-sale",
+    "notes": "Carthage, MO (~48 mi south of Nevada). Fresh budget arrival: 2020 Chevrolet Traverse LS 3-row crossover priced at ,500 base (/bin/bash doc fee). Features 3.6L V6 (310 hp), 9-speed automatic, Apple CarPlay / Android Auto touchscreen, 173,993 miles, tri-zone automatic climate control, seating for 8.",
+    "nhtsa_decode": {
+      "year": "2020",
+      "make": "CHEVROLET",
+      "model": "Traverse",
+      "trim": "LS FL",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "FWD/Front-Wheel Drive",
+      "engine_l": "3.6",
+      "cylinders": "6",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "LANSING - DELTA TOWNSHIP, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-25"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "21V115000",
+        "component": "TIRES",
+        "summary": "General Motors LLC (GM) is recalling certain 2020 Buick Enclave, Cadillac XT4, XT5, Escalade, Escalade ESV, Chevrolet Suburban, Tahoe, Traverse, GMC Yukon, Yukon XL, 2018-2021 Chevrolet Express, GMC Savana, 2019-2020 Chevrolet Blazer, Silverado 1500, GMC Acadia, Sierra 1500, and certain Continental tires sold to the aftermarket for various model year 2018-2021 vehicles.  The affected tires were cured for too long during production.",
+        "remedy": "GM will notify owners, and dealers will inspect the tires, replacing them as necessary, free of charge.  The recall began March 22, 2021.  Owners may contact GMC customer service at 1-888-988-7267, Buick customer service at 1-866-608-8080, Chevrolet customer service at 1-800-222-1020 or Cadillac customer service at 1-800-458-8006.  GM's number for this recall is N212329050.",
+        "date": "25/02/2021"
+      },
+      {
+        "campaign": "21V817000",
+        "component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+        "summary": "Braun Corporation (Braun) is recalling certain 2020-2021 Chevrolet Traverse wheelchair accessible vehicles with Power In-floor Ramp conversion.  The screw and clip that hold the inner wheel-well plastic shroud in place may chafe against the transmission case, possibly resulting in a transmission fluid leak.",
+        "remedy": "Dealers will replace the screw and clip, and inspect for signs of contact with the transmission, free of charge.  Owner notification letters were mailed November 29, 2021.  Owners may contact Braun customer service at 1-800-488-0359.",
+        "date": "18/10/2021"
+      },
+      {
+        "campaign": "20V639000",
+        "component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+        "summary": "General Motors LLC (GM) is recalling certain 2020 Buick Enclave, Cadillac XT5, Cadillac XT6, Chevrolet Traverse, and GMC Acadia vehicles.  The fuel pump's jet nozzle may have a plastic burr remaining from the manufacturing process, possibly causing a blocked nozzle and an insufficient fuel supply to the engine.",
+        "remedy": "GM will notify owners, and dealers will replace the fuel pump module.  The recall began November 16, 2020.  Owners may contact GMC customer service at 1-888-988-7267, Buick Customer service at 1-866-608-8080, Chevrolet customer service at 1-800-222-1020 or Cadillac customer service at 1-800-458-8006.   GM's number for this recall is N202314760.",
+        "date": "15/10/2020"
+      },
+      {
+        "campaign": "20V684000",
+        "component": "TIRES",
+        "summary": "General Motors LLC (GM) is recalling certain 2020 Buick Enclave, Cadillac XT5, GMC Acadia and Chevrolet Traverse vehicles and 2020-2021 Chevrolet Silverado 1500, GMC Sierra 1500 vehicles.  The vehicles may have been manufactured with Continental tires that were overcured.",
+        "remedy": "GM will notify owners, and dealers will inspect vehicles and replace tires that have DOT number and production mold number combinations identified by Continental, free of charge.  The recall began December 17, 2020.  Owners may contact GMC customer service at 1-888-988-7267, Buick customer service at 1-866-608-8080, Chevrolet customer service at 1-800-222-1020 or Cadillac customer service at 1-800-458-8006.  GM's number for this recall is N202319030.",
+        "date": "05/11/2020"
+      },
+      {
+        "campaign": "20V446000",
+        "component": "AIR BAGS:SIDE/WINDOW:CURTAIN:INFLATOR",
+        "summary": "General Motors, LLC. (GM) is recalling certain 2020 Buick Enclave, Cadillac XT5 and XT6, Chevrolet Blazer, Silverado 1500, 2500 and 3500 and Traverse and GMC Acadia and Sierra 1500, 2500 and 3500 vehicles.  The diffuser component of the Roof-Rail Air Bag (RRAB) inflator may not have been properly crimped to the inflator and could separate from the inflator during air bag deployment.",
+        "remedy": "GM will notify owners, and dealers will replace the suspect RRAB modules, free of charge.  The recall began September 3, 2020.  Owners may contact Chevrolet customer service at 1-800-630-2438, Cadillac customer service at 1-800-333-4223, or Buick customer service at 1-800-521-7300.  GM's number for this recall is N202305380.",
+        "date": "30/07/2020"
+      },
+      {
+        "campaign": "20V668000",
+        "component": "POWER TRAIN:AUTOMATIC TRANSMISSION",
+        "summary": "General Motors LLC (GM) is recalling certain 2018-2019 Chevrolet Cruze and Buick LaCrosse, 2018-2020 Chevrolet Equinox, Chevrolet Traverse and GMC Terrain, 2018 Chevrolet Malibu, 2019-2020 Buick Encore, Buick Enclave, Cadillac XT4, Chevrolet Blazer and GMC Acadia, and 2020 Cadillac XT6 vehicles.  The start/stop accumulator endcap may have missing bolts.",
+        "remedy": "GM will notify owners, and dealers will inspect the start-stop transmission accumulator and replace it if any bolts are missing, free of charge.  The recall began December 15, 2020.  Owners may contact GMC customer service at 1-888-988-7267, Buick Customer service at 1-866-608-8080, Chevrolet customer service at 1-800-222-1020 or Cadillac customer service at 1-800-458-8006.  GM's number for this recall is N202313440.",
+        "date": "29/10/2020"
+      },
+      {
+        "campaign": "19V643000",
+        "component": "STRUCTURE:FRAME AND MEMBERS",
+        "summary": "General Motors LLC (GM) is recalling certain 2020 Buick Enclave and Chevrolet Traverse vehicles. The right-hand frame rail in the\r\nengine compartment may be cracked.",
+        "remedy": "GM will notify owners, and dealers will inspect and, as necessary, replace the vehicle, free of charge.  The recall began October 4, 2019.  Owners may contact Chevrolet customer service at 1-800-630-2438 or Buick customer service at 1-800-521-7300. GM's number for this recall is N192268310.",
+        "date": "06/09/2019"
+      },
+      {
+        "campaign": "22V210000",
+        "component": "AIR BAGS:SIDE/WINDOW:CURTAIN",
+        "summary": "General Motors, LLC (GM) is recalling certain 2020-2022 Chevrolet Traverse and 2021-2022 Buick Enclave vehicles.  The harness connector to the left or right side roof rail air bag may have incompatible electrical terminals, which could prevent the air bags from deploying in a crash.",
+        "remedy": "Dealers will replace the harness connector to the roof rail air bags, free of charge.  Owner notification letters were mailed on April 29, 2022.  Owners may contact Buick customer service at 1-800-521-7300 or Chevrolet customer service at 1-800-222-1020.  GM's number for this recall is N212352140.",
+        "date": "31/03/2022"
+      }
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-25",
+        "base_price": 9500,
+        "admin_fee": 0,
+        "selling_price": 9500
+      }
+    ],
+    "est_otd": 10402,
+    "otd_breakdown": {
+      "base_price": 9500,
+      "doc_fee": 0,
+      "mo_tax_86": 817,
+      "title_reg": 85,
+      "needs_inspection": false,
+      "est_otd": 10402
+    },
+    "value_score": 73,
+    "lat": 37.1764,
+    "lng": -94.3102,
+    "distance_nevada_mi": 54,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 173,993 >= 100,000",
+      "Dual-side BSM not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "KL4CJASB0JB518351",
+    "year": 2018,
+    "make": "Buick",
+    "model": "Encore",
+    "trim": "Preferred",
+    "body": "SUV",
+    "drivetrain": "FWD",
+    "mileage": 153255,
+    "base_price": 8995,
+    "dealer_admin_fee": 550,
+    "selling_price": 9545,
+    "price_drop_amount": 0,
+    "mpg_city": 25,
+    "mpg_hwy": 33,
+    "exterior_color": "White",
+    "interior_color": "Black",
+    "engine": "1.4L Turbo I4",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Bourbon County Cars",
+    "city": "Fort Scott",
+    "state": "KS",
+    "distance_mi": 90,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": true,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/KL4CJASB0JB518351.jpg",
+    "photo_type": "dealer_cdn",
+    "listing_url": "https://www.bourboncountycars.com/cars-for-sale",
+    "notes": "Fort Scott, KS (~20 mi west of Nevada). Compact luxury crossover for ,995 base (,545 upfront w/ 50 doc fee). 1.4L Turbo with 25/33 MPG, Buick IntelliLink 8-inch touchscreen with Apple CarPlay & Android Auto, backup camera, keyless open & start.",
+    "nhtsa_decode": {
+      "year": "2018",
+      "make": "BUICK",
+      "model": "Encore",
+      "trim": "Preferred",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "FWD/Front-Wheel Drive",
+      "engine_l": "1.4",
+      "cylinders": "4",
+      "turbo": "Yes",
+      "fuel": "Gasoline",
+      "plant": "BUPYEONG, SOUTH KOREA",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-25"
+    },
+    "nhtsa_recalls": [],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-25",
+        "base_price": 8995,
+        "admin_fee": 550,
+        "selling_price": 9545
+      }
+    ],
+    "est_otd": 10416,
+    "otd_breakdown": {
+      "base_price": 8995,
+      "doc_fee": 550,
+      "mo_tax_86": 774,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 10416
+    },
+    "value_score": 78,
+    "lat": 37.8398,
+    "lng": -94.7083,
+    "distance_nevada_mi": 23,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 153,255 >= 100,000",
+      "Dual-side BSM not verified",
+      "Not on 2026 IIHS Teen list"
+    ],
+    "is_iihs_target": false
+  },
+  {
+    "vin": "1GNFLFEK6EZ112102",
+    "year": 2014,
+    "make": "Chevrolet",
+    "model": "Equinox",
+    "trim": "LT AWD",
+    "body": "SUV",
+    "drivetrain": "AWD",
+    "mileage": 138896,
+    "base_price": 8995,
+    "dealer_admin_fee": 550,
+    "selling_price": 9545,
+    "price_drop_amount": 0,
+    "mpg_city": 20,
+    "mpg_hwy": 29,
+    "exterior_color": "White",
+    "interior_color": "Gray",
+    "engine": "2.4L DOHC 4-Cylinder",
+    "transmission": "6-Speed Automatic",
+    "dealer": "Bourbon County Cars",
+    "city": "Fort Scott",
+    "state": "KS",
+    "distance_mi": 90,
+    "corridor": "South / I-49 Corridor",
+    "iihs_tier": "Open / Budget",
+    "bsm_verified": false,
+    "android_auto_verified": false,
+    "bluetooth_verified": true,
+    "search_profile": "nevada_budget",
+    "one_owner": false,
+    "cpo": false,
+    "photo": "photos/1GNFLFEK6EZ112102.jpg",
+    "photo_type": "representative_match",
+    "listing_url": "https://www.bourboncountycars.com/chevrolet-for-sale-c998972",
+    "notes": "Fort Scott, KS (~20 mi west of Nevada). AWD compact SUV with 138,896 miles for ,995 base (,545 upfront w/ 50 doc fee). Chevrolet MyLink touchscreen, backup camera, premium cloth interior, 20/29 MPG.",
+    "nhtsa_decode": {
+      "year": "2014",
+      "make": "CHEVROLET",
+      "model": "Equinox",
+      "trim": "1LT",
+      "body": "Sport Utility Vehicle [SUV]/Multipurpose Vehicle [MPV]",
+      "drive": "AWD/All-Wheel Drive",
+      "engine_l": "2.4",
+      "cylinders": "4",
+      "turbo": "No",
+      "fuel": "Gasoline",
+      "plant": "ROANOKE, UNITED STATES (USA)",
+      "bsm_vpic": "",
+      "fcw_vpic": "",
+      "aeb_vpic": "",
+      "checked_at": "2026-12-25"
+    },
+    "nhtsa_recalls": [
+      {
+        "campaign": "22V165000",
+        "component": "VISIBILITY:WINDSHIELD WIPER/WASHER:MOTOR",
+        "summary": "General Motors, LLC (GM) is recalling certain 2014-2015 Chevrolet Equinox and GMC Terrain vehicles.  The ball joints in the windshield wiper module may corrode, causing one or both windshield wipers to fail.",
+        "remedy": "Dealers will inspect the wiper module, and repair or replace it as necessary, free of charge.  Interim owner notification letters informing owners of the safety risk were mailed on April 21, 2022.  Owner notification letters were mailed on October 25, 2022.  Owners may contact Chevrolet customer service at 1-800-222-1020 and GMC customer service at 1-800-462-8782.  GM's number for this recall is N212352530.",
+        "date": "17/03/2022"
+      }
+    ],
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "status": "active",
+    "price_history": [
+      {
+        "date": "2026-12-25",
+        "base_price": 8995,
+        "admin_fee": 550,
+        "selling_price": 9545
+      }
+    ],
+    "est_otd": 10416,
+    "otd_breakdown": {
+      "base_price": 8995,
+      "doc_fee": 550,
+      "mo_tax_86": 774,
+      "title_reg": 97,
+      "needs_inspection": true,
+      "est_otd": 10416
+    },
+    "value_score": 67,
+    "lat": 37.8398,
+    "lng": -94.7083,
+    "distance_nevada_mi": 23,
+    "meets_milo_rules": false,
+    "milo_rule_notes": [
+      "Mileage 138,896 >= 100,000",
+      "Dual-side BSM not verified",
+      "Android Auto not verified",
       "Not on 2026 IIHS Teen list"
     ],
     "is_iihs_target": false
@@ -2755,7 +3874,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -2884,7 +4003,7 @@
       }
     ],
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -3012,7 +4131,7 @@
       }
     ],
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -3070,7 +4189,7 @@
     "bsm_verified": false,
     "android_auto_verified": true,
     "bluetooth_verified": true,
-    "search_profile": "budget",
+    "search_profile": "nevada_budget",
     "one_owner": false,
     "cpo": false,
     "photo": "photos/5XYPG4A53LG621601.jpg",
@@ -3104,7 +4223,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -3212,7 +4331,7 @@
       }
     ],
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -3318,7 +4437,7 @@
       }
     ],
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -3378,7 +4497,7 @@
     "bsm_verified": true,
     "android_auto_verified": false,
     "bluetooth_verified": true,
-    "search_profile": "budget",
+    "search_profile": "nevada_budget",
     "one_owner": false,
     "cpo": false,
     "photo": "photos/1C4PJLDBXJD565522.jpg",
@@ -3454,7 +4573,7 @@
       }
     ],
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
@@ -3568,7 +4687,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "status": "active",
     "price_history": [
       {
