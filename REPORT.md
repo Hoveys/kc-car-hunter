@@ -1,11 +1,11 @@
 # Milo's Car Hunter — Market Archive Report
 
-- **Last Updated:** 2026-12-30T14:06:16Z
+- **Last Updated:** 2026-12-31T14:04:52Z
 - **Live Dashboard:** https://cars.oveys.site/
 - **Nevada, MO Under-$10K Preset:** https://cars.oveys.site/?profile=nevada
-- **Total Unique Cars Archived (Never Deleted):** 182 (109 Milo Teen Rules · 73 Open/Budget)
-- **Price Drops Tracked:** 38
-- **Latest Sweep:** 2026-12-30 — Daily 8:00 AM CT Nevada, MO & Joplin Under-$10K sweep
+- **Total Unique Cars Archived (Never Deleted):** 202 (119 Milo Teen Rules · 83 Open/Budget)
+- **Price Drops Tracked:** 39
+- **Latest Sweep:** 2026-12-31 — Daily 8:00 AM CT Nevada, MO & Joplin Under-$10K sweep
 
 ## Top 5 Milo Teen Value Picks (Est. Lee's Summit 64086 OTD)
 
@@ -13,9 +13,9 @@
 |---:|---|---:|---:|---:|---:|---:|---|
 | **99** | [2025 Nissan Altima 2.5 SV](https://www.cabledahmerbuickgmcofkc.com/used-Kansas+City-2025-Nissan-Altima-25+SV-1N4BL4DV6SN399523) | 40,632 | $18,000 | $620 | **$20,253** | 0 | Cable Dahmer Buick GMC of KC (Kansas City, MO) |
 | **99** | [2025 Mazda Mazda3 2.5 S Select Sport](https://www.bobsightford.com/viewdetails/used/3mzbpabm8sm466699/2025-mazda-mazda3-sedan) | 46,081 | $18,630 | $620 | **$20,937** | 0 | Bob Sight Ford (Lee's Summit, MO) |
+| **99** | [2025 Mazda Mazda3 2.5 S Select Sport](https://www.kcusedcar.com/search/makes/mazda) | 4,612 | $20,287 | $550 | **$22,679** | 0 | Tumminia Mazda (Olathe, KS) |
 | **98** | [2025 Nissan Altima 2.5 SV (Non-Turbo)](https://www.cabledahmer.com/used-Independence-2025-Nissan-Altima-SV-1N4BL4DV8SN340666) | 42,198 | $18,400 | $620 | **$20,687** | 0 | Cable Dahmer Buick GMC of Independence (Independence, MO) |
 | **98** | [2025 Nissan Altima 2.5 SV (Non-Turbo)](https://www.cabledahmer.com/used-Lees+Summit-2025-Nissan-Altima-25+SV-1N4BL4DVXSN366993) | 38,141 | $18,800 | $620 | **$21,122** | 0 | Cable Dahmer Kia of Lee's Summit (Lee's Summit, MO) |
-| **97** | [2025 Nissan Sentra SV Sedan](https://www.joemachensnissan.com/inventory/used-2025-nissan-sentra-sv-fwd-4d-sedan-3n1ab8cv8sy299902/) | 48,067 | $17,599 | $587 | **$19,785** | 0 | Joe Machens Nissan (Columbia, MO) |
 
 ## Lowest Out-The-Door Prices — Milo Teen Rules (Lee's Summit 64086)
 
@@ -27,7 +27,7 @@
 | 2025 Nissan Altima 2.5 SV (Non-Turbo) | 56,746 | **$18,922** | 27/39 | Good Choice | `1N4BL4DV7SN349973` |
 | 2024 Nissan Sentra SV | 56,781 | **$19,033** | 30/40 | Good Choice | `3N1AB8CV1RY304058` |
 
-## Open / Budget Archive — Nevada, MO & Surrounding (73 Vehicles)
+## Open / Budget Archive — Nevada, MO & Surrounding (83 Vehicles)
 
 | Vehicle | Miles | Base Price | Dealer & City | Dist. from Nevada | VIN |
 |---|---:|---:|---|---:|---|
@@ -44,12 +44,16 @@
 | [2005 Toyota Highlander Base 2.4L](https://www.autostoday.com/used-cars/pittsburg-ks/under-5000) | 230,510 | **$4,900** | Matt & Terry's Auto Sales (Granby, MO) | 75 mi | `JTEGD21A850119102` |
 | [2014 Chevrolet Cruze 2LT Sedan](https://www.maxcdjrnevada.com/used/Chevrolet/2014-Chevrolet-Cruze-67282bbdac1857f472ee086420716ec8.htm) | 199,500 | **$4,980** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `1G1PE5SB1E7359912` |
 | [2014 Ford Explorer XLT](https://www.autostoday.com/cars-for-sale/used-cars/price-below-12000/location-neosho-mo) | 194,574 | **$4,995** | Burr Motor Company (Neosho, MO) | 79 mi | `1FM5K7D80EGA89717` |
+| [2015 Chevrolet Malibu 1LT](https://www.autostoday.com/used-cars/joplin-mo/under-7000) | 220,677 | **$4,999** | JE Auto Sales (Webb City, MO) | 57 mi | `1G11C5SL2FF199941` |
 | [2004 GMC Yukon XL 1500 SLT](https://www.bourboncountycars.com/cars-for-sale) | 206,247 | **$5,495** | Bourbon County Cars (Fort Scott, KS) | 23 mi | `3GKEC16Z74G258501` |
 | [2019 Dodge Journey SE Value Package](https://www.carthagefamilyauto.com/dodge-journey-for-sale-c136935) | 191,000 | **$5,500** | Carthage Family Auto (Carthage, MO) | 54 mi | `3C4PDCAB5KT855979` |
+| [2015 Ford Focus SE Hatchback](https://www.autostoday.com/used-cars/joplin-mo/under-7000) | 100,600 | **$5,750** | A J Auto Sales LLC (Wentworth, MO) | — | `1FADP3K23FL320004` |
+| [2016 Kia Sedona LX Minivan](https://www.autostoday.com/used-cars/joplin-mo/under-7000) | 160,400 | **$5,800** | A J Auto Sales LLC (Wentworth, MO) | — | `KNDMB5C11G6100225` |
 | [2007 Chevrolet Suburban LT 1500 4WD](https://www.autostoday.com/cars-for-sale/used-cars/price-below-10000/location-carthage-mo) | 222,222 | **$5,900** | Used Cars Joplin (Joplin, MO) | 62 mi | `1GNFK16377J238600` |
 | [2014 Scion xB Base](https://www.autostoday.com/car/2014-scion-xb-base-joplin-mo-jtlze4fe3ej049105) | 145,131 | **$5,934** | R.E.D. Auto Sales LLC (Joplin, MO) | 62 mi | `JTLZE4FE3EJ049105` |
 | [2015 Ford Escape SE](https://www.maxfordnevada.com/bargain-inventory/index.htm) | 207,210 | **$5,935** | Max Ford of Nevada (Nevada, MO) | 1 mi | `1FMCU0GX8FUA17372` |
 | [2002 Honda Civic LX Coupe](https://www.maxcdjrnevada.com/bargain-inventory/index.htm) | 232,125 | **$5,941** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `1HGEM22562L107457` |
+| [2016 Buick Encore Base](https://www.autostoday.com/used-cars/joplin-mo/under-7000) | 125,937 | **$5,995** | Burr Motor Company (Neosho, MO) | 79 mi | `KL4CJASBXGB661686` |
 | [2005 Ford Expedition XLT 4WD](https://www.maxcdjrclinton.com/bargain-inventory/index.htm) | 176,373 | **$6,000** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `1FMPU16525LA16732` |
 | [2011 Toyota Camry LE](https://www.autostoday.com/cars-for-sale/used-cars/price-below-12000/location-neosho-mo) | 188,202 | **$6,191** | Taylor Grubaugh Chevrolet GMC of Neosho (Neosho, MO) | 79 mi | `4T1BF3EK8BU772823` |
 | [2015 GMC Terrain SLE-1](https://www.maxcdjrnevada.com/bargain-inventory/index.htm) | 193,619 | **$6,270** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `2GKFLVEKXF6144037` |
@@ -58,11 +62,17 @@
 | [2015 Jeep Compass Sport](https://www.bourboncountycars.com/suvs-for-sale-b100037) | 198,035 | **$6,495** | Bourbon County Cars (Fort Scott, KS) | 23 mi | `1C4NJCBA7FD398268` |
 | [2013 Subaru Legacy 2.5i Premium AWD](https://www.autostoday.com/cars-for-sale/used-cars/price-below-10000/location-carthage-mo) | 163,547 | **$6,500** | Used Cars Joplin (Joplin, MO) | 62 mi | `4S3BMBC69D3034435` |
 | [2013 Toyota Prius c Four](https://www.autostoday.com/cars-for-sale/used-cars/price-below-10000/location-carthage-mo) | 148,478 | **$6,789** | R.E.D. Auto Sales LLC (Joplin, MO) | 62 mi | `JTDKDTB37D1045376` |
+| [2016 Jeep Cherokee High Altitude](https://www.autostoday.com/used-cars/joplin-mo/under-7000) | 127,917 | **$6,800** | Matt & Terry's Auto Sales (Granby, MO) | 75 mi | `1C4PJLDB6GW315322` |
 | [2019 Chevrolet Cruze LS Sedan](https://www.maxfordnevada.com/used/Chevrolet/2019-Chevrolet-Cruze-4919f5f8ac181d9801f3d3769f0af167.htm) | 127,657 | **$6,855** | Max Ford of Nevada (Nevada, MO) | 1 mi | `1G1BC5SM3K7117717` |
+| [2015 Toyota Camry XLE](https://www.autostoday.com/used-cars/joplin-mo/under-7000) | 209,449 | **$6,900** | Used Cars Joplin (Joplin, MO) | 62 mi | `4T1BF1FK2FU994069` |
+| [2019 Chevrolet Equinox LT AWD](https://www.autostoday.com/used-cars/joplin-mo/under-7000) | 168,162 | **$6,900** | Matt & Terry's Auto Sales (Granby, MO) | 75 mi | `2GNAXUEV0K6195417` |
+| [2013 Ford Taurus SEL](https://www.autostoday.com/used-cars/joplin-mo/under-7000) | 149,104 | **$6,900** | Matt & Terry's Auto Sales (Granby, MO) | 75 mi | `1FAHP2E80DG120330` |
 | [2011 Toyota Camry 2.5L Auto](https://www.autostoday.com/cars-for-sale/used-cars/price-below-10000/location-carthage-mo) | 178,951 | **$6,975** | R.E.D. Auto Sales LLC (Joplin, MO) | 62 mi | `4T1BF3EK6BU118788` |
+| [2012 Subaru Forester 2.5X Premium AWD](https://www.autostoday.com/used-cars/joplin-mo/under-7000) | 145,125 | **$6,980** | R.E.D. Auto Sales LLC (Joplin, MO) | 62 mi | `JF2SHBCC7CH432417` |
 | [2011 Buick LaCrosse CXL AWD](https://www.bourboncountycars.com/buick-lacrosse-for-sale-c650736) | 183,911 | **$6,995** | Bourbon County Cars (Fort Scott, KS) | 23 mi | `1G4GD5EDXBF232645` |
 | [2014 Dodge Grand Caravan SXT](https://www.bourboncountycars.com/cars-for-sale) | 163,588 | **$6,995** | Bourbon County Cars (Fort Scott, KS) | 23 mi | `2C4RDGCG1ER345998` |
 | [2015 Ford Taurus SEL](https://www.bourboncountycars.com/sedan-for-sale-b100033) | 209,734 | **$6,995** | Bourbon County Cars (Fort Scott, KS) | 23 mi | `1FAHP2E89FG207484` |
+| [2014 Buick Encore Base AWD](https://www.autostoday.com/used-cars/joplin-mo/under-7000) | 118,416 | **$6,995** | BMK Auto Sales (Joplin, MO) | 62 mi | `KL4CJESB7EB628925` |
 | [2017 Chrysler Pacifica Limited](https://www.maxcdjrnevada.com/used/Chrysler/2017-Chrysler-Pacifica-d7c4851cac1852839bb3a6f8190e18f4.htm) | 200,288 | **$7,000** | Max CDJR of Nevada (Nevada, MO) | 1 mi | `2C4RC1GG1HR512651` |
 | [2019 Kia Soul Base](https://www.carthagefamilyauto.com/kia-soul-for-sale-c463110) | 126,854 | **$7,500** | Carthage Family Auto (Carthage, MO) | 54 mi | `KNDJN2A24K7683994` |
 | [2012 Toyota Prius c One](https://www.autostoday.com/cars-for-sale/used-cars/price-below-10000/location-carthage-mo) | 111,032 | **$7,535** | R.E.D. Auto Sales LLC (Joplin, MO) | 62 mi | `JTDKDTB32C1031268` |
@@ -114,8 +124,8 @@
 - **2016 Nissan Juke SV** (`JN8AF5MR2GT606406`) — **-$1,550** drop -> Est. OTD **$10,125** (Max Motors of Nevada, Nevada, MO)
 - **2025 Nissan Altima 2.5 SV (Non-Turbo)** (`1N4BL4DV7SN349973`) — **-$751** drop -> Est. OTD **$18,922** (Cable Dahmer Kia of Lee's Summit, Lee's Summit, MO)
 - **2025 Nissan Sentra SV (All-Weather Pkg)** (`3N1AB8CVXSY281496`) — **-$1,143** drop -> Est. OTD **$19,266** (Bob Sight Independence Kia, Independence, MO)
+- **2019 Subaru Forester Limited AWD (Nav + Harman Kardon)** (`JF2SKAUC8KH404294`) — **-$900** drop -> Est. OTD **$19,694** (Van Subaru, Kansas City, MO)
 - **2024 Nissan Altima 2.5 SV (Non-Turbo)** (`1N4BL4DV7RN433074`) — **-$463** drop -> Est. OTD **$19,987** (Nissan of Olathe, Olathe, KS)
-- **2019 Subaru Forester Limited AWD (Nav + Harman Kardon)** (`JF2SKAUC8KH404294`) — **-$600** drop -> Est. OTD **$20,020** (Van Subaru, Kansas City, MO)
 - **2025 Nissan Altima 2.5 SV** (`1N4BL4DV6SN399523`) — **-$3,000** drop -> Est. OTD **$20,253** (Cable Dahmer Buick GMC of KC, Kansas City, MO)
 - **2024 Nissan Sentra SV** (`3N1AB8CVXRY316113`) — **-$1,847** drop -> Est. OTD **$20,341** (Warrensburg CDJR / Warrensburg Ford, Warrensburg, MO)
 - **2025 Nissan Altima 2.5 SV (Non-Turbo)** (`1N4BL4DV8SN340666`) — **-$300** drop -> Est. OTD **$20,687** (Cable Dahmer Buick GMC of Independence, Independence, MO)
@@ -141,12 +151,13 @@
 - **2024 Honda Civic EX-L Hatchback (CPO)** (`19XFL1H75RE002226`) — **-$1,800** drop -> Est. OTD **$28,477** (Honda of Tiffany Springs, Kansas City, MO)
 - **2021 Honda Accord EX-L 1.5T (CPO)** (`1HGCV1F53MA059553`) — **-$3,300** drop -> Est. OTD **$29,345** (Honda of Tiffany Springs, Kansas City, MO)
 - **2024 Honda Civic Touring Sedan (HondaTrue CPO)** (`2HGFE1F94RH302974`) — **-$715** drop -> Est. OTD **$30,131** (Jay Wolfe Honda / Acura of Overland Park, Overland Park, KS)
+- **2026 Toyota Corolla XSE** (`5YFT4MCE6TP276449`) — **-$4,708** drop -> Est. OTD **$30,310** (Joe Machens Toyota / Joe Machens Nissan, Columbia, MO)
 - **2024 Subaru Forester Touring AWD (Subaru CPO)** (`JF2SKAMC9RH474087`) — **-$5,890** drop -> Est. OTD **$31,097** (Van Subaru, Kansas City, MO)
 - **2024 Toyota Camry Hybrid SE (Convenience + BSM Pkg)** (`4T1S31AK0RU072050`) — **-$3,480** drop -> Est. OTD **$32,199** (McCarthy Toyota of Sedalia, Sedalia, MO)
 - **2024 Subaru Forester Limited AWD (Nav + Harman Kardon + RAB)** (`JF2SKALC5RH509600`) — **-$5,160** drop -> Est. OTD **$32,990** (Max Ford of Butler, Butler, MO)
 - **2024 Toyota Camry Hybrid XLE (Driver Assist + Cold Weather)** (`4T1F31AKXRU064362`) — **-$3,574** drop -> Est. OTD **$33,050** (McCarthy Chevrolet Lee's Summit, Lee's Summit, MO)
 
-## Full Archive (182 Vehicles)
+## Full Archive (202 Vehicles)
 
 | Year | Make / Model / Trim | Miles | Base Price | Est. OTD | Profile | City | VIN |
 |---:|---|---:|---:|---:|---|---|---|
@@ -163,13 +174,17 @@
 | 2005 | Toyota Highlander Base 2.4L | 230,510 | $4,900 | $5,968 | Open/Budget | Granby, MO | `JTEGD21A850119102` |
 | 2019 | Dodge Journey SE Value Package | 191,000 | $5,500 | $6,058 | Open/Budget | Carthage, MO | `3C4PDCAB5KT855979` |
 | 2014 | Ford Explorer XLT | 194,574 | $4,995 | $6,072 | Open/Budget | Neosho, MO | `1FM5K7D80EGA89717` |
+| 2015 | Chevrolet Malibu 1LT | 220,677 | $4,999 | $6,076 | Open/Budget | Webb City, MO | `1G11C5SL2FF199941` |
 | 2014 | Chevrolet Cruze 2LT Sedan | 199,500 | $4,980 | $6,085 | Open/Budget | Nevada, MO | `1G1PE5SB1E7359912` |
 | 2004 | GMC Yukon XL 1500 SLT | 206,247 | $5,495 | $6,615 | Open/Budget | Fort Scott, KS | `3GKEC16Z74G258501` |
+| 2015 | Ford Focus SE Hatchback | 100,600 | $5,750 | $6,891 | Open/Budget | Wentworth, MO | `1FADP3K23FL320004` |
 | 2016 | Kia Soul + (Plus) | 119,262 | $6,300 | $6,939 | Open/Budget | Carthage, MO | `KNDJP3A57G7259677` |
+| 2016 | Kia Sedona LX Minivan | 160,400 | $5,800 | $6,946 | Open/Budget | Wentworth, MO | `KNDMB5C11G6100225` |
 | 2007 | Chevrolet Suburban LT 1500 4WD | 222,222 | $5,900 | $7,054 | Open/Budget | Joplin, MO | `1GNFK16377J238600` |
 | 2014 | Scion xB Base | 145,131 | $5,934 | $7,091 | Open/Budget | Joplin, MO | `JTLZE4FE3EJ049105` |
 | 2015 | Ford Escape SE | 207,210 | $5,935 | $7,122 | Open/Budget | Nevada, MO | `1FMCU0GX8FUA17372` |
 | 2002 | Honda Civic LX Coupe | 232,125 | $5,941 | $7,129 | Open/Budget | Nevada, MO | `1HGEM22562L107457` |
+| 2016 | Buick Encore Base | 125,937 | $5,995 | $7,158 | Open/Budget | Neosho, MO | `KL4CJASBXGB661686` |
 | 2005 | Ford Expedition XLT 4WD | 176,373 | $6,000 | $7,193 | Open/Budget | Nevada, MO | `1FMPU16525LA16732` |
 | 2011 | Toyota Camry LE | 188,202 | $6,191 | $7,370 | Open/Budget | Neosho, MO | `4T1BF3EK8BU772823` |
 | 2015 | GMC Terrain SLE-1 | 193,619 | $6,270 | $7,486 | Open/Budget | Nevada, MO | `2GKFLVEKXF6144037` |
@@ -177,12 +192,18 @@
 | 2015 | Jeep Compass Sport | 198,035 | $6,495 | $7,701 | Open/Budget | Fort Scott, KS | `1C4NJCBA7FD398268` |
 | 2013 | Subaru Legacy 2.5i Premium AWD | 163,547 | $6,500 | $7,706 | Open/Budget | Joplin, MO | `4S3BMBC69D3034435` |
 | 2013 | Toyota Prius c Four | 148,478 | $6,789 | $8,020 | Open/Budget | Joplin, MO | `JTDKDTB37D1045376` |
+| 2016 | Jeep Cherokee High Altitude | 127,917 | $6,800 | $8,032 | Open/Budget | Granby, MO | `1C4PJLDB6GW315322` |
 | 2019 | Chevrolet Cruze LS Sedan | 127,657 | $6,855 | $8,110 | Open/Budget | Nevada, MO | `1G1BC5SM3K7117717` |
+| 2019 | Chevrolet Equinox LT AWD | 168,162 | $6,900 | $8,128 | Open/Budget | Granby, MO | `2GNAXUEV0K6195417` |
+| 2015 | Toyota Camry XLE | 209,449 | $6,900 | $8,140 | Open/Budget | Joplin, MO | `4T1BF1FK2FU994069` |
+| 2013 | Ford Taurus SEL | 149,104 | $6,900 | $8,140 | Open/Budget | Granby, MO | `1FAHP2E80DG120330` |
 | 2011 | Toyota Camry 2.5L Auto | 178,951 | $6,975 | $8,222 | Open/Budget | Joplin, MO | `4T1BF3EK6BU118788` |
+| 2012 | Subaru Forester 2.5X Premium AWD | 145,125 | $6,980 | $8,227 | Open/Budget | Joplin, MO | `JF2SHBCC7CH432417` |
 | 2019 | Kia Soul Base | 126,854 | $7,500 | $8,230 | Open/Budget | Carthage, MO | `KNDJN2A24K7683994` |
 | 2011 | Buick LaCrosse CXL AWD | 183,911 | $6,995 | $8,244 | Open/Budget | Fort Scott, KS | `1G4GD5EDXBF232645` |
 | 2014 | Dodge Grand Caravan SXT | 163,588 | $6,995 | $8,244 | Open/Budget | Fort Scott, KS | `2C4RDGCG1ER345998` |
 | 2015 | Ford Taurus SEL | 209,734 | $6,995 | $8,244 | Open/Budget | Fort Scott, KS | `1FAHP2E89FG207484` |
+| 2014 | Buick Encore Base AWD | 118,416 | $6,995 | $8,244 | Open/Budget | Joplin, MO | `KL4CJESB7EB628925` |
 | 2017 | Chrysler Pacifica Limited | 200,288 | $7,000 | $8,267 | Open/Budget | Nevada, MO | `2C4RC1GG1HR512651` |
 | 2012 | Toyota Prius c One | 111,032 | $7,535 | $8,830 | Open/Budget | Joplin, MO | `JTDKDTB32C1031268` |
 | 2015 | Jeep Cherokee Latitude 4x4 | 181,082 | $7,700 | $9,039 | Open/Budget | Nevada, MO | `1C4PJMCB2FW691490` |
@@ -236,10 +257,10 @@
 | 2024 | Nissan Altima 2.5 SV | 66,990 | $17,405 | $19,574 | Milo Teen | Columbia, MO | `1N4BL4DV9RN334093` |
 | 2024 | Nissan Sentra SV Sedan | 50,018 | $17,499 | $19,676 | Milo Teen | Columbia, MO | `3N1AB8CV4RY227587` |
 | 2023 | Nissan Altima 2.5 SV (Non-Turbo) | 66,123 | $17,500 | $19,677 | Milo Teen | Columbia, MO | `1N4BL4DV8PN337788` |
+| 2019 | Subaru Forester Limited AWD (Nav + Harman Kardon) | 92,670 | $17,485 | $19,694 | Milo Teen | Kansas City, MO | `JF2SKAUC8KH404294` |
 | 2025 | Nissan Sentra SV Sedan | 48,067 | $17,599 | $19,785 | Milo Teen | Columbia, MO | `3N1AB8CV8SY299902` |
 | 2025 | Nissan Altima 2.5 SV (Non-Turbo) | 48,350 | $17,580 | $19,797 | Milo Teen | Kansas City, MO | `1N4BL4DV4SN324982` |
 | 2024 | Nissan Altima 2.5 SV (Non-Turbo) | 48,927 | $17,855 | $19,987 | Milo Teen | Olathe, KS | `1N4BL4DV7RN433074` |
-| 2019 | Subaru Forester Limited AWD (Nav + Harman Kardon) | 92,670 | $17,785 | $20,020 | Milo Teen | Kansas City, MO | `JF2SKAUC8KH404294` |
 | 2025 | Nissan Altima 2.5 SV | 40,632 | $18,000 | $20,253 | Milo Teen | Kansas City, MO | `1N4BL4DV6SN399523` |
 | 2024 | Mazda Mazda3 2.5 S Select Sport Sedan | 59,723 | $18,104 | $20,333 | Milo Teen | Columbia, MO | `3MZBPABM3RM426072` |
 | 2024 | Nissan Sentra SV | 59,721 | $18,081 | $20,341 | Milo Teen | Warrensburg, MO | `3N1AB8CVXRY316113` |
@@ -251,6 +272,7 @@
 | 2025 | Mazda Mazda3 2.5 S Select Sport | 46,081 | $18,630 | $20,937 | Milo Teen | Lee's Summit, MO | `3MZBPABM8SM466699` |
 | 2025 | Nissan Sentra SV Sedan | 33,001 | $18,675 | $20,965 | Milo Teen | Lee's Summit, MO | `3N1AB8CV9SY325133` |
 | 2024 | Nissan Altima 2.5 SV (Non-Turbo) | 56,641 | $18,734 | $21,050 | Milo Teen | Warrensburg, MO | `1N4BL4DV9RN409276` |
+| 2025 | Nissan Altima 2.5 SV (Non-Turbo) | 55,928 | $18,870 | $21,089 | Milo Teen | Olathe, KS | `1N4BL4DV6SN378218` |
 | 2025 | Nissan Altima 2.5 SV (Non-Turbo) | 38,141 | $18,800 | $21,122 | Milo Teen | Lee's Summit, MO | `1N4BL4DVXSN366993` |
 | 2024 | Nissan Sentra SV | 58,426 | $18,857 | $21,144 | Milo Teen | Nevada, MO | `3N1AB8CV4RY348720` |
 | 2025 | Nissan Altima 2.5 SV (Non-Turbo) | 29,620 | $19,000 | $21,339 | Milo Teen | Kansas City, MO | `1N4BL4DV9SN372803` |
@@ -265,7 +287,9 @@
 | 2024 | Mazda CX-30 2.5 S Select Sport AWD | 51,568 | $19,897 | $22,204 | Milo Teen | Olathe, KS | `3MVDMBBM3RM647387` |
 | 2024 | Mazda CX-30 2.5 S Select Sport AWD | 71,568 | $19,929 | $22,348 | Milo Teen | Warrensburg, MO | `3MVDMBBM8RM661642` |
 | 2025 | Nissan Sentra SR Sedan | 39,586 | $20,000 | $22,425 | Milo Teen | Sedalia, MO | `3N1AB8DV1SY308714` |
+| 2025 | Nissan Altima 2.5 SV (Non-Turbo) | 33,282 | $20,166 | $22,496 | Milo Teen | Olathe, KS | `1N4BL4DV5SN368909` |
 | 2024 | Nissan Altima 2.5 SV (Non-Turbo) | 79,521 | $20,169 | $22,609 | Milo Teen | Lee's Summit, MO | `1N4BL4DV7RN327188` |
+| 2025 | Mazda Mazda3 2.5 S Select Sport | 4,612 | $20,287 | $22,679 | Milo Teen | Olathe, KS | `JM1BPABM2S1786164` |
 | 2018 | Honda Accord EX-L 1.5T (HondaTrue Used) | 73,482 | $20,435 | $22,854 | Milo Teen | Overland Park, KS | `1HGCV1F51JA236872` |
 | 2019 | Subaru Forester Limited AWD | 68,993 | $20,967 | $22,867 | Milo Teen | Olathe, KS | `JF2SKASC7KH400563` |
 | 2021 | Subaru Forester Sport AWD | 89,423 | $20,429 | $22,891 | Milo Teen | Kansas City, MO | `JF2SKARC9MH430091` |
@@ -290,9 +314,11 @@
 | 2019 | Honda Accord Touring 2.0T | 86,576 | $22,200 | $24,771 | Milo Teen | Overland Park, KS | `1HGCV2F92KA017932` |
 | 2024 | Mazda Mazda3 2.5 S Carbon Edition AWD Sedan | 61,452 | $22,301 | $25,003 | Milo Teen | Kansas City, MO | `3MZBPBCM0RM402803` |
 | 2023 | Nissan Altima 2.5 SR (SR Premium Pkg, Non-Turbo) | 53,623 | $22,500 | $25,019 | Milo Teen | Sedalia, MO | `1N4BL4CVXPN390607` |
+| 2024 | Toyota Camry XSE | 62,820 | $22,490 | $25,096 | Milo Teen | Jefferson City, MO | `4T1K61AK4RU915805` |
 | 2025 | Mazda CX-30 2.5 S Carbon Edition AWD | 43,696 | $22,998 | $25,260 | Milo Teen | Independence, MO | `3MVDMBCM5SM774839` |
 | 2025 | Mazda CX-30 2.5 S Preferred Package AWD | 44,095 | $22,740 | $25,361 | Milo Teen | Nevada, MO | `3MVDMBCM7SM776009` |
 | 2024 | Mazda CX-30 2.5 S Select Sport AWD | 15,813 | $22,985 | $25,446 | Milo Teen | Kansas City, MO | `3MVDMBBM1RM702709` |
+| 2020 | Mazda CX-5 Grand Touring Reserve AWD | 63,143 | $23,000 | $25,613 | Milo Teen | Kansas City, MO | `JM3KFBAY4L0796514` |
 | 2025 | Mazda CX-5 2.5 S Preferred Package AWD | 52,394 | $22,988 | $25,637 | Milo Teen | Columbia, MO | `JM3KFBCL3S0672461` |
 | 2025 | Mazda CX-5 2.5 S Select Package AWD | 36,621 | $23,301 | $25,889 | Milo Teen | Sedalia, MO | `JM3KFBBL3S0694123` |
 | 2024 | Subaru Forester Sport AWD | 75,782 | $23,399 | $26,083 | Milo Teen | Columbia, MO | `JF2SKAGC3RH427553` |
@@ -309,21 +335,26 @@
 | 2019 | Honda Accord EX-L 1.5T (HondaTrue Used) | 32,854 | $24,000 | $26,726 | Milo Teen | Overland Park, KS | `1HGCV1F59KA110227` |
 | 2023 | Subaru Forester Touring AWD | 62,798 | $23,990 | $26,758 | Milo Teen | Kansas City, MO | `JF2SKARCXPH535873` |
 | 2025 | Mazda CX-5 2.5 S Select Package AWD | 35,015 | $24,245 | $26,814 | Milo Teen | Lee's Summit, MO | `JM3KFBBL0S0698825` |
+| 2025 | Mazda Mazda3 2.5 S Carbon Edition AWD | 2,100 | $24,287 | $27,023 | Milo Teen | Olathe, KS | `JM1BPBCM7S1778212` |
 | 2025 | Mazda CX-5 2.5 S Preferred Package AWD | 42,848 | $24,515 | $27,107 | Milo Teen | Lee's Summit, MO | `JM3KFBCL3S0621218` |
 | 2024 | Toyota Corolla Hatchback XSE (Toyota Gold Certified) | 30,260 | $24,898 | $27,136 | Milo Teen | Kansas City, KS | `JTNC4MBE4R3231198` |
 | 2023 | Honda Accord EX 1.5T | 27,736 | $24,480 | $27,220 | Milo Teen | Lee's Summit, MO | `1HGCY1F38PA003554` |
+| 2025 | Toyota Camry LE Hybrid (53/50 MPG) | 56,682 | $24,491 | $27,269 | Milo Teen | Columbia, MO | `4T1DAACK4SU519481` |
 | 2023 | Honda Accord EX Sedan | 23,075 | $24,700 | $27,496 | Milo Teen | Columbia, MO | `1HGCY1F33PA025073` |
 | 2025 | Mazda CX-5 2.5 S Preferred Package AWD | 37,705 | $24,995 | $27,629 | Milo Teen | Lee's Summit, MO | `JM3KFBCL3S0679247` |
 | 2024 | Toyota Corolla SE (SE Premium Pkg w/ BSM) | 17,002 | $24,989 | $27,634 | Milo Teen | Topeka, KS | `JTDP4MCE2RJ105714` |
 | 2026 | Nissan Altima 2.5 SR FWD | 12,832 | $24,899 | $27,712 | Milo Teen | Columbia, MO | `1N4BL4CV0TN340342` |
+| 2025 | Toyota Camry LE Hybrid (53/50 MPG) | 35,799 | $24,995 | $27,829 | Milo Teen | Lee's Summit, MO | `4T1DAACK6SU136416` |
 | 2021 | Mazda CX-5 Grand Touring AWD (GT Premium Pkg) | 42,033 | $25,495 | $28,172 | Milo Teen | Lee's Summit, MO | `JM3KFBDM3M1492045` |
 | 2024 | Honda Civic EX Sedan | 31,204 | $25,435 | $28,284 | Milo Teen | Overland Park, KS | `2HGFE1F79RH302936` |
 | 2025 | Mazda CX-5 2.5 S Carbon Edition AWD | 41,759 | $25,500 | $28,398 | Milo Teen | Kansas City, MO | `JM3KFBCM6S0687691` |
 | 2024 | Honda Civic EX-L Hatchback (CPO) | 27,699 | $25,775 | $28,477 | Milo Teen | Kansas City, MO | `19XFL1H75RE002226` |
 | 2026 | Toyota Corolla Hatchback SE | 14,288 | $25,998 | $28,530 | Milo Teen | Kansas City, KS | `JTND4MBE3T3265936` |
+| 2024 | Honda Accord EX | 35,538 | $25,995 | $28,915 | Milo Teen | Lee's Summit, MO | `1HGCY1F37RA067443` |
 | 2021 | Honda Accord EX-L 1.5T (CPO) | 29,230 | $26,575 | $29,345 | Milo Teen | Kansas City, MO | `1HGCV1F53MA059553` |
 | 2024 | Honda Civic Sport Touring Hatchback | 67,921 | $26,301 | $29,347 | Milo Teen | Lee's Summit, MO | `19XFL1H87RE015763` |
 | 2024 | Honda Civic Touring Sedan (HondaTrue CPO) | 26,559 | $27,135 | $30,131 | Milo Teen | Overland Park, KS | `2HGFE1F94RH302974` |
+| 2026 | Toyota Corolla XSE | 16,735 | $27,291 | $30,310 | Milo Teen | Columbia, MO | `5YFT4MCE6TP276449` |
 | 2024 | Subaru Forester Limited AWD | 32,222 | $27,619 | $30,629 | Milo Teen | Kansas City, MO | `JF2SKALC0RH477073` |
 | 2023 | Honda Civic Sport Touring Hatchback (CPO) | 46,130 | $27,875 | $30,757 | Milo Teen | Kansas City, MO | `19XFL1H87PE000578` |
 | 2025 | Subaru Forester Premium AWD | 30,157 | $27,888 | $30,991 | Milo Teen | Kansas City, MO | `JF2SLDDC0SH476475` |
