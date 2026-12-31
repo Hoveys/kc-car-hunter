@@ -178,5 +178,125 @@
     "price_drops": 0,
     "skipped": 0,
     "total_archived": 109
+  },
+  {
+    "date": "2026-12-26",
+    "timestamp_utc": "2026-12-26T14:09:17Z",
+    "summary": "Daily 8:00 AM CT KC + Columbia sweep",
+    "added": 8,
+    "updated": 2,
+    "price_drops": 2,
+    "skipped": 0,
+    "total_archived": 117
+  },
+  {
+    "date": "2026-12-26",
+    "timestamp_utc": "2026-12-26T14:09:18Z",
+    "summary": "Daily 8:00 AM CT Nevada, MO & Joplin Under-$10K sweep",
+    "added": 6,
+    "updated": 0,
+    "price_drops": 0,
+    "skipped": 0,
+    "total_archived": 123
+  },
+  {
+    "date": "2026-12-27",
+    "timestamp_utc": "2026-12-27T14:08:13Z",
+    "summary": "Daily 8:00 AM CT KC + Columbia sweep",
+    "added": 8,
+    "updated": 0,
+    "price_drops": 3,
+    "skipped": 0,
+    "total_archived": 131
+  },
+  {
+    "date": "2026-12-27",
+    "timestamp_utc": "2026-12-27T14:08:13Z",
+    "summary": "Daily 8:00 AM CT Nevada, MO & Joplin Under-$10K sweep",
+    "added": 5,
+    "updated": 0,
+    "price_drops": 0,
+    "skipped": 0,
+    "total_archived": 136
+  },
+  {
+    "date": "2026-12-28",
+    "timestamp_utc": "2026-12-28T14:06:23Z",
+    "summary": "Daily 8:00 AM CT KC + Columbia sweep",
+    "added": 6,
+    "updated": 2,
+    "price_drops": 3,
+    "skipped": 0,
+    "total_archived": 142
+  },
+  {
+    "date": "2026-12-28",
+    "timestamp_utc": "2026-12-28T14:06:24Z",
+    "summary": "Daily 8:00 AM CT Nevada, MO & Joplin Under-$10K sweep",
+    "added": 7,
+    "updated": 1,
+    "price_drops": 1,
+    "skipped": 0,
+    "total_archived": 149
+  },
+  {
+    "date": "2026-12-29",
+    "timestamp_utc": "2026-12-29T14:06:22Z",
+    "summary": "Daily 8:00 AM CT KC + Columbia sweep",
+    "added": 9,
+    "updated": 3,
+    "price_drops": 3,
+    "skipped": 0,
+    "total_archived": 158
+  },
+  {
+    "date": "2026-12-29",
+    "timestamp_utc": "2026-12-29T14:06:23Z",
+    "summary": "Daily 8:00 AM CT Nevada, MO & Joplin Under-$10K sweep",
+    "added": 7,
+    "updated": 0,
+    "price_drops": 0,
+    "skipped": 0,
+    "total_archived": 165
+  },
+  {
+    "date": "2026-12-30",
+    "timestamp_utc": "2026-12-30T14:06:16Z",
+    "summary": "Daily 8:00 AM CT KC + Columbia sweep",
+    "added": 8,
+    "updated": 1,
+    "price_drops": 5,
+    "skipped": 0,
+    "total_archived": 173
+  },
+  {
+    "date": "2026-12-30",
+    "timestamp_utc": "2026-12-30T14:06:16Z",
+    "summary": "Daily 8:00 AM CT Nevada, MO & Joplin Under-$10K sweep",
+    "added": 9,
+    "updated": 0,
+    "price_drops": 0,
+    "skipped": 0,
+    "total_archived": 182
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp_utc": "2026-12-31T14:04:51Z",
+    "summary": "Daily 8:00 AM CT KC + Columbia sweep",
+    "added": 10,
+    "updated": 1,
+    "price_drops": 2,
+    "skipped": 0,
+    "total_archived": 192
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp_utc": "2026-12-31T14:04:52Z",
+    "summary": "Daily 8:00 AM CT Nevada, MO & Joplin Under-$10K sweep",
+    "added": 10,
+    "updated": 0,
+    "price_drops": 0,
+    "skipped": 0,
+    "total_archived": 202
   }
 ]
