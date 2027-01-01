@@ -298,5 +298,25 @@
     "price_drops": 0,
     "skipped": 0,
     "total_archived": 202
+  },
+  {
+    "date": "2027-01-01",
+    "timestamp_utc": "2027-01-01T14:05:37Z",
+    "summary": "Daily 8:00 AM CT KC + Columbia sweep",
+    "added": 13,
+    "updated": 1,
+    "price_drops": 0,
+    "skipped": 0,
+    "total_archived": 215
+  },
+  {
+    "date": "2027-01-01",
+    "timestamp_utc": "2027-01-01T14:05:37Z",
+    "summary": "Daily 8:00 AM CT Nevada, MO & Joplin Under-$10K sweep",
+    "added": 10,
+    "updated": 2,
+    "price_drops": 2,
+    "skipped": 0,
+    "total_archived": 225
   }
 ]
