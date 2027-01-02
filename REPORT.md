@@ -1,11 +1,11 @@
 # Milo's Car Hunter — Market Archive Report
 
-- **Last Updated:** 2027-01-01T14:05:37Z
+- **Last Updated:** 2027-01-02T04:56:09Z
 - **Live Dashboard:** https://cars.oveys.site/
 - **Nevada, MO Under-$10K Preset:** https://cars.oveys.site/?profile=nevada
-- **Total Unique Cars Archived (Never Deleted):** 225 (132 Milo Teen Rules · 93 Open/Budget)
+- **Total Unique Cars Archived (Never Deleted):** 241 (148 Milo Teen Rules · 93 Open/Budget)
 - **Price Drops Tracked:** 41
-- **Latest Sweep:** 2027-01-01 — Daily 8:00 AM CT Nevada, MO & Joplin Under-$10K sweep
+- **Latest Sweep:** 2027-01-01 — Small SUV expansion sweep (RAV4, CR-V, Crosstrek, Outback, Tucson, Bronco Sport, CX-50)
 
 ## Top 5 Milo Teen Value Picks (Est. Lee's Summit 64086 OTD)
 
@@ -24,8 +24,8 @@
 | 2021 Nissan Sentra S Sedan | 73,070 | **$15,689** | 29/39 | Good Choice | `3N1AB8BV6MY301490` |
 | 2022 Nissan Sentra S Sedan | 66,788 | **$16,605** | 29/39 | Good Choice | `3N1AB8BV6NY274566` |
 | 2025 Nissan Sentra SV Sedan | 45,236 | **$17,534** | 30/40 | Good Choice | `3N1AB8CV8SY300577` |
-| 2025 Nissan Altima 2.5 SV (Non-Turbo) | 56,746 | **$18,922** | 27/39 | Good Choice | `1N4BL4DV7SN349973` |
-| 2024 Nissan Sentra SV | 56,781 | **$19,033** | 30/40 | Good Choice | `3N1AB8CV1RY304058` |
+| 2023 Hyundai Tucson SEL AWD | 67,300 | **$17,583** | 23/28 | Best Choice | `5NMJFCAE4PH187851` |
+| 2021 Ford Bronco Sport Big Bend 4x4 | 80,835 | **$17,739** | 25/28 | Best Choice | `3FMCR9B62MRA98023` |
 
 ## Open / Budget Archive — Nevada, MO & Surrounding (93 Vehicles)
 
@@ -169,7 +169,7 @@
 - **2024 Subaru Forester Limited AWD (Nav + Harman Kardon + RAB)** (`JF2SKALC5RH509600`) — **-$5,160** drop -> Est. OTD **$32,990** (Max Ford of Butler, Butler, MO)
 - **2024 Toyota Camry Hybrid XLE (Driver Assist + Cold Weather)** (`4T1F31AKXRU064362`) — **-$3,574** drop -> Est. OTD **$33,050** (McCarthy Chevrolet Lee's Summit, Lee's Summit, MO)
 
-## Full Archive (225 Vehicles)
+## Full Archive (241 Vehicles)
 
 | Year | Make / Model / Trim | Miles | Base Price | Est. OTD | Profile | City | VIN |
 |---:|---|---:|---:|---:|---|---|---|
@@ -269,6 +269,8 @@
 | 2021 | Nissan Sentra S Sedan | 73,070 | $13,828 | $15,689 | Milo Teen | Columbia, MO | `3N1AB8BV6MY301490` |
 | 2022 | Nissan Sentra S Sedan | 66,788 | $14,671 | $16,605 | Milo Teen | Columbia, MO | `3N1AB8BV6NY274566` |
 | 2025 | Nissan Sentra SV Sedan | 45,236 | $15,496 | $17,534 | Milo Teen | Springfield, MO | `3N1AB8CV8SY300577` |
+| 2023 | Hyundai Tucson SEL AWD | 67,300 | $15,595 | $17,583 | Milo Teen | De Soto, KS | `5NMJFCAE4PH187851` |
+| 2021 | Ford Bronco Sport Big Bend 4x4 | 80,835 | $15,750 | $17,739 | Milo Teen | Harrisonville, MO | `3FMCR9B62MRA98023` |
 | 2025 | Nissan Altima 2.5 SV (Non-Turbo) | 56,746 | $16,774 | $18,922 | Milo Teen | Lee's Summit, MO | `1N4BL4DV7SN349973` |
 | 2024 | Nissan Sentra SV | 56,781 | $16,913 | $19,033 | Milo Teen | Nevada, MO | `3N1AB8CV1RY304058` |
 | 2021 | Nissan Sentra SV | 66,825 | $16,880 | $19,037 | Milo Teen | Lee's Summit, MO | `3N1AB8CVXMY210592` |
@@ -283,6 +285,9 @@
 | 2025 | Nissan Sentra SV Sedan | 48,067 | $17,599 | $19,785 | Milo Teen | Columbia, MO | `3N1AB8CV8SY299902` |
 | 2025 | Nissan Altima 2.5 SV (Non-Turbo) | 48,350 | $17,580 | $19,797 | Milo Teen | Kansas City, MO | `1N4BL4DV4SN324982` |
 | 2024 | Nissan Altima 2.5 SV (Non-Turbo) | 48,927 | $17,855 | $19,987 | Milo Teen | Olathe, KS | `1N4BL4DV7RN433074` |
+| 2023 | Hyundai Tucson SEL AWD | 60,818 | $17,897 | $20,083 | Milo Teen | Shawnee, KS | `5NMJFCAE0PH173039` |
+| 2024 | Hyundai Tucson SEL | 56,808 | $17,917 | $20,093 | Milo Teen | Gladstone, MO | `5NMJB3DE9RH355400` |
+| 2022 | Hyundai Tucson SEL | 91,523 | $17,901 | $20,124 | Milo Teen | Blue Springs, MO | `5NMJC3AE5NH051914` |
 | 2025 | Nissan Altima 2.5 SV | 40,632 | $18,000 | $20,253 | Milo Teen | Kansas City, MO | `1N4BL4DV6SN399523` |
 | 2024 | Mazda Mazda3 2.5 S Select Sport Sedan | 59,723 | $18,104 | $20,333 | Milo Teen | Columbia, MO | `3MZBPABM3RM426072` |
 | 2024 | Nissan Sentra SV | 59,721 | $18,081 | $20,341 | Milo Teen | Warrensburg, MO | `3N1AB8CVXRY316113` |
@@ -301,6 +306,7 @@
 | 2023 | Mazda CX-5 2.5 S Select Package AWD | 93,767 | $18,833 | $21,137 | Milo Teen | Lee's Summit, MO | `JM3KFBBM8P0236867` |
 | 2024 | Nissan Sentra SV | 58,426 | $18,857 | $21,144 | Milo Teen | Nevada, MO | `3N1AB8CV4RY348720` |
 | 2025 | Nissan Sentra SV | 37,170 | $18,937 | $21,201 | Milo Teen | Independence, MO | `3N1AB8CV5SY238734` |
+| 2022 | Ford Bronco Sport Big Bend 4x4 | 35,183 | $18,999 | $21,268 | Milo Teen | Kansas City, MO | `3FMCR9B69NRD41389` |
 | 2025 | Nissan Altima 2.5 SV (Non-Turbo) | 29,620 | $19,000 | $21,339 | Milo Teen | Kansas City, MO | `1N4BL4DV9SN372803` |
 | 2025 | Nissan Sentra SV Sedan | 52,048 | $19,000 | $21,339 | Milo Teen | Independence, MO | `3N1AB8CV8SY306959` |
 | 2025 | Nissan Sentra SR | 47,915 | $19,214 | $21,550 | Milo Teen | Lee's Summit, MO | `3N1AB8DV4SY250551` |
@@ -320,11 +326,13 @@
 | 2019 | Subaru Forester Limited AWD | 68,993 | $20,967 | $22,867 | Milo Teen | Olathe, KS | `JF2SKASC7KH400563` |
 | 2021 | Subaru Forester Sport AWD | 89,423 | $20,429 | $22,891 | Milo Teen | Kansas City, MO | `JF2SKARC9MH430091` |
 | 2023 | Nissan Altima 2.5 SR (SR Premium Pkg, Non-Turbo) | 35,397 | $20,488 | $22,922 | Milo Teen | Columbia, MO | `1N4BL4CV4PN419566` |
+| 2024 | Ford Bronco Sport Big Bend 4x4 | 32,730 | $20,565 | $22,981 | Milo Teen | Shawnee, KS | `3FMCR9B6XRRF45267` |
 | 2024 | Nissan Sentra SR Sedan | 48,379 | $20,585 | $23,060 | Milo Teen | Springfield, MO | `3N1AB8DV7RY281514` |
 | 2024 | Mazda CX-30 2.5 S Select Sport AWD | 45,962 | $20,595 | $23,071 | Milo Teen | Lee's Summit, MO | `3MVDMBBM4RM694668` |
 | 2024 | Mazda CX-30 2.5 S Select Sport AWD | 55,000 | $20,998 | $23,100 | Milo Teen | Kansas City, KS | `3MVDMBBM5RM655068` |
 | 2022 | Mazda CX-30 2.5 S Select Package AWD | 34,594 | $20,845 | $23,122 | Milo Teen | Lee's Summit, MO | `3MVDMBBL6NM415786` |
 | 2024 | Nissan Sentra SR | 23,412 | $20,845 | $23,122 | Milo Teen | Lee's Summit, MO | `3N1AB8DV1RY277362` |
+| 2025 | Hyundai Tucson SEL AWD | 18,481 | $20,699 | $23,126 | Milo Teen | Ottawa, KS | `5NMJBCDE4SH460271` |
 | 2024 | Nissan Altima 2.5 SL (Non-Turbo) | 73,211 | $20,500 | $23,159 | Milo Teen | Lawrence, KS | `1N4BL4EV0RN351332` |
 | 2022 | Mazda Mazda3 2.5 S Preferred Sedan | 48,376 | $20,995 | $23,285 | Milo Teen | Lee's Summit, MO | `3MZBPACL9NM314117` |
 | 2022 | Mazda CX-30 2.5 S Premium Package AWD | 43,591 | $20,854 | $23,294 | Milo Teen | Overland Park, KS | `3MVDMBDL0NM404358` |
@@ -339,7 +347,10 @@
 | 2025 | Nissan Altima 2.5 SR Sedan FWD | 22,265 | $21,600 | $24,092 | Milo Teen | Kansas City, MO | `1N4BL4CVXSN424649` |
 | 2024 | Mazda CX-30 2.5 S Select Sport AWD | 34,224 | $21,995 | $24,371 | Milo Teen | Lee's Summit, MO | `3MVDMBBMXRM610627` |
 | 2024 | Nissan Sentra SR (SR Premium Pkg) | 18,892 | $21,987 | $24,574 | Milo Teen | Topeka, KS | `3N1AB8DVXRY343942` |
+| 2022 | Honda CR-V EX-L AWD | 92,808 | $22,073 | $24,606 | Milo Teen | Blue Springs, MO | `2HKRW2H80NH600782` |
+| 2021 | Subaru Outback Touring AWD | 91,551 | $22,100 | $24,697 | Milo Teen | Lawrence, KS | `4S4BTGPD9M3225423` |
 | 2019 | Honda Accord Touring 2.0T | 86,576 | $22,200 | $24,771 | Milo Teen | Overland Park, KS | `1HGCV2F92KA017932` |
+| 2020 | Honda CR-V EX Hybrid AWD | 88,475 | $22,303 | $24,868 | Milo Teen | Olathe, KS | `7FART6H5XLE012863` |
 | 2024 | Mazda Mazda3 2.5 S Carbon Edition AWD Sedan | 61,452 | $22,301 | $25,003 | Milo Teen | Kansas City, MO | `3MZBPBCM0RM402803` |
 | 2023 | Nissan Altima 2.5 SR (SR Premium Pkg, Non-Turbo) | 53,623 | $22,500 | $25,019 | Milo Teen | Sedalia, MO | `1N4BL4CVXPN390607` |
 | 2024 | Toyota Camry XSE | 62,820 | $22,490 | $25,096 | Milo Teen | Jefferson City, MO | `4T1K61AK4RU915805` |
@@ -363,6 +374,7 @@
 | 2023 | Mazda CX-5 2.5 S Preferred Package AWD | 47,088 | $23,995 | $26,543 | Milo Teen | Lee's Summit, MO | `JM3KFBCM8P0196451` |
 | 2025 | Mazda CX-5 2.5 S Select Package AWD | 47,564 | $23,995 | $26,543 | Milo Teen | Lee's Summit, MO | `JM3KFBBL6S0671936` |
 | 2024 | Toyota Corolla SE | 36,465 | $24,498 | $26,702 | Milo Teen | Kansas City, KS | `JTDP4MCE8R3521867` |
+| 2024 | Subaru Outback Limited AWD | 59,231 | $24,020 | $26,721 | Milo Teen | Richmond, MO | `4S4BTANC0R3284990` |
 | 2019 | Honda Accord EX-L 1.5T (HondaTrue Used) | 32,854 | $24,000 | $26,726 | Milo Teen | Overland Park, KS | `1HGCV1F59KA110227` |
 | 2023 | Subaru Forester Touring AWD | 62,798 | $23,990 | $26,758 | Milo Teen | Kansas City, MO | `JF2SKARCXPH535873` |
 | 2025 | Mazda CX-5 2.5 S Select Package AWD | 35,015 | $24,245 | $26,814 | Milo Teen | Lee's Summit, MO | `JM3KFBBL0S0698825` |
@@ -385,7 +397,10 @@
 | 2024 | Honda Civic EX-L Hatchback (CPO) | 27,699 | $25,775 | $28,477 | Milo Teen | Kansas City, MO | `19XFL1H75RE002226` |
 | 2026 | Toyota Corolla Hatchback SE | 14,288 | $25,998 | $28,530 | Milo Teen | Kansas City, KS | `JTND4MBE3T3265936` |
 | 2025 | Toyota Camry LE Hybrid | 43,965 | $25,992 | $28,712 | Milo Teen | Kansas City, MO | `4T1DAACKXSU176255` |
+| 2026 | Mazda CX-50 2.5 S Premium AWD | 24,340 | $25,962 | $28,830 | Milo Teen | Harrisonville, MO | `7MMVABDL7TN497316` |
 | 2024 | Honda Accord EX | 35,538 | $25,995 | $28,915 | Milo Teen | Lee's Summit, MO | `1HGCY1F37RA067443` |
+| 2023 | Honda CR-V Sport Touring Hybrid AWD | 84,582 | $26,064 | $28,941 | Milo Teen | Kansas City, MO | `7FARS6H90PE018862` |
+| 2024 | Subaru Crosstrek Wilderness AWD | 51,083 | $26,000 | $29,032 | Milo Teen | Lawrence, KS | `4S4GUHU63R3786593` |
 | 2021 | Honda Accord EX-L 1.5T (CPO) | 29,230 | $26,575 | $29,345 | Milo Teen | Kansas City, MO | `1HGCV1F53MA059553` |
 | 2024 | Honda Civic Sport Touring Hatchback | 67,921 | $26,301 | $29,347 | Milo Teen | Lee's Summit, MO | `19XFL1H87RE015763` |
 | 2024 | Honda Civic Touring Sedan (HondaTrue CPO) | 26,559 | $27,135 | $30,131 | Milo Teen | Overland Park, KS | `2HGFE1F94RH302974` |
@@ -395,6 +410,7 @@
 | 2025 | Subaru Forester Premium AWD | 30,157 | $27,888 | $30,991 | Milo Teen | Kansas City, MO | `JF2SLDDC0SH476475` |
 | 2024 | Subaru Forester Touring AWD (Subaru CPO) | 50,407 | $27,985 | $31,097 | Milo Teen | Kansas City, MO | `JF2SKAMC9RH474087` |
 | 2024 | Toyota Camry Hybrid SE (Convenience + BSM Pkg) | 26,537 | $29,000 | $32,199 | Milo Teen | Sedalia, MO | `4T1S31AK0RU072050` |
+| 2025 | Toyota RAV4 XLE | 42,231 | $29,448 | $32,616 | Milo Teen | Kansas City, MO | `2T3W1RFVXSW374175` |
 | 2024 | Subaru Forester Limited AWD (Nav + Harman Kardon + RAB) | 42,857 | $29,765 | $32,990 | Milo Teen | Butler, MO | `JF2SKALC5RH509600` |
 | 2024 | Toyota Camry Hybrid XLE (Driver Assist + Cold Weather) | 60,628 | $29,784 | $33,050 | Milo Teen | Lee's Summit, MO | `4T1F31AKXRU064362` |
 | 2024 | Subaru Forester Limited AWD (Nav + Harman Kardon) | 32,121 | $29,999 | $33,214 | Milo Teen | Lee's Summit, MO | `JF2SKALC0RH445935` |

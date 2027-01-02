@@ -318,5 +318,15 @@
     "price_drops": 2,
     "skipped": 0,
     "total_archived": 225
+  },
+  {
+    "date": "2027-01-01",
+    "timestamp_utc": "2027-01-02T04:56:09Z",
+    "summary": "Small SUV expansion sweep (RAV4, CR-V, Crosstrek, Outback, Tucson, Bronco Sport, CX-50)",
+    "added": 16,
+    "updated": 0,
+    "price_drops": 0,
+    "skipped": 0,
+    "total_archived": 241
   }
 ]
