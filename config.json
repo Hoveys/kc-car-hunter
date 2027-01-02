@@ -41,7 +41,7 @@
   },
   "requirements": {
     "max_mileage": 99999,
-    "safety_standard": "2026 IIHS Teen Best/Good Choices",
+    "safety_standard": "2026 IIHS Teen Best/Good Choices + Approved IIHS Top Safety Pick Small SUVs (RAV4 / CR-V)",
     "must_have": [
       "Bluetooth",
       "True dual-side Blind-Spot Monitoring (BSM/BSD/BSI/BSW)",
@@ -52,88 +52,138 @@
     {
       "make": "Mazda",
       "model": "Mazda3",
-      "years": [2019, 2020, 2021, 2022, 2023],
-      "qualifying_trims": "2019-23 Hatchback (all) / 2020-23 Sedan Select+",
+      "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2019-25 Hatchback (all) / 2020-25 Sedan Select+",
       "iihs_tier": "Best Choice"
     },
     {
       "make": "Toyota",
       "model": "Corolla",
-      "years": [2021, 2022, 2023, 2024],
-      "qualifying_trims": "2021-24 XLE/XSE or LE/SE w/ BSM pkg",
+      "years": [2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2021-25 XLE/XSE or LE/SE w/ BSM pkg",
       "iihs_tier": "Good Choice"
     },
     {
       "make": "Toyota",
       "model": "Camry",
-      "years": [2020, 2021, 2022, 2023, 2024],
-      "qualifying_trims": "2020-24 XLE/XSE or LE/SE w/ BSM pkg",
+      "years": [2020, 2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2020-25 XLE/XSE or LE/SE w/ BSM pkg (2025 all standard BSM)",
       "iihs_tier": "Best Choice"
     },
     {
       "make": "Honda",
       "model": "Accord",
-      "years": [2018, 2019, 2020, 2021, 2022],
-      "qualifying_trims": "2018-22 EX / EX-L / Touring",
+      "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2018-25 EX / EX-L / Touring / Sport Hybrid",
       "iihs_tier": "Best Choice"
     },
     {
       "make": "Honda",
       "model": "Civic",
-      "years": [2022, 2023, 2024],
-      "qualifying_trims": "2022-24 EX / EX-L / Touring / Sport Touring",
+      "years": [2022, 2023, 2024, 2025],
+      "qualifying_trims": "2022-25 EX / EX-L / Touring / Sport Touring / Sport Hybrid",
       "iihs_tier": "Good Choice"
     },
     {
       "make": "Subaru",
       "model": "Impreza",
-      "years": [2019, 2020, 2021, 2022, 2023, 2024],
-      "qualifying_trims": "2019-24 Limited or w/ BSD pkg",
+      "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2019-25 Limited or w/ BSD pkg",
       "iihs_tier": "Good Choice"
     },
     {
       "make": "Mazda",
       "model": "CX-5",
-      "years": [2019, 2020, 2021, 2022, 2023],
-      "qualifying_trims": "2019 Touring+ / 2020-23 all trims",
+      "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2019 Touring+ / 2020-25 all trims",
       "iihs_tier": "Best Choice"
     },
     {
       "make": "Mazda",
       "model": "CX-30",
-      "years": [2021, 2022, 2023],
-      "qualifying_trims": "2021-23 Select+",
+      "years": [2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2021-25 Select+",
+      "iihs_tier": "Best Choice"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-50",
+      "years": [2023, 2024, 2025, 2026],
+      "qualifying_trims": "2023-26 all trims (standard AWD + dual-side BSM + Android Auto)",
       "iihs_tier": "Best Choice"
     },
     {
       "make": "Subaru",
       "model": "Forester",
-      "years": [2019, 2020, 2021, 2022, 2023],
-      "qualifying_trims": "2019-23 Limited/Touring or w/ BSD pkg",
+      "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2019-25 Limited/Touring or w/ BSD pkg",
+      "iihs_tier": "Best Choice"
+    },
+    {
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2018-25 Limited or Premium/Sport/Wilderness w/ BSD pkg",
+      "iihs_tier": "Good Choice"
+    },
+    {
+      "make": "Subaru",
+      "model": "Outback",
+      "years": [2020, 2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2020-25 (built after Oct 2019) Limited/Touring/Onyx/Wilderness or Premium w/ BSD pkg",
+      "iihs_tier": "Best Choice"
+    },
+    {
+      "make": "Toyota",
+      "model": "RAV4",
+      "years": [2020, 2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2020-25 XLE / XLE Premium / XSE / Limited / Adventure / TRD (or LE w/ BSM pkg)",
+      "iihs_tier": "Top Safety Pick"
+    },
+    {
+      "make": "Honda",
+      "model": "CR-V",
+      "years": [2020, 2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2020-25 EX / EX-L / Touring / Sport Hybrid / Sport-L / Sport Touring (skip LX, no BSM)",
+      "iihs_tier": "Top Safety Pick"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson",
+      "years": [2022, 2023, 2024, 2025],
+      "qualifying_trims": "2022-25 all trims (incl. Hybrid; standard dual-side BSM + Android Auto)",
+      "iihs_tier": "Best Choice"
+    },
+    {
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "years": [2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2021-25 all trims (standard AWD + Co-Pilot360 dual-side BSM + Android Auto)",
       "iihs_tier": "Best Choice"
     },
     {
       "make": "Nissan",
       "model": "Sentra",
-      "years": [2020, 2021, 2022, 2023, 2024],
-      "qualifying_trims": "2020 SV/SR; 2021-24 S/SV/SR",
+      "years": [2020, 2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2020 SV/SR; 2021-25 S/SV/SR",
       "iihs_tier": "Good Choice"
     },
     {
       "make": "Nissan",
       "model": "Altima",
-      "years": [2021, 2022, 2023, 2024],
-      "qualifying_trims": "2021-24 2.5L SV/SR/SL (non-turbo only)",
+      "years": [2021, 2022, 2023, 2024, 2025],
+      "qualifying_trims": "2021-25 2.5L SV/SR/SL (non-turbo only)",
       "iihs_tier": "Good Choice"
     }
   ],
   "hard_skips": [
     "No Kia",
-    "No Nissan VC-Turbo engines (Rogue 1.5T / Altima 2.0T recalls 25V-437 & 26V-081)",
+    "No Nissan VC-Turbo engines (Rogue 1.5T / Altima 2.0T recalls 25V-437, 26V-080 & 26V-081)",
     "No pre-2020 Nissans",
     "No Nissan Versa or Kicks",
     "No 2019-21 Honda Civic (LaneWatch only, no dual-side BSM)",
-    "No 2020 Toyota Corolla Sedan or 2019 Toyota Camry (no Android Auto)",
+    "No Honda CR-V LX (no dual-side BSM)",
+    "No 2020 Toyota Corolla Sedan, 2019 Toyota Camry, or 2019 Toyota RAV4 (no Android Auto)",
     "No vehicles with >=100,000 miles"
   ],
   "home_locations": [

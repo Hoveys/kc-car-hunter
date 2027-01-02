@@ -1797,9 +1797,10 @@
           const iihsLower = String(v.iihs_tier || "").toLowerCase();
           const iihsBest = iihsLower.includes("best");
           const iihsGood = iihsLower.includes("good");
+          const iihsTsp = iihsLower.includes("top safety");
           const tierBadge = meetsMilo
-            ? `<span class="overlay-badge ${iihsBest ? "badge-iihs-best" : "badge-iihs-good"}">IIHS ${iihsBest ? "Best" : "Good"}</span>`
-            : `<span class="overlay-badge badge-budget">${iihsBest || iihsGood ? esc(v.iihs_tier) : "Budget / Open"}</span>`;
+            ? `<span class="overlay-badge ${iihsBest ? "badge-iihs-best" : "badge-iihs-good"}">IIHS ${iihsBest ? "Best" : (iihsTsp ? "TSP" : "Good")}</span>`
+            : `<span class="overlay-badge badge-budget">${iihsBest || iihsGood || iihsTsp ? esc(v.iihs_tier) : "Budget / Open"}</span>`;
 
           const vpic = v.nhtsa_decode || {};
           const engTxt = vpic.engine_l

@@ -122,20 +122,24 @@ def evaluate_milo_rules(car, vpic=None, cfg=None):
             reasons.append("Hard skip: Nissan Altima 2.0T VC-Turbo detected via NHTSA VIN decode")
     if make == "honda" and "civic" in model and 2019 <= year <= 2021:
         reasons.append(f"Hard skip: {year} Honda Civic (LaneWatch only, no dual-side BSM)")
+    if make == "honda" and "cr-v" in model and (trim == "lx" or trim.startswith("lx ")):
+        reasons.append("Hard skip: Honda CR-V LX (no dual-side BSM)")
     if make == "toyota" and "corolla" in model and "hatch" not in model and "hatch" not in body and year == 2020:
         reasons.append("Hard skip: 2020 Toyota Corolla Sedan (no Android Auto)")
     if make == "toyota" and "camry" in model and year == 2019:
         reasons.append("Hard skip: 2019 Toyota Camry (no Android Auto)")
+    if make == "toyota" and "rav4" in model and year == 2019:
+        reasons.append("Hard skip: 2019 Toyota RAV4 (no Android Auto)")
     if not car.get("bsm_verified", False):
         reasons.append("Dual-side BSM not verified")
     if not car.get("android_auto_verified", False):
         reasons.append("Android Auto not verified")
 
     iihs_match = is_iihs_target_model(car, cfg) if cfg else bool(
-        str(car.get("iihs_tier") or "").lower() in ("best choice", "good choice")
+        str(car.get("iihs_tier") or "").lower() in ("best choice", "good choice", "top safety pick")
     )
     if not iihs_match:
-        reasons.append("Not on 2026 IIHS Teen list")
+        reasons.append("Not on approved IIHS Teen / Top Safety Pick list")
 
     return len(reasons) == 0, reasons, iihs_match
 
@@ -148,7 +152,7 @@ def validate_hard_skips(car, vpic=None):
     tmp.setdefault("android_auto_verified", True)
     ok, reasons, _ = evaluate_milo_rules(tmp, vpic=vpic, cfg=None)
     # Ignore the iihs_match check when cfg is None if iihs_tier wasn't explicitly set to non-IIHS
-    filtered = [r for r in reasons if r != "Not on 2026 IIHS Teen list"]
+    filtered = [r for r in reasons if r != "Not on approved IIHS Teen / Top Safety Pick list"]
     if filtered:
         return False, filtered[0]
     return True, "OK"
